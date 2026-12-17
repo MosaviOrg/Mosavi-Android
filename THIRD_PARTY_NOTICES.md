@@ -59,6 +59,8 @@ services and ML Kit are covered by the additional permission in
 | [Crowdin Android SDK](https://github.com/crowdin/mobile-sdk-android) | Optional over-the-air translations | MIT |
 | [Lottie](https://github.com/airbnb/lottie-android) | Animations | Apache-2.0 |
 | [GSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer) | Video playback | Apache-2.0 |
+| [PictureSelector](https://github.com/LuckSiege/PictureSelector) by LuckSiege, via the modified fork [MosaviOrg/picture_selector](https://github.com/MosaviOrg/picture_selector) (`com.github.MosaviOrg.picture_selector:pictureselector`, `:ucrop`, `:compress`; includes code derived from [uCrop](https://github.com/Yalantis/uCrop) by Yalantis and [Luban](https://github.com/Curzibn/Luban) by Curzibn) | Image and video picker, cropping and compression | Apache-2.0, Copyright 2016 Luck (uCrop: Apache-2.0, Copyright 2017, Yalantis; Luban: Apache-2.0) |
+| [OpenImage](https://github.com/FlyJingFish/OpenImage) by FlyJingFish, via the modified fork [MosaviOrg/OpenImage](https://github.com/MosaviOrg/OpenImage) (`com.github.MosaviOrg.OpenImage:open-image-coil`, `:open-image-full`) | Full-screen image and video viewer | Apache-2.0, Copyright 2022 FlyJingFish |
 | AndroidX, Jetpack Compose, Material Components, Kotlin and kotlinx libraries | Platform libraries | Apache-2.0 |
 
 Other dependencies are declared in `gradle/libs.versions.toml`; their licenses
