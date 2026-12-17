@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="PluralsCandidate">
+
+    <string name="form_tag_required">*</string>
+    <string name="tpl_generate_key_header">, %1$s</string>
+    <string name="sign_in_invalid_key_value">Invalid Key</string>
+    <string name="sign_up_next_button" comment="sign_up_next_button Bottom button">Next</string>
+    <string name="universal_app_update_required_popup_title" comment="universal_app_update_required_popup_title If the backend finds the user is below a certain version it returns an error code, and the client shows a dialog asking the user to update - dialog title">Operation failed. Please update the app first.</string>
+    <string name="group_error_app_version_too_low_toast" comment="group_error_app_version_too_low_toast Client text for Group service error code 6405 - app version too low">App version is too low. Please update the app first.\nError code: </string>
+    <string name="universal_name_cannot_contain_mosavi" comment="universal_name_cannot_contain_mosavi DM or group chat names can't contain Mosavi or its variants, nor can other names">Name cannot contain Mosavi or similar variations</string>
+    <string name="call_group_version_incompatible_initiator_gray_text" comment="call_group_version_incompatible_initiator_gray_text Group call - all members on old versions - system gray text visible only to the initiator">Unable to start the group voice call because members\' app versions are outdated</string>
+    <string name="call_version_incompatible_video_gray_text" comment="call_version_incompatible_video_gray_text One-on-one video call - other party on an old version - system gray text visible only to the initiator">Unable to start the video call because the other party\'s app version is outdated</string>
+    <string name="call_version_incompatible_voice_gray_text" comment="call_version_incompatible_voice_gray_text One-on-one voice call - other party on an old version - system gray text visible only to the initiator">Unable to start the voice call because the other party\'s app version is outdated</string>
+</resources>

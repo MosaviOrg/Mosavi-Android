@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="open_image_upper_layer_container" type="id"/>
+    <item name="open_image_viewPager2_userInput" type="id"/>
+
+
+    <item name="iv_video_player_cover" type="id" />
+    <item name="iv_video_player_cover_small" type="id" />
+    <item name="gsy_player_view_visibility" type="id" />
+</resources>

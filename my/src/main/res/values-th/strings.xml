@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">โปรไฟล์ของฉัน</string>
+    <string name="user_name_title">ชื่อ</string>
+    <string name="user_name_tips">ป้อนชื่อเล่น</string>
+    <string name="gender_title">เพศ</string>
+    <string name="description_title">ว่าไง</string>
+    <string name="description_tips">ตั้งค่า What\'s up</string>
+    <string name="region_title">ภูมิภาค</string>
+    <string name="region_tips">กำหนดภูมิภาค</string>
+    <string name="profile_profile_photo">รูปโปรไฟล์</string>
+    <string name="universal_done_button">เสร็จแล้ว</string>
+    <string name="profile_set_name_error">ชื่อผู้ใช้ไม่ถูกต้อง</string>
+    <string name="gender_selection_title">กำหนดเพศ</string>
+    <string name="gender_option_he">ชาย</string>
+    <string name="gender_option_she">หญิง</string>
+    <string name="universal_save_button">บันทึก</string>
+    <string name="me_tab_my_pubkey">มายพับคีย์</string>
+    <string name="me_tab_my_qr_code">รหัส QR ของฉัน</string>
+    <string name="me_tab_name">ฉัน</string>
+    <string name="settings_language_title">ภาษา</string>
+    <string name="settings_text_size_title">ขนาดตัวอักษร</string>
+    <string name="settings_text_size_default">ค่าเริ่มต้น</string>
+    <string name="settings_dark_mode_title">โหมดมืด</string>
+    <string name="settings_dark_mode_disabled">พิการ</string>
+    <string name="settings_dark_mode_enabled">เปิดใช้งาน</string>
+    <string name="settings_account_sign_out">ออกจากระบบ</string>
+    <string name="universal_cancel_button">ยกเลิก</string>
+    <string name="sign_out_popup_desc">เมื่อกดดำเนินการต่อ คุณจะออกจากระบบ โปรดตรวจสอบให้แน่ใจว่าคุณได้บันทึกรหัสส่วนตัวของคุณแล้ว</string>
+    <string name="delete_account_desc">เมื่อดำเนินการต่อ บัญชีและเนื้อหาทั้งหมดของคุณจะถูกลบอย่างถาวร
+คุณจะไม่สามารถเข้าสู่ระบบผลิตภัณฑ์ Nostr ใดๆ โดยใช้รหัสนี้ได้
+
+คุณแน่ใจหรือไม่ว่าต้องการลบ?</string>
+    <string name="delete_account_popup_title">ลบบัญชีผู้ใช้</string>
+    <string name="settings_account_title">ความปลอดภัยของบัญชี</string>
+    <string name="settings_general">ทั่วไป</string>
+    <string name="settings_privacy">ความเป็นส่วนตัว</string>
+    <string name="delete_account">ลบบัญชีผู้ใช้</string>
+    <string name="settings_dark_mode_automatic">อัตโนมัติ</string>
+    <string name="settings_dark_mode_light">โหมดสว่าง</string>
+    <string name="settings_dark_mode_dark">โหมดมืด</string>
+    <string name="settings_blocked_list">รายชื่อที่ถูกบล็อก</string>
+    <string name="relays_add_relay_title">เพิ่มรีเลย์</string>
+    <string name="relays_add_error">URL รีเลย์ควรเริ่มต้นด้วย wss://</string>
+    <string name="settings_push_notification">การแจ้งเตือนแบบพุช</string>
+    <string name="settings_notification">การแจ้งเตือน</string>
+    <string name="settings_notification_system_text">การแจ้งเตือนระบบ</string>
+    <string name="settings_notification_preview">แสดงตัวอย่างข้อความ</string>
+    <string name="toast_network_error">ข้อผิดพลาดเครือข่าย</string>
+    <string name="settings_feedback">ข้อเสนอแนะ</string>
+    <string name="settings_feedback_input_sug">พิมพ์ปัญหาของคุณที่นี่</string>
+    <string name="universal_send_button">ส่ง</string>
+    <string name="settings_feedback_limit_popup">คุณส่งข้อเสนอแนะครบจำนวนที่กำหนดต่อวันแล้ว เราได้รับปัญหาของคุณแล้ว ไม่ต้องกังวลไป</string>
+    <string name="universal_succeed">การอัปเดตเสร็จสมบูรณ์</string>
+    <string name="video_call_toast_feature_block">คุณไม่สามารถใช้ฟีเจอร์นี้ขณะโทรได้</string>
+    <string name="multi_account_switch">เปลี่ยนบัญชี</string>
+    <string name="multi_account_switch_desc">แตะรูปโปรไฟล์เพื่อสลับ
+ระหว่างบัญชี</string>
+    <string name="multi_account_manage">จัดการ</string>
+    <string name="multi_account_log_in">เข้าสู่ระบบ</string>
+    <string name="multi_account_sign_up">ลงทะเบียน</string>
+    <string name="multi_account_add_account">เพิ่มบัญชี</string>
+    <string name="multi_account_edit_accounts">แก้ไขบัญชี</string>
+    <string name="multi_account_edit_accounts_desc">ล้างประวัติการเข้าสู่ระบบ แต่ยังคงประวัติบัญชีไว้</string>
+    <string name="multi_account_edit_accounts_clear_popup_desc">การลบประวัติการเข้าสู่ระบบไม่ได้ลบข้อมูลเก่าใดๆ
+ลบประวัติการเข้าสู่ระบบสำหรับ</string>
+    <string name="multi_account_edit_accounts_clear_popup_button">ชัดเจน</string>
+    <string name="multi_account_limit_reached_popup_content_android">คุณได้ถึงขีดจำกัดสูงสุดของบัญชี %s แล้ว หากต้องการเพิ่มบัญชีใหม่ ให้แตะ \'จัดการ\' ที่มุมบนขวามือ และล้างข้อมูลบัญชีที่มีอยู่ ตรวจสอบให้แน่ใจว่าได้บันทึกรหัสส่วนตัวของบัญชีนั้นไว้ก่อนทำการล้างข้อมูล</string>
+    <string name="settings_about_v_info_v_title">Version</string>
+    <string name="settings_about_v_info_update_title">การอัปเดตเวอร์ชัน</string>
+    <string name="settings_about_v_info_new">ใหม่</string>
+    <string name="settings_about_menu_title">เกี่ยวกับ Mosavi</string>
+    <string name="settings_feedback_submitted_successfully_tip_title">ส่งข้อเสนอแนะเรียบร้อยแล้ว</string>
+    <string name="settings_feedback_submitted_successfully_tip_content">ขอบคุณสำหรับการสนับสนุน Mosavi ข้อเสนอแนะของคุณได้รับการบันทึกไว้แล้ว
+เราจะดำเนินการปรับปรุงคุณสมบัติที่เกี่ยวข้องตามลำดับความสำคัญ
+สำหรับคำถามที่พบบ่อยเพิ่มเติมเกี่ยวกับ Mosavi โปรดไปที่หน้า \"คำถามที่พบบ่อย\"</string>
+    <string name="settings_faq_menu">คำถามที่พบบ่อย</string>
+    <string name="universal_close_button">ปิด</string>
+    <string name="settings_general_dedicated_send_title">ใช้ปุ่มส่งเฉพาะ</string>
+    <string name="settings_general_dedicated_send_subtitle">เปิดใช้งานเพื่อแทนที่ปุ่มส่งข้อความบนแป้นพิมพ์ด้วยการขึ้นบรรทัดใหม่</string>
+    <string name="delete_account_failed_retry_later_toast">ไม่สามารถลบบัญชีได้ โปรดลองใหม่อีกครั้งในภายหลัง</string>
+    <string name="multi_account_receiving_messages_switch_blocked_toast">กำลังรับข้อความ กรุณาสลับบัญชีหลังจากเสร็จสิ้นแล้ว</string>
+    <string name="universal_file_upload_in_progress_unable_to_perform_action">ขณะนี้กำลังอัปโหลดไฟล์ จึงยังไม่สามารถดำเนินการนี้ได้</string>
+    <string name="settings_app_share_entry_menu">แชร์แอป</string>
+    <string name="settings_app_share_scan_to_download_page_title">สแกนเพื่อดาวน์โหลด</string>
+    <string name="settings_app_share_link_refresh_tip">หากลิงก์ไม่ถูกต้อง โปรดกลับเข้ามาที่หน้านี้อีกครั้งเพื่อรับรหัส QR สำหรับดาวน์โหลดเวอร์ชันล่าสุด</string>
+    <string name="settings_app_share_qr_caption_tip">* หากรหัส QR หมดอายุแล้ว ให้ขอรหัส QR สำหรับดาวน์โหลดเวอร์ชันล่าสุดจากเพื่อนที่ติดตั้ง Mosavi ไว้</string>
+    <string name="settings_preferences_menu">การตั้งค่า</string>
+    <string name="settings_privacy_channel_privacy_settings_title">การตั้งค่าความเป็นส่วนตัวของช่อง</string>
+    <string name="settings_privacy_channel_privacy_invite_to_channel_need_my_approval_label">ต้องได้รับการอนุญาตจากฉันก่อนเพิ่มฉันเข้าช่อง</string>
+    <string name="settings_privacy_channel_privacy_invite_to_channel_need_my_approval_desc">เมื่อเปิดตัวเลือกนี้ ผู้อื่นจะไม่สามารถเพิ่มคุณเข้าช่องได้โดยตรง\nเมื่อมีคนเชิญคุณเข้าช่อง อีกฝ่ายจะส่งการ์ดช่องให้คุณผ่านแชตส่วนตัว คุณสามารถแตะการ์ดเพื่อดูคำอธิบายช่องและตัดสินใจว่าจะเข้าร่วมหรือไม่</string>
+</resources>

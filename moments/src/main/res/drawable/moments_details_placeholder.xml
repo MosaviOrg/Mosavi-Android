@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="351dp"
+    android:height="246dp"
+    android:viewportWidth="351"
+    android:viewportHeight="246">
+  <path
+      android:fillColor="@color/bg_color_button_background"
+      android:pathData="M4,0L36,0A4,4 0,0 1,40 4L40,36A4,4 0,0 1,36 40L4,40A4,4 0,0 1,0 36L0,4A4,4 0,0 1,4 0z"/>
+  <path
+      android:fillColor="@color/bg_color_button_background"
+      android:pathData="M51,0h276v16h-276z"/>
+  <path
+      android:fillColor="@color/bg_color_button_background"
+      android:pathData="M51,26h276v18h-276z"/>
+  <path
+      android:fillColor="@color/bg_color_button_background"
+      android:pathData="M51,54h160v160h-160z"/>
+  <path
+      android:fillColor="@color/bg_color_button_background"
+      android:pathData="M55,224L323,224A4,4 0,0 1,327 228L327,242A4,4 0,0 1,323 246L55,246A4,4 0,0 1,51 242L51,228A4,4 0,0 1,55 224z"/>
+</vector>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_call_float_call_request_desc">グループ通話に招待しています</string>
+    <string name="group_call_float_call_request_member_count_android">他%s人が通話中</string>
+    <string name="video_call_float_waiting">待機中...</string>
+    <string name="video_call_earpiece">受話口</string>
+    <string name="video_call_speaker_on">スピーカー</string>
+    <string name="video_call_bluetooth">Bluetooth</string>
+    <string name="video_call_wired_headset">有線イヤホン</string>
+    <string name="video_call_other_device">その他のデバイス</string>
+    <string name="chat_panel_voice">音声通話</string>
+    <string name="chat_panel_video">ビデオ通話</string>
+    <string name="chat_panel_group_call">グループ通話</string>
+    <string name="call_group_member_busy_single">%s は現在通話中のため、参加できません</string>
+    <string name="call_group_member_busy_partial">一部のメンバーが通話中のため、参加できません</string>
+    <string name="call_group_member_busy_other">他のメンバーが通話中のため、参加できません</string>
+    <string name="video_call_toast_feature_block">通話中はこの機能を使用できません</string>
+    <string name="call_notification_category_incoming_call">着信</string>
+    <string name="call_network_self_poor_tip">ネットワーク接続が不安定です。通話品質に影響が出る場合があります。</string>
+    <string name="call_network_peer_poor_tip">相手のネットワーク接続が不安定です。通話品質に影響が出る場合があります。</string>
+    <string name="call_failed_generic_title">発信に失敗しました</string>
+    <string name="call_failed_declined_title">相手に拒否されました</string>
+    <string name="call_timeout_retry_tip">発信がタイムアウトしました。もう一度お試しください。</string>
+    <string name="call_version_incompatible_dialog_title">現在発信できません</string>
+    <string name="call_group_all_incompatible_dialog_title">選択したメンバーは通話に参加できません</string>
+    <string name="call_group_partial_incompatible_dialog_title">一部のメンバーは通話に参加できません</string>
+    <string name="call_group_partial_incompatible_dialog_desc">一部のメンバーの現在のアプリバージョンは通話への参加に対応していません。アップデート後に再度お試しいただくようお伝えください。</string>
+    <string name="universal_i_got_it_button">わかりました</string>
+    <string name="chat_panel_oppo_blocked_desc">相手があなたを友達として追加していないため、ビデオ通話を開始できません。</string>
+    <string name="chat_panel_self_blocked_desc">相手をブロックしているため、ビデオ通話を開始できません。</string>
+    <string name="call_start_failed_toast">しばらくしてからもう一度お試しください</string>
+    <string name="call_connected_toast">接続しました</string>
+    <string name="call_callee_voice_request_message">%s が音声通話をリクエストしています</string>
+    <string name="call_callee_video_request_message">%s がビデオ通話をリクエストしています</string>
+    <string name="call_group_call_invite_busy_tip">%s がグループ通話を開始しましたが、通話中のため参加できません</string>
+    <string name="call_notification_category_ongoing_call">通話中</string>
+</resources>

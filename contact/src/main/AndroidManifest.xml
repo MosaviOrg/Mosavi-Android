@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <activity android:name=".settings.EditContactActivity" />
+        <activity android:name=".add.ConfirmFriendActivity" />
+        <activity android:name=".settings.ProfileSettingsActivity" />
+        <activity android:name=".ProfileActivity" />
+        <activity android:name=".add.AddContactActivity" />
+        <activity android:name=".newfriends.NewFriendsActivity" />
+        <activity android:name=".add.ApplyFriendActivity" />
+        <activity android:name=".ContactBlockActivity" />
+        <activity
+            android:name=".select.SelectContactActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity android:name=".group.GroupInfoActivity" />
+        <activity android:name=".group.GroupMembersActivity" />
+        <activity android:name=".group.GroupManageActivity" />
+        <activity android:name=".group.GroupsActivity" />
+        <activity android:name=".group.GroupNoticeActivity" />
+        <activity android:name=".group.admins.GroupAdminsActivity" />
+        <activity android:name=".group.GroupOwnerTransferActivity" />
+        <activity android:name=".group.GroupJoinRequestActivity" />
+        <activity android:name=".group.GroupApplyActivity" />
+        <activity android:name=".group.GroupOwnerTransferListActivity" />
+        <activity android:name=".channel.ChannelJoinActivity" />
+        <activity android:name=".channel.ChannelMemberActivity" />
+        <activity android:name=".channel.ChannelMemberSearchActivity" />
+        <activity android:name=".channel.ChannelMemberEditActivity" />
+        <activity android:name=".channel.ChannelBlacklistActivity" />
+        <activity android:name=".channel.ChannelAdminActivity" />
+        <activity android:name=".channel.ChannelNotificationActivity" />
+        <activity android:name=".channel.ChannelOwnerTransferActivity" />
+    </application>
+
+</manifest>

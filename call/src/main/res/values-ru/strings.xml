@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_call_float_call_request_desc">приглашает вас в групповой звонок</string>
+    <string name="video_call_float_waiting">Ожидание...</string>
+    <string name="video_call_earpiece">Наушник</string>
+    <string name="video_call_speaker_on">Динамик</string>
+    <string name="video_call_bluetooth">блютуз</string>
+    <string name="video_call_wired_headset">Проводные наушники</string>
+    <string name="video_call_other_device">Другие устройства</string>
+    <string name="chat_panel_voice">голосовой вызов</string>
+    <string name="chat_panel_video">видеовызов</string>
+    <string name="chat_panel_group_call">Групповой звонок</string>
+    <string name="call_group_member_busy_single">%s сейчас разговаривает и не может присоединиться</string>
+    <string name="call_group_member_busy_partial">Некоторые участники сейчас разговаривают и не могут присоединиться</string>
+    <string name="call_group_member_busy_other">Другие участники сейчас разговаривают и не могут присоединиться</string>
+    <string name="video_call_toast_feature_block">Вы сейчас в разговоре, эта функция временно недоступна.</string>
+    <string name="call_notification_category_incoming_call">Входящие звонки</string>
+    <string name="call_network_self_poor_tip">Ваше сетевое соединение нестабильно. Качество звонка может ухудшиться.</string>
+    <string name="call_network_peer_poor_tip">Сетевое соединение собеседника нестабильно. Качество звонка может ухудшиться.</string>
+    <string name="call_failed_generic_title">Не удалось совершить звонок</string>
+    <string name="call_failed_declined_title">Собеседник отклонил звонок</string>
+    <string name="call_timeout_retry_tip">Время ожидания звонка истекло. Повторите попытку.</string>
+    <string name="call_version_incompatible_dialog_title">Звонок временно недоступен</string>
+    <string name="call_group_all_incompatible_dialog_title">Выбранные участники не могут присоединиться к звонку</string>
+    <string name="call_group_partial_incompatible_dialog_title">Некоторые участники не могут присоединиться к звонку</string>
+    <string name="call_group_partial_incompatible_dialog_desc">Текущая версия приложения у некоторых участников пока не поддерживает подключение к звонкам. Попросите их обновить приложение и попробовать снова.</string>
+    <string name="universal_i_got_it_button">Понятно</string>
+    <string name="chat_panel_oppo_blocked_desc">Невозможно начать видеозвонок, так как собеседник не добавил вас в друзья.</string>
+    <string name="chat_panel_self_blocked_desc">Невозможно начать видеозвонок, так как вы добавили собеседника в черный список.</string>
+    <string name="call_start_failed_toast">Повторите попытку позже</string>
+    <string name="call_connected_toast">Соединено</string>
+    <string name="call_callee_voice_request_message">%s хочет начать голосовой звонок</string>
+    <string name="call_callee_video_request_message">%s хочет начать видеозвонок</string>
+    <string name="call_group_call_invite_busy_tip">%s начал(а) групповой звонок, но вы сейчас в другом звонке и не можете присоединиться</string>
+    <string name="call_notification_category_ongoing_call">Текущие звонки</string>
+</resources>

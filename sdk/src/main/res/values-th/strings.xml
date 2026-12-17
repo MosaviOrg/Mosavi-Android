@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sign_in_invalid_account_delete">บัญชีนี้ถูกลบไปแล้ว</string>
+    <string name="toast_network_error">ข้อผิดพลาดเครือข่าย</string>
+    <string name="chat_disappear_msg_time_unit_week_plural">{count, plural, other {# สัปดาห์}}</string>
+    <string name="chat_disappear_msg_time_unit_week_generic">สัปดาห์</string>
+    <string name="chat_disappear_msg_time_unit_day_plural">{count, plural, other {# วัน}}</string>
+    <string name="chat_disappear_msg_time_unit_day_generic">วัน</string>
+    <string name="chat_disappear_msg_time_unit_hour_plural">{count, plural, other {# ชั่วโมง}}</string>
+    <string name="chat_disappear_msg_time_unit_hour_generic">ชั่วโมง</string>
+    <string name="chat_disappear_msg_time_unit_minute_plural">{count, plural, other {# นาที}}</string>
+    <string name="chat_disappear_msg_time_unit_minute_generic">นาที</string>
+    <string name="chat_disappear_msg_time_unit_second_plural">{count, plural, other {# วินาที}}</string>
+    <string name="moments_feed_post_published_time_minutes_icu">{count, plural, other {# นาทีที่แล้ว}}</string>
+    <string name="moments_feed_post_published_time_hours_icu">{count, plural, other {# ชั่วโมงที่แล้ว}}</string>
+    <string name="moments_feed_post_published_time_yesterday">เมื่อวาน</string>
+    <string name="moments_feed_post_published_time_days_icu">{count, plural, other {# วันที่แล้ว}}</string>
+    <string name="chat_upgrade_required_to_view_message_placeholder">[โปรดอัปเดต Mosavi เป็นเวอร์ชันล่าสุดเพื่อดูข้อความประเภทนี้]</string>
+    <string name="group_member_not_in_group_or_channel_toast">สมาชิกคนนี้ไม่ได้อยู่ในกลุ่มหรือช่องนี้แล้ว</string>
+    <string name="group_manage_no_longer_admin_action_blocked">คุณไม่ได้เป็นผู้ดูแลกลุ่มอีกต่อไปแล้ว และไม่สามารถดำเนินการนี้ได้</string>
+    <string name="group_error_group_not_found_toast">ไม่พบกลุ่มนี้</string>
+    <string name="group_error_group_already_exists_toast">กลุ่มนี้มีอยู่แล้ว</string>
+    <string name="group_error_no_permission_toast">คุณไม่มีสิทธิ์ดำเนินการนี้</string>
+    <string name="group_error_owner_permission_required_toast">เฉพาะเจ้าของกลุ่มเท่านั้นที่สามารถดำเนินการนี้</string>
+    <string name="group_error_join_request_not_found_toast">คำขอเข้าร่วมกลุ่มไม่มีอยู่</string>
+    <string name="group_error_join_request_expired_toast">คำขอเข้าร่วมกลุ่มหมดอายุแล้ว</string>
+    <string name="group_error_member_limit_reached_toast">จำนวนสมาชิกกลุ่มถึงขีดจำกัดแล้ว</string>
+    <string name="channel_member_count_limit_reached_toast">ช่องนี้มีสมาชิกถึงขีดจำกัดแล้ว</string>
+    <string name="group_error_group_disbanded_toast">กลุ่มนี้ถูกยุบแล้ว</string>
+    <string name="group_error_admin_limit_reached_toast">จำนวนผู้ดูแลกลุ่มถึงขีดจำกัดแล้ว</string>
+    <string name="group_error_joined_group_limit_reached_toast">คุณเข้าร่วมกลุ่มถึงจำนวนสูงสุดแล้ว</string>
+    <string name="group_error_owned_group_limit_reached_toast">คุณเป็นเจ้าของกลุ่มถึงจำนวนสูงสุดแล้ว</string>
+    <string name="group_error_admin_role_limit_reached_toast">คุณเป็นผู้ดูแลกลุ่มถึงจำนวนสูงสุดแล้ว</string>
+    <string name="group_error_group_name_too_long_toast">ชื่อกลุ่มยาวเกินไป</string>
+    <string name="group_error_announcement_too_long_toast">ประกาศกลุ่มยาวเกินไป</string>
+    <string name="group_error_member_group_nickname_too_long_toast">ชื่อเล่นในกลุ่มยาวเกินไป</string>
+    <string name="group_error_version_mismatch_data_toast">กำลังอัปเดตข้อมูล กรุณาลองใหม่ภายหลัง</string>
+    <string name="group_error_group_member_count_mismatch_toast">จำนวนสมาชิกกลุ่มไม่ตรงกัน</string>
+    <string name="group_error_batch_operation_limit_exceeded_toast">จำนวนรายการมากเกินไป กรุณาลดจำนวนแล้วลองใหม่</string>
+    <string name="universal_fallback_action_failed_with_error_code_tip">การดำเนินการล้มเหลว โปรดลองอีกครั้งในภายหลัง</string>
+    <string name="group_transfer_invite_unavailable_toast">คำเชิญโอนนี้ใช้ไม่ได้แล้ว</string>
+    <string name="group_transfer_ownership_invitation_duplicate_request_toast">กลุ่มนี้มีคำเชิญโอนความเป็นเจ้าของที่รอการยืนยันอยู่แล้ว เจ้าของกลุ่มได้ส่งคำขอซ้ำ</string>
+    <string name="universal_service_error_submit_feedback_toast">บริการขัดข้อง โปรดส่งข้อเสนอแนะ</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_moments_comment"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="76dp"
+    android:layout_marginEnd="24dp"
+    android:background="@drawable/moments_comments_bg"
+    android:paddingVertical="4dp">
+
+    <io.mosavi.android.moments.widget.MomentsReplyTextView
+        android:id="@+id/tv_moments_comment"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:paddingHorizontal="8dp"
+        android:textColor="@color/text_color_secondary"
+        android:textSize="@dimen/font_body_medium"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="There is a large garden behind my house. It was sold along with the house long ago, and it has been years since I last saw it. It seemed to hold nothing but weeds, yet back then it was my paradise." />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.flyjingfish.openimagelib.photoview.PhotoView
+        android:id="@+id/iv_cover_fg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+    <com.flyjingfish.openimagelib.photoview.PhotoView
+        android:id="@+id/photo_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+    <com.flyjingfish.openimagelib.widget.LoadingView
+        android:id="@+id/loading_view"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_gravity="center" />
+
+    <LinearLayout
+        android:id="@+id/preview_bottom"
+        android:layout_width="wrap_content"
+        android:layout_height="56dp"
+        android:layout_gravity="end|bottom"
+        android:layout_marginEnd="16dp"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:id="@+id/preview_gallery"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center_vertical"
+            android:layout_marginEnd="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_image_preview_gallery"
+            android:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/preview_download"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center_vertical"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_image_preview_download" />
+
+        <FrameLayout
+            android:id="@+id/preview_origin"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_loading_dialog"
+                android:drawableStart="@drawable/ic_image_preview_origin"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="4dp"
+                android:text="@string/image_preview_full_photo"
+                android:textColor="@color/brand_7"
+                android:textSize="@dimen/font_mark_large" />
+        </FrameLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

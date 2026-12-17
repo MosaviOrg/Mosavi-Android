@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <!-- Launcher label fallback for languages without a translation -->
+  <string name="app_name_android_new">Mosavi</string>
+  <string name="sign_in_key_newly_variant_copy_account_list_empty_text_android" comment="sign_in_key_newly_variant_copy_account_list_empty_text_android Android newly installed variant - copy private key page in the old variant app - empty state text">No account is available for private key copying</string>
+  <string name="sign_in_emergency_copy_key_content" comment="sign_in_emergency_copy_key_content Copy private key screen shown when the Android app crashes - description">The app quit unexpectedly. Tap the avatars to copy keys, and store them securely. Do not share. Use the keys to sign in after restart or reinstall.</string>
+  <string name="sign_in_emergency_copy_key_title" comment="sign_in_emergency_copy_key_title Copy private key screen shown when the Android app crashes - title">Tap avatar to copy private key</string>
+  <string name="se_plain_text_not_supported" comment="se_plain_text_not_supported Shown when the user tries to share plain text to Mosavi from outside the app, telling them it can't be shared">Direct sharing of plain text is not supported.</string>
+  <string name="se_max_file_share_limit_android" comment="se_max_file_share_limit_android Dialog shown when the number of files the user chose to share exceeds the limit (Android)">A maximum of %s files can be shared at a time.</string>
+  <string name="se_file_format_error" comment="se_file_format_error Shown when a shared file can't be opened due to missing permission or is corrupt">File format error</string>
+  <string name="sign_in_key_newly_variant_copy_account_list_copy_success_toast_android" comment="sign_in_key_newly_variant_copy_account_list_copy_success_toast_android Android newly installed variant - private key copied toast">Account private key copied. Please return to the newly downloaded Mosavi app and use this private key to sign in.</string>
+</resources>

@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name_android_new" />
+    <string name="universal_done_button">Done</string>
+
+    <string name="sign_up_private_key_title">Private Key</string>
+    <string name="sign_up_private_key_description">The private key works similarly to a password. Please do not share your private key and keep a backup copy of it outside the application.</string>
+    <string name="system_popup_album_desc">Allow to upload photos or videos to your posts or your chats</string>
+    <string name="system_popup_storage_desc">Allow to save photos or videos or QR code to your device</string>
+    <string name="system_popup_camera_desc">You will be able send photos and videos in chats, or chat with friends via video call.</string>
+    <string name="system_popup_microphone_desc">Allow to record sound while recording a video or chat with friends via voice or video call.</string>
+    <string name="system_popup_camera_title">Allow Mosavi to access your camera</string>
+    <string name="system_popup_album_title">Allow Mosavi to access your album</string>
+    <string name="system_popup_microphone_title">Allow Mosavi to access your microphone</string>
+    <string name="system_popup_storage_title">Allow Mosavi to access your files</string>
+    <string name="system_popup_reject">Reject</string>
+    <string name="system_popup_set">Enable</string>
+    <string name="toast_copy_success">copied</string>
+
+    <string name="chat_message_menu_copy">Copy</string>
+    <string name="chat_message_menu_delete">Delete</string>
+    <string name="chat_message_menu_recall">Recall</string>
+    <string name="chat_message_menu_quote">Quote</string>
+    <string name="chat_message_menu_select_all">Select All</string>
+    <string name="chat_message_menu_silent_play">Silent Play</string>
+
+    <string name="message_tag_photo">Photo</string>
+    <string name="message_tag_video">Video</string>
+    <string name="message_tag_audio">Audio</string>
+    <string name="chat_single_content_new_added_greetings_sector">Greetings shown above</string>
+    <string name="default_notification_channel_id" translatable="false">message</string>
+    <string name="default_notification_channel_name">Message</string>
+    <string name="message_tag_new_message">You\'ve received a new message</string>
+    <string name="app_name_android" />
+    <string name="message_tag_contact">Contact Card</string>
+    <string name="message_recall_inform_self">You recalled a message</string>
+    <string name="message_recall_inform_other">Recalled a message</string>
+    <string name="message_tag_friend_invitation">send you a friend invitation</string>
+    <string name="universal_loading">loading</string>
+    <string name="toast_network_error">Network error</string>
+    <string name="chat_single_content_new_added_self_android">%s accepted your friend request. You can start chatting now.</string>
+    <string name="chat_single_content_new_added_opposite">I’ve accepted your friend request. Now let’s chat!</string>
+    <string name="message_tag_voice_call">voice call</string>
+    <string name="message_tag_video_call">video call</string>
+    <string name="message_tag_alarm_group_notice">Group Notice</string>
+    <string name="message_tag_mentioned_in_group">mentioned you in a group chat</string>
+    <string name="message_tag_file">file</string>
+    <string name="group_invitation_prompt_action">Enter to see it.</string>
+    <string name="group_invitation_sender">invited you to join the group</string>
+    <string name="group_detail_leave_popup_desc">Leaving group chat</string>
+    <string name="group_detail_clear_chat_history">Clear Chat History</string>
+    <string name="group_detail_leave">leave</string>
+    <string name="group_manage_disband_popup_desc">Disband group chat</string>
+    <string name="group_detail_delete_chat_popup_desc">Clear chat history and delete chat from chat list</string>
+    <string name="group_manage_disband_popup_btn">Disband</string>
+    <string name="group_detail_delete_chat">Delete Chat</string>
+    <string name="chat_message_menu_speaker_off">Turn Off Speaker</string>
+    <string name="chat_message_menu_speaker_on">Turn On Speaker</string>
+    <string name="audio_message_speaker_on_toast">Turn On Speaker</string>
+    <string name="audio_message_speaker_off_toast">Switch to ear speaker. Move phone to ear to hear audio</string>
+    <string name="file_preview_download_failed">Failed to download,try again later</string>
+    <string name="message_tag_group_card">group card</string>
+    <string name="chat_single_content_recall_timeout_inform">This message has passed the recall time limit. Unable to recall.</string>
+    <string name="message_tag_missed_call">Missed call</string>
+    <string name="chat_single_content_recall_popup_desc">Recall this message?</string>
+    <string name="chat_single_content_delete_popup_desc">Really want to delete this message?</string>
+    <string name="universal_sent_toast">sent</string>
+    <string name="update_toast_private_key_copied">Private key copied to clipboard for re-login</string>
+    <string name="se_recipient_limit_alert_android">Up to %s contacts</string>
+    <string name="chat_long_msg_expand">More</string>
+    <string name="multi_account_logged_in">Logged in</string>
+    <string name="multi_account_edit_accounts_clear_popup_button">Clear</string>
+    <string name="system_popup_notification_title_android">Turn On Notifications</string>
+    <string name="system_popup_notification_desc_android">Get alerts by turning on notifications.</string>
+    <string name="settings_about_v_update_latest_toast">App is up to date</string>
+    <string name="settings_about_v_update_notification_title">Mosavi update</string>
+    <string name="settings_about_v_update_notification_content">Specific system permissions may be required to install after download</string>
+    <string name="se_read_write_permission_title">Please Enable Storage Permission</string>
+    <string name="se_read_write_permission_content">Please enable the external storage read and write permission to save downloaded files.</string>
+    <string name="universal_save_button">save</string>
+    <string name="universal_i_got_it_button" comment="universal_i_got_it_button Got it">Got it</string>
+
+    <string name="chat_disappear_msg_chat_page_self_enabled_tip" comment="chat_disappear_msg_chat_page_self_enabled_tip Gray hint shown in the chat when you enable disappearing messages">You set messages to disappear after %s.</string>
+    <string name="chat_disappear_msg_chat_page_self_disabled_tip" comment="chat_disappear_msg_chat_page_self_disabled_tip Gray hint shown in the chat when you disable disappearing messages">You have turned off disappearing messages.</string>
+    <string name="chat_disappear_msg_chat_page_other_enabled_tip" comment="chat_disappear_msg_chat_page_other_enabled_tip Gray hint shown in the chat when someone else enables disappearing messages">%s set messages to disappear after %s.</string>
+    <string name="chat_disappear_msg_chat_page_other_disabled_tip" comment="chat_disappear_msg_chat_page_other_disabled_tip Gray hint shown in the chat when someone else disables disappearing messages">%s turned off disappearing messages.</string>
+    <string name="moments_feed_post_comment_reply_verb" comment="moments_feed_post_comment_reply_verb Used as &quot;Reply&quot; when replying to a specific person in a Moments post comment">Reply</string>
+    <string name="universal_shared_success_toast">Shared successfully</string>
+    <string name="universal_permission_clipboard_popup_title">Copy failed. Enable clipboard permission</string>
+    <string name="universal_permission_clipboard_popup_content">Go to Settings → Apps → Mosavi → Permissions → Other permissions, then turn on “Read clipboard” and “Write clipboard”. After enabling, copy and paste will work normally.</string>
+    <string name="scan_qr_code_camera_of_button">Settings</string>
+
+    <string name="update_popup_prompt_updatable_button_update" comment="update_popup_prompt_updatable_button_update Optional update - user version at or above the minimum updatable version - Update now button">Update</string>
+
+    <string name="sign_in_loading_profile_ing">Loading your profile...</string>
+    <string name="sign_in_loading_profile_success">Succeed to load your profile.</string>
+    <string name="sign_in_loading_contact_list_ing">Loading your contacts list...</string>
+    <string name="sign_in_loading_contact_list_success">Succeed to load your contacts list.</string>
+    <string name="sign_in_loading_chat_list_ing">Loading your chats list...</string>
+    <string name="sign_in_loading_chat_list_success">Succeed to load your chats list.</string>
+    <string name="chat_message_menu_forward" comment="chat_message_menu_forward Long-press menu - Forward">Forward</string>
+    <string name="chat_disappear_msg_forward_not_supported_toast" comment="chat_disappear_msg_forward_not_supported_toast Toast shown when the user taps Forward in the floating menu on a disappearing message, which can't be forwarded">Disappearing messages can\'t be forwarded</string>
+    <string name="group_member_not_in_group_or_channel_toast" comment="group_member_not_in_group_or_channel_toast Toast shown when the target of a group action (a member) is no longer in the group; also used for similar channel cases">The member is no longer in this group or channel.</string>
+    <string name="sign_in_keep_page_open_otherwise_login_may_fail_toast" comment="sign_in_keep_page_open_otherwise_login_may_fail_toast Toast asking to keep the page open during login, shown in the same toast as three other lines">Please keep this page open during sign-in, or sign-in may fail.</string>
+    <string name="channel_profile_leave_channel_desc" comment="channel_profile_leave_channel_desc Leave channel - Leave this channel &quot;%s&quot;">Leave this channel</string>
+    <string name="channel_profile_manage_dissolve_channel_btn" comment="channel_profile_manage_dissolve_channel_btn Channel management - Disband channel button">Dissolve Channel</string>
+    <string name="channel_profile_delete_channel_btn" comment="channel_profile_delete_channel_btn Channel info page - Delete channel button shown after leaving the channel">Delete channel</string>
+    <string name="channel_profile_leave_channel_label" comment="channel_profile_leave_channel_label Generic &quot;Leave channel&quot; text on the channel info page and in the leave flow">Leave channel</string>
+    <string name="message_tag_channel_card" comment="message_tag_channel_card Channel card">Channel card</string>
+    <string name="universal_mosavi_variant_not_allowed_toast" comment="universal_mosavi_variant_not_allowed_toast Generic toast when the Mosavi variant name check fails; use this text unless stated otherwise">Cannot contain the Mosavi brand name or similar forms</string>
+    <string name="channel_invisible_send_message_will_exit_mode_popup_content" comment="channel_invisible_send_message_will_exit_mode_popup_content Dialog content shown when, while hidden, the user taps the send button in the channel chat to send a message">Sending a message will automatically exit Invisible Mode.</string>
+    <string name="universal_cancel_button" comment="universal_cancel_button Generic cancel button">Cancel</string>
+    <string name="universal_ok_button" comment="universal_ok_button Generic confirm button">OK</string>
+    <string name="message_tag_mentioned_in_channel">mentioned you in a channel</string>
+    <string name="channel_ban_confirm_popup_content" comment="channel_ban_confirm_popup_content Confirmation dialog content before blocking">• Remove from the channel.\n• Delete their recent messages in the channel.\n• Add them to the channel ban list so they cannot rejoin.\n\nAre you sure you want to ban the selected member(s)?</string>
+    <string name="channel_profile_manage_ban_menu" comment="channel_profile_manage_ban_menu &quot;Block&quot; menu item on the channel management page">Ban</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_empty_text_android" comment="sign_in_key_newly_variant_copy_account_list_empty_text_android Android newly installed variant - copy private key page in the old variant app - empty state text">No account is available for private key copying</string>
+    <string name="sign_in_emergency_copy_key_content" comment="sign_in_emergency_copy_key_content Copy private key screen shown when the Android app crashes - description">The app quit unexpectedly. Tap the avatars to copy keys, and store them securely. Do not share. Use the keys to sign in after restart or reinstall.</string>
+    <string name="sign_in_emergency_copy_key_title" comment="sign_in_emergency_copy_key_title Copy private key screen shown when the Android app crashes - title">Tap avatar to copy private key</string>
+    <string name="se_plain_text_not_supported" comment="se_plain_text_not_supported Shown when the user tries to share plain text to Mosavi from outside the app, telling them it can't be shared">Direct sharing of plain text is not supported.</string>
+    <string name="se_max_file_share_limit_android" comment="se_max_file_share_limit_android Dialog shown when the number of files the user chose to share exceeds the limit (Android)">A maximum of %s files can be shared at a time.</string>
+    <string name="se_file_format_error" comment="se_file_format_error Shown when a shared file can't be opened due to missing permission or is corrupt">File format error</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_copy_success_toast_android" comment="sign_in_key_newly_variant_copy_account_list_copy_success_toast_android Android newly installed variant - private key copied toast">Account private key copied. Please return to the newly downloaded Mosavi app and use this private key to sign in.</string>
+    <string name="call_no_network_precheck_tip" comment="call_no_network_precheck_tip Pre-call check - no local network connection hint">No network connection. Please check your network and try again.</string>
+    <string name="universal_label_value_format" comment="universal_label_value_format Label followed by its value, e.g. alias: name or reply prefix: content">%1$s: %2$s</string>
+    <string name="universal_count_suffix_format" comment="universal_count_suffix_format Count appended after a title, e.g. Ban list (3); the leading space is intentional">" (%1$d)"</string>
+    <string name="universal_list_separator" comment="universal_list_separator Separator between items of an inline list, e.g. names of people who liked a post">", "</string>
+    <string name="universal_bullet" comment="universal_bullet Bullet symbol shown before each line of a bulleted tip list">•</string>
+</resources>

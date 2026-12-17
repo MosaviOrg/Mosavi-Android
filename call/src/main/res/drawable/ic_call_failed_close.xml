@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  "Hang up" button of the 1:1 failed screen (Figma 42239:1364): black circle + white X, converted as-is from the design SVG.
+  Does not reuse the 24dp ic_close_white from resource: scaled to 72dp its stroke width no longer matches the design, and buttons in this tier
+  (hang up / answer / close) are all full images with their own circle in the library, same as ic_conversation_call_disable.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <path
+        android:fillColor="#000000"
+        android:pathData="M71,36C71,55.33 55.33,71 36,71C16.67,71 1,55.33 1,36C1,16.67 16.67,1 36,1C55.33,1 71,16.67 71,36Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M48.914,22.586C49.695,23.367 49.695,24.633 48.914,25.414L24.914,49.414C24.133,50.195 22.867,50.195 22.086,49.414C21.305,48.633 21.305,47.367 22.086,46.586L46.086,22.586C46.867,21.805 48.133,21.805 48.914,22.586Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M22.086,22.586C22.867,21.805 24.133,21.805 24.914,22.586L48.914,46.586C49.695,47.367 49.695,48.633 48.914,49.414C48.133,50.195 46.867,50.195 46.086,49.414L22.086,25.414C21.305,24.633 21.305,23.367 22.086,22.586Z" />
+
+</vector>

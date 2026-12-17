@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:autoMirrored="true"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+
+    <group>
+
+        <clip-path android:pathData="M1,7.992h9.599v9.599h-9.599z" />
+
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M4.466,11.089L2.443,10.14C2.375,10.108 2.3,10.094 2.224,10.097C2.149,10.1 2.075,10.121 2.011,10.158C1.946,10.196 1.893,10.248 1.856,10.31C1.819,10.372 1.8,10.442 1.8,10.513V13.331C1.8,13.402 1.819,13.472 1.856,13.534C1.893,13.596 1.946,13.648 2.011,13.685C2.075,13.723 2.149,13.744 2.224,13.747C2.3,13.75 2.375,13.735 2.443,13.703L4.466,12.755V11.089Z"
+            android:strokeWidth="0.933234"
+            android:strokeColor="@color/text_color_select"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M9.8,10.255C9.8,10.034 9.706,9.822 9.539,9.666C9.373,9.51 9.147,9.422 8.911,9.422H5.355C5.12,9.422 4.894,9.51 4.727,9.666C4.56,9.822 4.466,10.034 4.466,10.255V13.589C4.466,13.81 4.56,14.021 4.727,14.178C4.894,14.334 5.12,14.422 5.355,14.422H8.911C9.147,14.422 9.373,14.334 9.539,14.178C9.706,14.021 9.8,13.81 9.8,13.589V10.255Z"
+            android:strokeWidth="0.933234"
+            android:strokeColor="@color/text_color_select"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+    </group>
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M7.824,1.992H9.471L10.294,3.757L9.265,4.286C9.706,5.053 10.429,5.673 11.323,6.051L11.941,5.169L14,5.875V7.286C14,7.474 13.913,7.653 13.759,7.785C13.604,7.918 13.395,7.992 13.177,7.992C11.57,7.909 10.055,7.324 8.918,6.349C7.78,5.373 7.098,4.075 7,2.698C7,2.511 7.087,2.331 7.241,2.199C7.396,2.067 7.605,1.992 7.824,1.992Z"
+        android:strokeWidth="1.01807"
+        android:strokeColor="@color/text_color_select"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+</vector>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/view_image_viewer_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_0"
+    tools:context=".camera.CaptureActivity">
+
+    <!-- Image area: 9:16 ratio -->
+    <ImageView
+        android:id="@+id/image_viewer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintDimensionRatio="H,9:16"
+        tools:ignore="ContentDescription" />
+
+    <!-- Black filler area -->
+    <View
+        android:id="@+id/bottom_black_area"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@android:color/black"
+        app:layout_constraintTop_toBottomOf="@id/image_viewer"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Back button fixed at the top left -->
+    <ImageButton
+        android:id="@+id/button_back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:background="@android:color/transparent"
+        android:scaleType="fitCenter"
+        app:srcCompat="@drawable/ic_back_white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="ContentDescription" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/button_complete"
+        android:layout_width="80dp"
+        android:layout_height="50dp"
+        android:text="@string/ps_send"
+        android:textSize="16sp"
+        android:textColor="@android:color/white"
+        android:background="@drawable/brand_corner4"
+        android:layout_marginEnd="26dp"
+        app:layout_constraintBottom_toBottomOf="@id/bottom_black_area"
+        app:layout_constraintEnd_toEndOf="@id/bottom_black_area"
+        app:layout_constraintTop_toTopOf="@id/bottom_black_area"
+        app:layout_constraintVertical_bias="0.5" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_moments_details_comment"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="24dp"
+    android:background="@drawable/moments_comments_bg"
+    android:paddingVertical="6dp">
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_moments_details_reply"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:src="@drawable/icon_moments_details_replies"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@id/iv_moments_details_reply_avatar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_moments_details_reply_avatar"
+        tools:visibility="visible" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_moments_details_reply_avatar"
+        android:layout_width="33dp"
+        android:layout_height="33dp"
+        android:layout_marginStart="28dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_moments_details_reply_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="16dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/text_color_moments"
+        android:textSize="@dimen/font_title_small"
+        app:layout_constraintEnd_toStartOf="@id/tv_moments_details_reply_time"
+        app:layout_constraintStart_toEndOf="@id/iv_moments_details_reply_avatar"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Alice" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_moments_details_reply_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:maxLines="1"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="@dimen/font_body_small"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_moments_details_reply_name"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="2 hours ago" />
+
+    <io.mosavi.android.moments.widget.MomentsReplyTextView
+        android:id="@+id/tv_moments_details_reply_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="8dp"
+        android:textColor="@color/text_color_secondary"
+        android:textSize="@dimen/font_body_medium"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iv_moments_details_reply_avatar"
+        app:layout_constraintTop_toBottomOf="@id/tv_moments_details_reply_time"
+        tools:text="2 hours ago" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

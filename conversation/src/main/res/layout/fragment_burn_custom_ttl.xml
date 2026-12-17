@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingVertical="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:text="@string/chat_disappear_msg_custom_time_picker_title"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="@dimen/font_title_medium" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <com.zyyoona7.wheel.WheelView
+            android:id="@+id/burn_custom_time"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            app:wv_lineSpacing="15dp"
+            app:wv_normalTextColor="@color/text_color_secondary"
+            app:wv_selectedTextColor="@color/text_color_secondary"
+            app:wv_textSize="@dimen/font_title_medium"
+            app:wv_visibleItems="3" />
+
+        <com.zyyoona7.wheel.WheelView
+            android:id="@+id/burn_custom_unit"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            app:wv_lineSpacing="15dp"
+            app:wv_normalTextColor="@color/text_color_secondary"
+            app:wv_selectedTextColor="@color/text_color_secondary"
+            app:wv_textSize="@dimen/font_title_medium"
+            app:wv_visibleItems="3" />
+    </LinearLayout>
+
+    <View
+        style="@style/Divider"
+        android:layout_height="8dp"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/burn_custom_save"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingVertical="12dp"
+        android:text="@string/universal_save_button"
+        android:textColor="@color/brand_7"
+        android:textSize="@dimen/font_mark_large" />
+
+    <View style="@style/Divider" />
+
+    <TextView
+        android:id="@+id/burn_custom_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingVertical="12dp"
+        android:text="@string/universal_cancel_button"
+        android:textColor="@color/text_color_secondary"
+        android:textSize="@dimen/font_mark_large" />
+</LinearLayout>

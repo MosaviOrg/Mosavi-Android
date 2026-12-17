@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="4dp"
+    android:layout_marginBottom="4dp">
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_moments_like"
+        android:layout_width="33dp"
+        android:layout_height="33dp" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_moments_more_likes"
+        android:layout_width="70dp"
+        android:layout_height="33dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="@color/component_stroke"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="0dp">
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_moments_more_likes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="+999"
+            android:textColor="@color/text_color_placeholder"
+            android:textSize="@dimen/font_body_medium" />
+    </androidx.cardview.widget.CardView>
+</FrameLayout>
+
+
+

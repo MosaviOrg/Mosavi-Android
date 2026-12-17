@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.flyjingfish.openimagefulllib.StandardOpenImageVideoPlayer2
+        android:id="@+id/video_player"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    </com.flyjingfish.openimagefulllib.StandardOpenImageVideoPlayer2>
+
+
+    <io.mosavi.android.media_preview.widget.VideoDownloadView
+        android:id="@+id/preview_download_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/preview_close"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="start|bottom"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_video_close" />
+
+    <ImageView
+        android:id="@+id/preview_gallery"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="end|bottom"
+        android:layout_marginEnd="56dp"
+        android:scaleType="center"
+        android:src="@drawable/ic_image_preview_gallery"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/preview_download"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="end|bottom"
+        android:scaleType="center"
+        android:src="@drawable/ic_image_preview_download" />
+</FrameLayout>

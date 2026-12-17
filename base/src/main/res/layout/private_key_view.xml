@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_color_container"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:gravity="center_vertical"
+        android:text="@string/sign_up_private_key_title"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="8dp"
+        android:text="@string/sign_up_private_key_description"
+        android:textColor="@color/text_color_primary"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginBottom="28dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        tools:ignore="RtlSymmetry">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginRight="4dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_private_key"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/et_private_key"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:ellipsize="middle"
+                android:gravity="center_vertical"
+                android:paddingVertical="10dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="0dp"
+                android:singleLine="true"
+                android:textColor="@color/text_color_primary"
+                android:textSize="14sp"
+                tools:ignore="Autofill,LabelFor,NestedWeights,TextViewEdits" />
+
+            <ImageView
+                android:id="@+id/iv_eye_private_key"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_gravity="center"
+                android:layout_marginHorizontal="6dp"
+                android:src="@drawable/ic_eye_unselected"
+                tools:ignore="ContentDescription" />
+        </LinearLayout>
+
+        <io.mosavi.android.base.widget.CopyView
+            android:id="@+id/iv_copy_private_key"
+            android:layout_width="44dp"
+            android:layout_height="44dp" />
+
+    </LinearLayout>
+</merge>

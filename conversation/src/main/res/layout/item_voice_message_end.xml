@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <LinearLayout
+        android:id="@+id/conversation_voice_item_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="39dp"
+        android:background="@drawable/bg_conversation_text_end"
+        android:gravity="end"
+        android:maxWidth="234dp"
+        android:minWidth="64dp"
+        android:orientation="horizontal"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="8dp">
+
+        <TextView
+            android:id="@+id/conversation_voice_duration"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:textColor="@color/font_gy_1"
+            android:textSize="@dimen/font_body_large"
+            tools:text="12" />
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/conversation_voice_listening"
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:layout_gravity="center_vertical"
+            android:scaleType="centerInside"
+            android:scaleX="-1"
+            android:src="@drawable/ic_voice_listening_black"
+            app:lottie_fileName="ic_voice_listening_dark.json"
+            app:lottie_loop="true" />
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:src="@drawable/ic_conversation_text_end"
+        app:layout_constraintStart_toEndOf="@id/conversation_voice_item_layout"
+        app:layout_constraintTop_toTopOf="parent" />
+</merge>

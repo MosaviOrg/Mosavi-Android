@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="10dp"
+    app:layout_behavior="@string/bottom_sheet_behavior"
+    app:layout_constraintTop_toTopOf="parent">
+
+    <TextView
+        android:id="@+id/interactive_all_message"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_container"
+        android:gravity="center"
+        android:paddingVertical="12dp"
+        android:text="@string/moments_interactions_list_more_sheet_notifications_title"
+        android:textAlignment="center"
+        android:textColor="@color/text_color_secondary"
+        android:textSize="@dimen/font_mark_large"
+        android:textStyle="bold" />
+
+    <View
+        style="@style/BottomSheetDivider"
+        android:layout_width="match_parent"
+        android:layout_height="8dp" />
+
+    <TextView
+        android:id="@+id/interactive_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_container"
+        android:gravity="center"
+        android:paddingVertical="12dp"
+        android:text="@string/universal_cancel_button"
+        android:textColor="@color/text_color_secondary"
+        android:textSize="@dimen/font_mark_large"
+        android:textStyle="bold" />
+</LinearLayout>

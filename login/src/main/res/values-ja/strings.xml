@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tos_instruction">「同意して続行」をクリックすると、EULA に同意したことになります。</string>
+    <string name="tos_link">利用規約</string>
+    <string name="landing_page_button_sign_in">ログイン</string>
+    <string name="landing_page_button_sign_up">サインアップ</string>
+    <string name="gender_option_he">男</string>
+    <string name="gender_option_she">女</string>
+    <string name="gender_selection_title">性別を設定</string>
+    <string name="sign_up_gender_option_none">選択しない</string>
+    <string name="sign_in_invalid_account_delete">アカウントは削除されました</string>
+    <string name="sign_up_page_title">サインアップ</string>
+    <string name="user_name_title">名前</string>
+    <string name="user_name_tips">エイリアスを入力</string>
+    <string name="description_title">ステータス</string>
+    <string name="description_tips">ステータスを入力</string>
+    <string name="gender_title">性別</string>
+    <string name="region_title">地域</string>
+    <string name="region_tips">地域を入力</string>
+    <string name="sign_in_title">サインイン</string>
+    <string name="sign_in_private_key_description">ログインするためにあなたの秘密鍵を入力してください</string>
+    <string name="sign_in_paste_button">クリップボードからペースト</string>
+    <string name="sign_in_start_button">今すぐ始める</string>
+    <string name="sign_up_next_button">次へ</string>
+    <string name="sign_up_welcome_page_welcome">ようこそ</string>
+    <string name="sign_up_welcome_page_desc">開始前に注意が必要なキーが2つあります。</string>
+    <string name="sign_up_public_key_title">公開鍵</string>
+    <string name="sign_up_public_key_description">公開鍵はアカウントIDと同様で、公開鍵を友人と共有することができます。</string>
+    <string name="sign_up_button_create">同意して続行</string>
+    <string name="settings_notification_pop_up_desc">「現在、通知は無効になっています。デバイスの「設定」&gt;「通知」&gt;「Mosavi」でMosavi通知を有効にしてください」</string>
+    <string name="settings_notification_pop_up_hide">二度と表示しない</string>
+    <string name="settings_notification_pop_up_ok">OK</string>
+    <string name="toast_network_error">ネットワークエラー</string>
+    <string name="multi_account_relogin_title">現在のアカウントはログイン済みです</string>
+    <string name="multi_account_relogin_content">ログインしようとしているアカウントは現在使用中のアカウントです</string>
+    <string name="universal_i_got_it_button">わかりました</string>
+    <string name="sign_in_failed_feedback_alert_title">サインインに失敗</string>
+    <string name="sign_in_failed_feedback_alert_btn">問題を報告</string>
+    <string name="universal_cancel_button">キャンセル</string>
+    <string name="settings_feedback">フィードバック</string>
+    <string name="settings_feedback_input_sug">ここに問題を入力してください。</string>
+    <string name="universal_send_button">送信</string>
+    <string name="settings_feedback_limit_popup">フィードバック送信の1日の制限に達しました。問題は受け取りましたので、心配する必要はありません。</string>
+    <string name="universal_succeed">更新完了</string>
+    <string name="video_call_toast_feature_block">通話中はこの機能を使用できません</string>
+    <string name="multi_account_switch">アカウントを切り替え</string>
+    <string name="multi_account_switch_desc">「プロフィール写真をタップして
+アカウントを切り替えます」</string>
+    <string name="multi_account_manage">管理</string>
+    <string name="multi_account_log_in">ログイン</string>
+    <string name="multi_account_sign_up">サインアップ</string>
+    <string name="multi_account_add_account">アカウントを追加</string>
+    <string name="multi_account_edit_accounts">アカウントを編集</string>
+    <string name="multi_account_edit_accounts_desc">ログイン履歴をクリアしますが、アカウントの履歴は保持されます</string>
+    <string name="multi_account_edit_accounts_clear_popup_desc">ログイン履歴の削除は履歴データを削除しません。
+次のアカウントのログイン履歴を削除します：</string>
+    <string name="multi_account_edit_accounts_clear_popup_button">クリア</string>
+    <string name="multi_account_limit_reached_popup_content_android">%s個のアカウントの上限に達しました。新しいアカウントを追加するには、右上の「管理」をタップして既存のアカウントを削除してください。削除する前に、必ずプライベートキーを保存してください。</string>
+    <string name="sign_in_temporarily_unavailable_try_again_later_popup_content">現在サインインできません。しばらくしてからもう一度お試しください。</string>
+    <string name="landing_page_new_slogan_1_privacy_protection">プライバシー保護</string>
+    <string name="landing_page_new_slogan_2_direct_messaging">暗号化プライベートチャット</string>
+    <string name="landing_page_new_slogan_3_voice_and_video_calls">音声通話とビデオ通話</string>
+    <string name="landing_page_new_slogan_4_voice_messages">音声メッセージ</string>
+    <string name="landing_page_new_slogan_5_private_group_chats">安心グループチャット</string>
+    <string name="landing_page_new_slogan_6_share_your_moments">あなたのタイムラインをシェア</string>
+    <string name="landing_page_new_slogan_loading_status_starting">起動中</string>
+</resources>

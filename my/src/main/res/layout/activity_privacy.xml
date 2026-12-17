@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".settings.GeneralActivity">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/my_settings_privacy"
+        style="@style/Toolbar"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/my_settings_blocks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <View
+        style="@style/Divider"
+        android:layout_width="match_parent" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/my_settings_channel_private"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>
+

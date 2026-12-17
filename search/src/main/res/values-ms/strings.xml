@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_section_name_contacts">Kenalan</string>
+    <string name="search_section_name_chat_history">Sejarah Sembang</string>
+    <string name="search_section_more_contacts">Lebih Banyak Kenalan</string>
+    <string name="search_section_more_chat_history">Lebih Banyak Sejarah Sembang</string>
+    <string name="search_no_result_search_pubkey">Cari Pubkey</string>
+    <string name="search_chat_history_message_count">mesej berkaitan</string>
+    <string name="universal_alias">alias</string>
+    <string name="search_no_result">Tiada hasil ditemui.</string>
+    <string name="message_tag_contact">Kad Perhubungan</string>
+    <string name="search_section_name_group_chat">Sembang Kumpulan</string>
+    <string name="search_section_more_group_chat">Lebih Banyak Sembang Kumpulan</string>
+    <string name="universal_group_member">Ahli</string>
+    <string name="universal_cancel_button">Batal</string>
+    <string name="universal_ok_button">OK</string>
+    <string name="group_transfer_invite_new_owner_popup_content">Jemput %s menjadi pemilik baharu.\nJika mereka menerimanya, anda akan melepaskan pemilikan secara automatik.</string>
+    <string name="search_section_channel_joined_title">Saluran Disertai</string>
+    <string name="search_section_channel_joined_more_btn">Lagi Saluran Disertai</string>
+    <string name="search_section_channel_not_joined_title">Saluran Awam Lain</string>
+    <string name="search_section_channel_not_joined_more_btn">Lagi Saluran Awam</string>
+    <string name="channel_share_link_landing_page_member_count">%s ahli</string>
+    <string name="chat_media_search_placeholder">Cari kandungan sembang dengan pantas</string>
+</resources>

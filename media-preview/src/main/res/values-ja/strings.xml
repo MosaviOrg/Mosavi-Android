@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="image_preview_title">画像</string>
+    <string name="image_preview_full_photo">原画を見る</string>
+    <string name="image_preview_image_saved">保存成功</string>
+    <string name="image_preview_image_save_failed">保存失敗</string>
+    <string name="image_preview_save_photo">画像を保存</string>
+    <string name="media_upload_album">アルバムから選択</string>
+    <string name="media_upload_camera">撮影</string>
+    <string name="image_preview_download_not_switch">アプリをバックグラウンドに切り替えたり閉じたりしないでください</string>
+    <string name="image_preview_qr_code">QRコード認識</string>
+    <string name="scan_qr_code_error_recognition">このQRコードを認識できません</string>
+    <string name="video_call_toast_feature_block">通話中はこの機能を使用できません</string>
+    <string name="universal_delete">削除</string>
+    <string name="message_file_upload_title_android">ファイルのアップロード</string>
+    <string name="message_file_upload_uploading_android">アップロード中</string>
+    <string name="universal_confirm_delete_action_sheet_title">削除しますか？</string>
+    <string name="universal_chat_video_unplayable_maybe_device_unsupported">この動画は再生できません。現在の端末ではサポートされていない可能性があります</string>
+    <string name="share_qr_code_open_builtin_browser_tip">内蔵ブラウザで開く</string>
+    <string name="chat_media_gallery_title">写真と動画</string>
+    <string name="chat_media_gallery_section_this_week">今週</string>
+    <string name="chat_media_gallery_section_this_month">今月</string>
+    <string name="chat_media_gallery_empty_state">コンテンツがありません</string>
+</resources>

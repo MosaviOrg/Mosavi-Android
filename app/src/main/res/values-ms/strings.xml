@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name_android_new">Mosavi</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_empty_text_android">Tiada akaun tersedia untuk menyalin kunci peribadi</string>
+    <string name="sign_in_emergency_copy_key_content">Aplikasi tersebut terhenti secara tidak dijangka. Ketik avatar untuk menyalin kekunci dan simpannya dengan selamat. Jangan kongsi. Gunakan kekunci untuk log masuk selepas mula semula atau pasang semula.</string>
+    <string name="sign_in_emergency_copy_key_title">Ketik avatar untuk menyalin kunci peribadi</string>
+    <string name="se_plain_text_not_supported">Perkongsian teks biasa secara langsung tidak disokong.</string>
+    <string name="se_max_file_share_limit_android">Maksimum fail %s boleh dikongsi pada satu masa.</string>
+    <string name="se_file_format_error">Ralat format fail</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_copy_success_toast_android">Kunci peribadi akaun telah disalin. Sila kembali ke aplikasi Mosavi yang baru dimuat turun dan log masuk menggunakan kunci peribadi ini.</string>
+</resources>

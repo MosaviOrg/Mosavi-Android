@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="image_preview_title">Photo</string>
+    <string name="image_preview_full_photo">Full image</string>
+
+    <string name="image_preview_image_saved">saved</string>
+    <string name="image_preview_image_save_failed">Failed to save</string>
+
+    <string name="image_preview_save_photo">Save Photo</string>
+    <string name="media_upload_album">Choose from Album</string>
+    <string name="media_upload_camera">Take Photo</string>
+    <string name="image_preview_download_not_switch">Please do not switch the app to desktop or kill the app</string>
+    <string name="file_size_tips_android">file size</string>
+    <string name="image_preview_qr_code">Scan QR Code</string>
+    <string name="APP_SCHEME" translatable="false">app</string>
+    <string name="NOSTR_SCHEME" translatable="false">app</string>
+    <string name="scan_qr_code_error_recognition">Unable to recognize this QR code</string>
+    <string name="video_call_toast_feature_block">You can\'t use this feature when calling</string>
+    <string name="universal_delete">delete</string>
+
+    <string name="message_file_upload_title_android">Upload File</string>
+    <string name="message_file_upload_uploading_android">Uploading</string>
+    <string name="universal_confirm_delete_action_sheet_title">Delete this item?</string>
+    <string name="universal_chat_video_unplayable_maybe_device_unsupported" comment="universal_chat_video_unplayable_maybe_device_unsupported Toast shown when a video may not play because of the device">This video can\'t be played. Your current device may not support it</string>
+    <string name="share_qr_code_open_builtin_browser_tip" comment="share_qr_code_open_builtin_browser_tip Shown when a scanned QR code is recognized as a URL, prompting the user to open it in the built-in browser">Open in Built-in Browser</string>
+    <string name="chat_media_gallery_title" comment="chat_media_gallery_title Conversation photos and videos gallery page - title">Photos and Videos</string>
+    <string name="chat_media_gallery_section_this_week" comment="chat_media_gallery_section_this_week Conversation photos and videos gallery page - this week group title">This week</string>
+    <string name="chat_media_gallery_section_this_month" comment="chat_media_gallery_section_this_month Conversation photos and videos gallery page - this month group title">This month</string>
+    <string name="chat_media_gallery_empty_state" comment="chat_media_gallery_empty_state Conversation photos and videos gallery page - empty state when there are no photos or videos">No Content</string>
+</resources>

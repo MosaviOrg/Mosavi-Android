@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_container">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/create_group_toolbar"
+        style="@style/Toolbar"
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/create_group_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="55dp"
+        android:gravity="center"
+        android:text="@string/group_create_title"
+        android:textColor="@color/text_color_primary"
+        android:textSize="@dimen/font_title_extra_large"
+        app:layout_constraintTop_toBottomOf="@id/create_group_toolbar" />
+
+    <ImageView
+        android:id="@+id/create_group_avatar"
+        android:layout_width="78dp"
+        android:layout_height="78dp"
+        android:layout_marginTop="12dp"
+        android:foreground="@drawable/ic_select_img_hint"
+        android:foregroundGravity="right|bottom"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/create_group_title"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/group_info_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:gravity="center"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="@dimen/font_body_medium"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/create_group_avatar"
+        tools:visibility="visible" />
+
+    <View
+        android:id="@+id/create_group_divider1"
+        style="@style/Divider"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/group_info_desc" />
+
+    <LinearLayout
+        android:id="@+id/create_group_name_layout"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/create_group_divider1"
+        tools:visibility="visible">
+
+        <TextView
+            android:id="@+id/create_group_name_label"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="32dp"
+            android:gravity="center"
+            android:text="@string/group_edit_info_group_name"
+            android:textColor="@color/text_color_primary"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:text="Group Name*" />
+
+        <EditText
+            android:id="@+id/create_group_name"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="32dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:hint="@string/group_create_group_name_tip"
+            android:maxLength="32"
+            android:singleLine="true"
+            android:textColor="@color/text_color_primary"
+            android:textColorHint="@color/text_color_placeholder"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/create_group_name_label"
+            tools:text="Name" />
+    </LinearLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/group_approval_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="12dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/create_group_name_layout"
+        tools:visibility="visible">
+
+        <TextView
+            android:id="@+id/group_approval_label"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/group_manage_group_allow_sharing"
+            android:textColor="@color/text_color_primary"
+            android:textSize="@dimen/font_title_medium"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="32dp"
+            android:gravity="center_vertical|start"
+            android:text="@string/group_manage_sharing_desc"
+            android:textColor="@color/text_color_placeholder"
+            android:textSize="@dimen/font_body_medium"
+            app:layout_constraintEnd_toStartOf="@id/group_approval"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/group_approval_label" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/group_approval"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/DefaultSwitchTheme"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/group_info_layout"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/create_group_name_layout"
+        tools:visibility="visible">
+
+        <ImageView
+            android:id="@+id/group_info_avatar"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_marginHorizontal="32dp"
+            android:src="@drawable/ic_default_group" />
+
+        <io.mosavi.android.base.widget.ClearEditText
+            android:id="@+id/group_info_group_name"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="32dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:drawableEnd="@drawable/ic_edit_clear"
+            android:drawablePadding="8dp"
+            android:maxLength="32"
+            android:singleLine="true"
+            android:textColor="@color/text_color_primary"
+            android:textSize="@dimen/font_body_medium" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/create_group_divider2"
+        style="@style/Divider"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="32dp"
+        app:layout_constraintTop_toBottomOf="@id/group_info_layout" />
+
+    <TextView
+        android:id="@+id/group_info_origin_group_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginVertical="16dp"
+        android:textColor="@color/text_color_primary"
+        android:textSize="@dimen/font_body_small"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/create_group_divider2"
+        tools:text="group name:"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/group_info_confirm"
+        style="@style/PositiveButton"
+        android:layout_width="match_parent"
+        android:layout_margin="32dp"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/group_join_layout"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_container"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/create_group_toolbar">
+
+        <ImageView
+            android:id="@+id/group_join_avatar"
+            android:layout_width="78dp"
+            android:layout_height="78dp"
+            android:layout_marginTop="45dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/group_join_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="@string/group_create_title"
+            android:textColor="@color/text_color_primary"
+            android:textSize="@dimen/font_title_extra_large"
+            app:layout_constraintTop_toBottomOf="@id/group_join_avatar" />
+
+        <TextView
+            android:id="@+id/group_join_ok"
+            style="@style/PositiveButton"
+            android:layout_width="match_parent"
+            android:layout_margin="32dp"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

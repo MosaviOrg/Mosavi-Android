@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sign_in_invalid_key_value">คีย์ไม่ถูกต้อง</string>
+    <string name="sign_up_next_button">ต่อไป</string>
+    <string name="group_error_app_version_too_low_toast">เวอร์ชัน App ต่ำเกินไป กรุณาอัปเดต App ก่อน</string>
+    <string name="universal_name_cannot_contain_mosavi">ชื่อไม่สามารถมี Mosavi หรือรูปแบบการเขียนที่คล้ายกัน</string>
+    <string name="call_group_version_incompatible_initiator_gray_text">ไม่สามารถเริ่มการโทรด้วยเสียงแบบกลุ่มได้ เนื่องจากแอปของสมาชิกเป็นเวอร์ชันเก่าเกินไป</string>
+    <string name="call_version_incompatible_video_gray_text">ไม่สามารถเริ่มวิดีโอคอลได้ เนื่องจากแอปของอีกฝ่ายเป็นเวอร์ชันเก่าเกินไป</string>
+    <string name="call_version_incompatible_voice_gray_text">ไม่สามารถเริ่มการโทรด้วยเสียงได้ เนื่องจากแอปของอีกฝ่ายเป็นเวอร์ชันเก่าเกินไป</string>
+    <string name="tpl_generate_key_header">, %1$s</string>
+</resources>

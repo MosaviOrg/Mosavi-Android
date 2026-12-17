@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <io.mosavi.android.home.widget.expandable.ListMoreTextView
+        android:id="@+id/conversation_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_conversation_text_end"
+        android:gravity="start"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="8dp"
+        android:textColor="@color/font_gy_1"
+        android:textSize="@dimen/font_body_large"
+        app:more_action_text="@string/chat_long_msg_expand"
+        app:more_action_text_color="@color/friend_color3"
+        app:more_action_text_fold_Lines="2"
+        app:more_action_text_maxLines="10"
+        app:more_action_text_size="16"
+        app:more_can_click="true"
+        app:more_can_fold="true"
+        tools:text="There is a large garden behind my house" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingTop="12dp"
+        android:src="@drawable/ic_conversation_text_end" />
+
+</merge>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+
+
+    <string name="tos_instruction">By clicking Accept and Continue, you are agreeing to our EULA</string>
+    <string name="tos_link">EULA (End User License Agreement)</string>
+    <string name="landing_page_button_sign_in">Log In</string>
+    <string name="landing_page_button_sign_up">Sign Up</string>
+    <string name="gender_option_he">Male</string>
+    <string name="gender_option_she">Female</string>
+    <string name="gender_selection_title">Set Gender</string>
+    <string name="sign_up_gender_option_none">Prefer not to select</string>
+    <string name="sign_in_invalid_account_delete">This account was deleted</string>
+
+    <string name="sign_up_page_title">Sign Up</string>
+    <string name="user_name_title">Name</string>
+    <string name="user_name_tips">Enter alias</string>
+    <string name="description_title">What\'s up</string>
+    <string name="description_tips">Set What\'s up</string>
+    <string name="gender_title">Gender</string>
+    <string name="region_title">Region</string>
+    <string name="region_tips">Set Region</string>
+    <string name="sign_in_title">Log In</string>
+    <string name="sign_in_private_key_description">Enter your private key to log in</string>
+    <string name="sign_in_paste_button">Paste From Clipboard</string>
+    <string name="sign_in_start_button">Accept and Continue</string>
+    <string name="sign_up_next_button">Next</string>
+    <string name="sign_up_welcome_page_welcome">Welcome</string>
+    <string name="sign_up_welcome_page_desc">Before starting, there are two very important keys that need your attention.</string>
+    <string name="sign_up_public_key_title">Public Key</string>
+    <string name="sign_up_public_key_description">This Key acts as your account id. You can share your Public Key with your friends.</string>
+    <string name="sign_up_button_create">Accept and Continue</string>
+    <string name="settings_notification_pop_up_desc">Notifications are currently disabled. Enable Mosavi notifications in your device "Settings" > "Notifications">"Mosavi"</string>
+    <string name="settings_notification_pop_up_hide">Don\'t  Show Again</string>
+    <string name="settings_notification_pop_up_ok">OK</string>
+    <string name="toast_network_error">Network error</string>
+    <string name="multi_account_relogin_title">Account Already Logged In</string>
+    <string name="multi_account_relogin_content">The account you’re trying to log in with is the one you’re currently using:</string>
+    <string name="universal_i_got_it_button" comment="universal_i_got_it_button Got it">Got It</string>
+    <string name="sign_in_failed_feedback_alert_title" comment="sign_in_failed_feedback_alert_title Title of the alert shown when login fails">Sign-in Failed</string>
+    <string name="sign_in_failed_feedback_alert_btn" comment="sign_in_failed_feedback_alert_btn Button of the alert shown when login fails">Report issue</string>
+
+    <string name="universal_cancel_button">Cancel</string>
+    <string name="settings_feedback">Feedback</string>
+    <string name="settings_feedback_input_sug">Type your problem here.</string>
+    <string name="universal_send_button">send</string>
+    <string name="settings_feedback_limit_popup">You’ve reached the daily limit for submitting feedback. We’re received your issue, so there’s no need to worry.</string>
+    <string name="universal_succeed">Update completed</string>
+    <string name="video_call_toast_feature_block">You can\'t use this feature when calling</string>
+    <string name="multi_account_switch">switch account</string>
+    <string name="multi_account_switch_desc">Tap Profile Photos to Switch Between Accounts</string>
+    <string name="multi_account_manage">Manage</string>
+    <string name="multi_account_log_in">Log in</string>
+    <string name="multi_account_sign_up">Sign up</string>
+    <string name="multi_account_add_account">Add Account</string>
+    <string name="multi_account_edit_accounts">Edit Accounts</string>
+    <string name="multi_account_edit_accounts_desc">Clear login history, but retains account’s history</string>
+    <string name="multi_account_edit_accounts_clear_popup_desc">Deleting the login history does not delete any historic data.
+Delete Login History for</string>
+    <string name="multi_account_edit_accounts_clear_popup_button">Clear</string>
+    <string name="multi_account_limit_reached_popup_content_android">You’ve reached the maximum limit of %s accounts. To add a new account, tap ‘Manage’ in the top-right corner and clear an existing account. Make sure to save its private key before clearing.</string>
+    <string name="universal_operation_failed_toast">Operation failed</string>
+    <string name="sign_in_temporarily_unavailable_try_again_later_popup_content" comment="sign_in_temporarily_unavailable_try_again_later_popup_content Shown when sign-in fails on Android because the server could not be reached">Unable to sign in right now. Please try again later.</string>
+    <string name="landing_page_new_slogan_1_privacy_protection" comment="landing_page_new_slogan_1_privacy_protection Launch carousel feature slogan 1 - privacy protection">Privacy Protection</string>
+    <string name="landing_page_new_slogan_2_direct_messaging" comment="landing_page_new_slogan_2_direct_messaging Launch carousel feature slogan 2 - encrypted direct messaging">Direct Messaging</string>
+    <string name="landing_page_new_slogan_3_voice_and_video_calls" comment="landing_page_new_slogan_3_voice_and_video_calls Launch carousel feature slogan 3 - voice and video calls">Voice &amp; Video Calls</string>
+    <string name="landing_page_new_slogan_4_voice_messages" comment="landing_page_new_slogan_4_voice_messages Launch carousel feature slogan 4 - voice messages">Voice Messages</string>
+    <string name="landing_page_new_slogan_5_private_group_chats" comment="landing_page_new_slogan_5_private_group_chats Launch carousel feature slogan 5 - private group chats">Private Group Chats</string>
+    <string name="landing_page_new_slogan_6_share_your_moments" comment="landing_page_new_slogan_6_share_your_moments Launch carousel feature slogan 6 - share your moments">Share Your Moments</string>
+    <string name="landing_page_new_slogan_loading_status_starting" comment="landing_page_new_slogan_loading_status_starting Loading status text at the bottom of the launch page - starting">Starting…</string>
+</resources>

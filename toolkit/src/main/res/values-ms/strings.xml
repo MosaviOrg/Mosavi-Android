@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="universal_cancel_button">Batal</string>
+    <string name="share_qr_code_share_desc">Imbas Kod QR untuk menambah saya sebagai rakan</string>
+    <string name="share_qr_code_switch_to_scan_button">Imbas</string>
+    <string name="share_qr_code_share_button">Simpan Imej</string>
+    <string name="scan_qr_code_camera_off">Dayakan kebenaran kamera
+ supaya anda boleh mengimbas kod QR</string>
+    <string name="scan_qr_code_camera_of_button">Tetapan</string>
+    <string name="scan_qr_code_switch_to_share_button">Kod QR Saya</string>
+    <string name="scan_qr_code_from_album">Album</string>
+    <string name="image_preview_title">Foto</string>
+    <string name="share_qr_code_page_title">Kod QR</string>
+    <string name="group_detail_QR_code_valid_date">*Sah sehingga</string>
+    <string name="group_detail_QR_code_update">dan akan dikemas kini setelah menyertai kumpulan</string>
+    <string name="contacts_group_chats_title">Sembang Kumpulan</string>
+    <string name="scan_qr_code_error_recognition">Tidak dapat mengecam kod QR ini</string>
+    <string name="update_popup_prompt_updatable_button_update">Kemas kini</string>
+    <string name="video_call_toast_feature_block">Anda tidak boleh menggunakan ciri ini semasa membuat panggilan</string>
+    <string name="image_preview_image_save_failed">Gagal menyimpan</string>
+    <string name="chat_panel_camera_tap_photo_hold_video">Ketik untuk foto, tahan untuk video</string>
+    <string name="chat_panel_camera_video_too_large_toast">Video itu terlalu besar. Sila rakam sekali lagi.</string>
+    <string name="universal_operation_error_retry">Ada masalah. Sila cuba lagi.</string>
+    <string name="chat_panel_camera_tap_photo_only">Ketik untuk foto</string>
+    <string name="channel_profile_qr_code_scan_version_required_tip">Sila gunakan Apl Mosavi versi 1.9.0 atau lebih baharu untuk mengimbas dan menyertai saluran ini</string>
+    <string name="chat_panel_camera_tap_video_only">Tahan untuk merakam video</string>
+</resources>

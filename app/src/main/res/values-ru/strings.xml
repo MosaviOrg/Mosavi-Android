@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name_android_new">Mosavi</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_empty_text_android">No account is available for private key copying</string>
+    <string name="sign_in_emergency_copy_key_content">Приложение неожиданно закрылось. Нажимайте на аватары, копируйте ключи и храните их в надежном месте. Не делитесь ими. После перезапуска/переустановки войдите с этими ключами.</string>
+    <string name="sign_in_emergency_copy_key_title">Нажмите на аватар, чтобы скопировать ключ</string>
+    <string name="se_plain_text_not_supported">Прямой обмен простым текстом не поддерживается.</string>
+    <string name="se_max_file_share_limit_android">За раз можно отправить не более %s файлов.</string>
+    <string name="se_file_format_error">Ошибка формата файла</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_copy_success_toast_android">Закрытый ключ аккаунта скопирован. Вернитесь в недавно загруженное приложение Mosavi и войдите с помощью этого закрытого ключа.</string>
+</resources>

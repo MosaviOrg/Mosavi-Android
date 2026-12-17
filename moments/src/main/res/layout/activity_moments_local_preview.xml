@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/moments_local_preview_toolbar"
+        style="@style/Toolbar"
+        android:layout_width="match_parent" />
+
+    <com.flyjingfish.openimagelib.widget.TouchCloseLayout
+        android:id="@+id/preview_root"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/gray_0">
+
+        <View
+            android:id="@+id/v_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/gray_0" />
+
+        <FrameLayout
+            android:id="@+id/fl_touch_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@+id/viewPager"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center" />
+        </FrameLayout>
+    </com.flyjingfish.openimagelib.widget.TouchCloseLayout>
+</LinearLayout>

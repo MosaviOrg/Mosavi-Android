@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <activity android:name=".ShowKeysActivity" />
+        <activity
+            android:name=".AppIntroductionActivity"
+            android:launchMode="singleTask" />
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".RegisterActivity" />
+        <activity android:name=".SwitchAccountActivity" />
+    </application>
+
+</manifest>

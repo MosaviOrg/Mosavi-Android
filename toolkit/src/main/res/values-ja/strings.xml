@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="universal_cancel_button">キャンセル</string>
+    <string name="share_qr_code_share_desc">QRコードをスキャンして友達として追加してください</string>
+    <string name="share_qr_code_switch_to_scan_button">スキャン</string>
+    <string name="share_qr_code_share_button">保存</string>
+    <string name="scan_qr_code_camera_off">カメラ権限をオンにしてQRコードをスキャンしてください</string>
+    <string name="scan_qr_code_camera_of_button">設定</string>
+    <string name="scan_qr_code_switch_to_share_button">自分のQRコード</string>
+    <string name="scan_qr_code_from_album">アルバム</string>
+    <string name="image_preview_title">画像</string>
+    <string name="share_qr_code_page_title">QRコード</string>
+    <string name="group_detail_QR_code_valid_date">*有効期限7日以内</string>
+    <string name="group_detail_QR_code_update">グループ参加時に更新されます</string>
+    <string name="contacts_group_chats_title">グループチャット</string>
+    <string name="scan_qr_code_error_recognition">このQRコードを認識できません</string>
+    <string name="update_popup_prompt_updatable_button_update">アップデート</string>
+    <string name="video_call_toast_feature_block">通話中はこの機能を使用できません</string>
+    <string name="image_preview_image_save_failed">保存失敗</string>
+    <string name="chat_panel_camera_tap_photo_hold_video">タップで撮影、長押しで録画</string>
+    <string name="chat_panel_camera_video_too_large_toast">動画が大きすぎます。再撮影してください。</string>
+    <string name="universal_operation_error_retry">操作に問題が発生しました。もう一度お試しください。</string>
+    <string name="chat_panel_camera_tap_photo_only">タップで撮影</string>
+    <string name="channel_profile_qr_code_scan_version_required_tip">Mosaviアプリのバージョン1.9.0以降でスキャンして、このチャンネルに参加してください</string>
+    <string name="chat_panel_camera_tap_video_only">長押しで動画を撮影</string>
+</resources>

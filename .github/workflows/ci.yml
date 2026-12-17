@@ -1,0 +1,49 @@
+name: CI
+
+# Runs on pull requests only: a merge into main is not built again.
+on:
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Reject local machine paths
+        run: |
+          if git grep -nIE '(/Users/|/home/)[A-Za-z0-9._-]+/|[A-Za-z]:\\Users\\' -- .; then
+            echo "::error::Local machine paths (home directories) must not be committed."
+            exit 1
+          fi
+
+      # Must match gradle/gradle-daemon-jvm.properties (toolchainVersion=21).
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # Hosted runners have 7 GB of memory or more: keep Gradle below the gradle.properties default and
+      # compile Kotlin in the Gradle process instead of a separate daemon.
+      # Lint fails the build on errors only (abortOnError defaults to true, warnings are reported):
+      # :app:lintDebug and lintDebug together cover the app and every library module.
+      - run: >-
+          ./gradlew :app:assembleDebug lintDebug --stacktrace
+          -Dorg.gradle.jvmargs="-Xmx4g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8"
+          -Pkotlin.compiler.execution.strategy=in-process
+
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: '**/build/reports/**'
+          retention-days: 7

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/add_contact_toolbar"
+        style="@style/Toolbar"
+        android:layout_width="match_parent" />
+
+    <io.mosavi.android.base.widget.SearchHintView
+        android:id="@+id/add_contact_search"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="78dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingVertical="6dp">
+
+        <TextView
+            android:id="@+id/add_contact_pubkey"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="middle"
+            android:gravity="center"
+            android:singleLine="true"
+            android:textColor="@color/text_color_secondary"
+            android:textSize="@dimen/font_body_small"
+            tools:text="pubkey" />
+
+        <io.mosavi.android.base.widget.CopyView
+            android:id="@+id/add_contact_pubkey_copy"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginHorizontal="8dp" />
+
+        <ImageView
+            android:id="@+id/add_contact_qr_code"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_add_contact_qr_code" />
+
+    </LinearLayout>
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/add_contact_scan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

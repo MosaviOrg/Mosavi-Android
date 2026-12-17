@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="20dp"
+    app:layout_behavior="@string/bottom_sheet_behavior"
+    app:layout_constraintTop_toTopOf="parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="12dp"
+        android:text="@string/universal_confirm_delete_action_sheet_title"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="12sp" />
+
+    <View
+        style="@style/BottomSheetDivider"
+        android:layout_width="match_parent" />
+
+    <TextView
+        android:id="@+id/btn_delete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingVertical="12dp"
+        android:text="@string/universal_delete"
+        android:textAlignment="center"
+        android:textColor="@color/error_color"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <View
+        style="@style/BottomSheetDivider"
+        android:layout_width="match_parent"
+        android:layout_height="8dp" />
+
+    <TextView
+        android:id="@+id/btn_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingVertical="12dp"
+        android:text="@string/universal_cancel_button"
+        android:textColor="@color/text_color_primary"
+        android:textStyle="bold" />
+</LinearLayout>

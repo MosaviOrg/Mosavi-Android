@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/conversation_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/conversation_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?android:attr/actionBarSize"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/toolbar_back"
+            android:layout_width="?android:attr/actionBarSize"
+            android:layout_height="match_parent"
+            android:scaleType="center"
+            android:src="@drawable/ic_back"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/toolbar_back_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_marginEnd="4dp"
+            android:autoSizeMaxTextSize="14sp"
+            android:autoSizeMinTextSize="8sp"
+            android:autoSizeTextType="uniform"
+            android:background="@drawable/bg_conversation_back_badge"
+            android:gravity="center"
+            android:maxWidth="30dp"
+            android:maxLength="4"
+            android:maxLines="1"
+            android:minWidth="20dp"
+            android:paddingHorizontal="3dp"
+            android:textColor="@color/white_1"
+            android:textSize="@dimen/font_title_small"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/toolbar_back"
+            app:layout_constraintEnd_toStartOf="@id/toolbar_title"
+            app:layout_constraintTop_toTopOf="@id/toolbar_back"
+            tools:text="999+"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/toolbar_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="14dp"
+            android:gravity="center"
+            android:singleLine="true"
+            android:textColor="@color/text_color_secondary"
+            android:textSize="@dimen/font_title_large"
+            app:layout_constraintBottom_toTopOf="@id/ll_subtitle"
+            app:layout_constraintEnd_toStartOf="@id/toolbar_relay_state"
+            app:layout_constraintStart_toEndOf="@id/toolbar_back"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="MossMossMossMossMossMossMossMossMoss" />
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/ll_subtitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/toolbar_relay_state"
+            app:layout_constraintStart_toEndOf="@id/toolbar_back"
+            app:layout_constraintTop_toBottomOf="@id/toolbar_title"
+            tools:visibility="visible">
+
+            <TextView
+                android:id="@+id/toolbar_subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:maxWidth="120dp"
+                android:singleLine="true"
+                android:textColor="@color/text_color_secondary"
+                android:textSize="@dimen/font_body_small"
+                android:visibility="gone"
+                tools:text="sub title"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/toolbar_burn_state"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:drawableStart="@drawable/ic_burn_open_hint"
+                android:drawablePadding="2dp"
+                android:gravity="center_vertical"
+                android:textColor="@color/bg_color_component_active"
+                android:textSize="@dimen/font_body_medium"
+                android:visibility="gone"
+                tools:text="sub title"
+                tools:visibility="visible" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <ImageView
+            android:id="@+id/toolbar_relay_state"
+            android:layout_width="?android:attr/actionBarSize"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:scaleType="center"
+            android:src="@drawable/ic_relay_connecting"
+            android:visibility="gone"
+            app:layout_constraintEnd_toStartOf="@id/toolbar_more"
+            tools:visibility="gone" />
+
+        <ImageView
+            android:id="@+id/toolbar_more"
+            android:layout_width="?android:attr/actionBarSize"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:scaleType="center"
+            android:src="@drawable/ic_menu_more"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <View
+            android:id="@+id/toolbar_divider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/divider_height"
+            android:background="@color/component_stroke"
+            app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/conversation_top_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="12dp"
+        android:background="@android:color/transparent"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/conversation_toolbar" />
+
+    <TextView
+        android:id="@+id/conversation_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_conversation_date"
+        android:elevation="6dp"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="2dp"
+        android:textColor="@color/white_1"
+        android:textSize="@dimen/font_title_small"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/conversation_top_layout"
+        tools:text="12-05"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/conversation_unread_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_conversation_unread_count"
+        android:drawableStart="@drawable/ic_conversation_unread_count"
+        android:drawablePadding="2dp"
+        android:elevation="3dp"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="10dp"
+        android:textColor="@color/brand_7"
+        android:textSize="@dimen/font_body_small"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/conversation_top_layout"
+        tools:text="999+ new messages"
+        tools:visibility="visible" />
+
+    <com.drake.brv.PageRefreshLayout
+        android:id="@+id/conversation_refresh"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingBottom="6dp"
+        app:layout_constraintBottom_toTopOf="@id/conversation_input_layout"
+        app:layout_constraintTop_toBottomOf="@id/conversation_top_layout">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/conversation_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:overScrollMode="never" />
+    </com.drake.brv.PageRefreshLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/conversation_input_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_color_enter"
+        app:layout_constraintBottom_toTopOf="@id/conversation_more_divider">
+
+        <View
+            android:id="@+id/input_divider"
+            style="@style/Divider"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/conversation_voice"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginHorizontal="8dp"
+            android:layout_marginBottom="10dp"
+            android:background="@null"
+            android:button="@drawable/bg_conversation_voice"
+            app:buttonTint="@color/text_color_primary"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <io.mosavi.android.base.widget.UniEditText
+            android:id="@+id/conversation_input"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="8dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_voice_bar_normal"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLines="9"
+            android:minHeight="36dp"
+            android:paddingHorizontal="8dp"
+            android:saveEnabled="false"
+            app:layout_constraintBottom_toTopOf="@id/conversation_quote"
+            app:layout_constraintEnd_toStartOf="@id/conversation_module_emoji"
+            app:layout_constraintStart_toEndOf="@id/conversation_voice"
+            app:layout_constraintTop_toBottomOf="@id/input_divider" />
+
+        <io.mosavi.android.home.widget.QuotedMessageLayout
+            android:id="@+id/conversation_quote"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/conversation_module_emoji"
+            app:layout_constraintStart_toEndOf="@id/conversation_voice" />
+
+        <TextView
+            android:id="@+id/conversation_voice_input"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="8dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_voice_bar"
+            android:gravity="center"
+            android:minHeight="36dp"
+            android:paddingHorizontal="8dp"
+            android:textColor="@color/text_color_primary"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@id/conversation_quote"
+            app:layout_constraintEnd_toStartOf="@id/conversation_module_emoji"
+            app:layout_constraintStart_toEndOf="@id/conversation_voice"
+            app:layout_constraintTop_toBottomOf="@id/input_divider"
+            tools:visibility="visible" />
+
+        <CheckBox
+            android:id="@+id/conversation_module_emoji"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginHorizontal="8dp"
+            android:layout_marginBottom="10dp"
+            android:background="@null"
+            android:button="@drawable/ic_conversation_module_emoji"
+            android:buttonTint="@color/text_color_secondary"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/conversation_module_more" />
+
+        <ImageView
+            android:id="@+id/conversation_module_more"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginHorizontal="8dp"
+            android:layout_marginBottom="10dp"
+            android:src="@drawable/ic_conversation_more"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/text_send" />
+
+        <TextView
+            android:id="@+id/text_send"
+            android:layout_width="60dp"
+            android:layout_height="30dp"
+            android:layout_marginVertical="10dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/bg_positive_btn"
+            android:gravity="center"
+            android:text="@string/settings_general_dedicated_send_btn"
+            android:textColor="@color/white_1"
+            android:textSize="@dimen/font_mark_large"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@+id/conversation_more_divider"
+        style="@style/Divider"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/conversation_more_layout"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/conversation_more_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_color_enter"
+        android:clipToPadding="false"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/conversation_bottom"
+        app:layout_constraintTop_toBottomOf="@id/conversation_input_layout"
+        tools:visibility="visible">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/conversation_more_recyclerx"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/bg_color_enter"
+            android:paddingHorizontal="16dp"
+            android:visibility="gone"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:visibility="visible" />
+
+        <androidx.emoji2.emojipicker.EmojiPickerView
+            android:id="@+id/conversation_more_emoji_picker"
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:clipToPadding="false"
+            android:colorControlHighlight="@color/brand_color"
+            app:emojiGridColumns="9"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/conversation_more_emoji_delete"
+            android:layout_width="52dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="10dp"
+            android:background="@drawable/bg_conversation_emoji_delete"
+            android:scaleType="center"
+            android:src="@drawable/ic_conversation_emoji_delete"
+            app:layout_constraintEnd_toStartOf="@id/conversation_more_emoji_send"
+            app:layout_constraintTop_toBottomOf="@id/conversation_more_emoji_picker" />
+
+        <TextView
+            android:id="@+id/conversation_more_emoji_send"
+            style="@style/PositiveButton"
+            android:layout_width="52dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="20dp"
+            android:background="@drawable/bg_emoji_send"
+            android:gravity="center"
+            android:text="@string/universal_send_button"
+            android:textColor="@color/text_emoji_send"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/conversation_more_emoji_picker" />
+
+        <androidx.constraintlayout.widget.Group
+            android:id="@+id/conversation_more_emoji_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:constraint_referenced_ids="conversation_more_emoji_picker,conversation_more_emoji_delete,conversation_more_emoji_send" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <FrameLayout
+        android:id="@+id/conversation_disabled_tip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_color_enter"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/conversation_bottom"
+        tools:visibility="visible">
+
+        <TextView
+            android:id="@+id/conversation_disabled_text"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:drawableStart="@drawable/ic_conversation_send_alert"
+            android:drawablePadding="8dp"
+            android:gravity="center"
+            android:text="@string/group_chat_chat_disable_exited" />
+    </FrameLayout>
+
+    <View
+        android:id="@+id/conversation_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/bg_color_enter"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+    <FrameLayout
+        android:id="@+id/conversation_voice_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

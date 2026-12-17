@@ -1,0 +1,41 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="14dp"
+    android:height="14dp"
+    android:autoMirrored="true"
+    android:viewportWidth="14"
+    android:viewportHeight="14">
+
+    <path
+        android:fillAlpha="0.35"
+        android:fillColor="#ffffff"
+        android:pathData="M7,0L7,0A7,7 0,0 1,14 7L14,7A7,7 0,0 1,7 14L7,14A7,7 0,0 1,0 7L0,7A7,7 0,0 1,7 0z" />
+
+    <path
+        android:fillColor="#D54941"
+        android:pathData="M6.048,3.33C5.802,3.576 5.76,3.836 5.76,4.184L8.289,6.25V4.258C8.289,3.91 8.151,3.576 7.905,3.33C7.659,3.084 7.325,2.945 6.977,2.945C6.628,2.945 6.295,3.084 6.048,3.33Z" />
+
+    <path
+        android:fillColor="#D54941"
+        android:pathData="M6.977,7.758C7.325,7.758 7.58,7.711 7.826,7.465L5.639,5.642L5.664,6.445C5.664,6.793 5.802,7.127 6.048,7.373C6.295,7.62 6.628,7.758 6.977,7.758Z" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M3.914,6.445C3.914,7.258 4.237,8.036 4.811,8.611C5.385,9.185 6.164,9.508 6.977,9.508M6.977,9.508C7.789,9.508 8.568,9.185 9.142,8.611M6.977,9.508V11.258M10.039,6.445C10.039,6.929 9.984,7.163 9.77,7.586M5.227,11.258H8.727M5.76,4.184C5.76,3.836 5.802,3.576 6.048,3.33C6.295,3.084 6.628,2.945 6.977,2.945C7.325,2.945 7.659,3.084 7.905,3.33C8.151,3.576 8.289,3.91 8.289,4.258V6.25L5.76,4.184ZM7.826,7.465C7.58,7.711 7.325,7.758 6.977,7.758C6.628,7.758 6.295,7.62 6.048,7.373C5.802,7.127 5.664,6.793 5.664,6.445L5.639,5.642L7.826,7.465Z"
+        android:strokeWidth="0.607639"
+        android:strokeColor="#D54941"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <path
+        android:fillColor="#D54941"
+        android:pathData="M2.844,3.086L11.351,10.378L2.844,3.086Z" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M2.844,3.086L11.351,10.378"
+        android:strokeWidth="0.559028"
+        android:strokeColor="#D54941"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+</vector>

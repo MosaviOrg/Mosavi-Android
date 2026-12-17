@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="image_preview_title">图片</string>
+    <string name="image_preview_full_photo">查看原图</string>
+    <string name="image_preview_image_saved">保存成功</string>
+    <string name="image_preview_image_save_failed">保存失败</string>
+    <string name="image_preview_save_photo">保存到手机</string>
+    <string name="media_upload_album">从手机相册选择</string>
+    <string name="media_upload_camera">拍照</string>
+    <string name="image_preview_download_not_switch">请不要将App切换到后台或关闭App</string>
+    <string name="image_preview_qr_code">识别二维码</string>
+    <string name="scan_qr_code_error_recognition">无法识别此二维码</string>
+    <string name="video_call_toast_feature_block">你正在通话中，此功能暂时无法使用</string>
+    <string name="universal_delete">删除</string>
+    <string name="message_file_upload_title_android">上传文件</string>
+    <string name="message_file_upload_uploading_android">上传中</string>
+    <string name="universal_confirm_delete_action_sheet_title">确认删除？</string>
+    <string name="universal_chat_video_unplayable_maybe_device_unsupported">该视频无法播放，当前设备可能不支持</string>
+    <string name="share_qr_code_open_builtin_browser_tip">使用内置浏览器打开</string>
+    <string name="chat_media_gallery_title">图片与视频</string>
+    <string name="chat_media_gallery_section_this_week">本周</string>
+    <string name="chat_media_gallery_section_this_month">这个月</string>
+    <string name="chat_media_gallery_empty_state">无内容</string>
+</resources>

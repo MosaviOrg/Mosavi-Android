@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="20dp"
+    app:layout_behavior="@string/bottom_sheet_behavior">
+
+    <TextView
+        android:id="@+id/gender_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="22dp"
+        android:text="@string/gender_selection_title"
+        android:textColor="@color/text_color_primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/gender_male"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:drawableEnd="@drawable/ic_selected"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="30dp"
+        android:text="@string/gender_option_he"
+        android:textColor="@color/text_color_primary"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/gender_title" />
+
+    <View
+        android:id="@+id/male_divider"
+        style="@style/BottomSheetDivider"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="30dp"
+        app:layout_constraintTop_toBottomOf="@id/gender_male" />
+
+    <TextView
+        android:id="@+id/gender_female"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="30dp"
+        android:text="@string/gender_option_she"
+        android:textColor="@color/text_color_primary"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/male_divider" />
+
+    <View
+        android:id="@+id/female_divider"
+        style="@style/BottomSheetDivider"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="30dp"
+        app:layout_constraintTop_toBottomOf="@id/gender_female" />
+
+    <TextView
+        android:id="@+id/gender_cancel"
+        style="@style/NegativeButton"
+        android:layout_width="0dp"
+        android:layout_height="46dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="10dp"
+        android:text="@string/universal_cancel_button"
+        android:textSize="17sp"
+        app:layout_constraintEnd_toStartOf="@id/gender_confirm"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/female_divider" />
+
+    <TextView
+        android:id="@+id/gender_confirm"
+        style="@style/PositiveButton"
+        android:layout_width="0dp"
+        android:layout_height="46dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="20dp"
+        android:text="@string/universal_save_button"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/gender_cancel"
+        app:layout_constraintTop_toBottomOf="@+id/female_divider" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        app:layout_constraintTop_toBottomOf="@id/gender_confirm" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

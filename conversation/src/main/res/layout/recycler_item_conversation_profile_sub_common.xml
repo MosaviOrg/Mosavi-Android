@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<io.mosavi.android.base.widget.CommonItemView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/conversation_profile_item_common"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:innerPaddingStart="20dp">
+
+</io.mosavi.android.base.widget.CommonItemView>

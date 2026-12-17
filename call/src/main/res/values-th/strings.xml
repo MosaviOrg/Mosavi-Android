@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_call_float_call_request_desc">เชิญคุณเข้าร่วมการสนทนากลุ่ม</string>
+    <string name="group_call_float_call_request_member_count_android">อื่นๆ ในการโทรจาก%s</string>
+    <string name="video_call_float_waiting">ซึ่งรอคอย...</string>
+    <string name="video_call_earpiece">หูฟัง</string>
+    <string name="video_call_speaker_on">ผู้พูด</string>
+    <string name="video_call_bluetooth">บลูทูธ</string>
+    <string name="video_call_wired_headset">หูฟังแบบมีสาย</string>
+    <string name="video_call_other_device">อุปกรณ์อื่น</string>
+    <string name="chat_panel_voice">การโทรด้วยเสียง</string>
+    <string name="chat_panel_video">การสนทนาทางวิดีโอ</string>
+    <string name="chat_panel_group_call">การโทรกลุ่ม</string>
+    <string name="call_group_member_busy_single">%s กำลังสายอยู่ ไม่สามารถเข้าร่วมได้ในขณะนี้</string>
+    <string name="call_group_member_busy_partial">สมาชิกบางคนกำลังสายอยู่ ไม่สามารถเข้าร่วมได้ในขณะนี้</string>
+    <string name="call_group_member_busy_other">สมาชิกคนอื่นกำลังสายอยู่ ไม่สามารถเข้าร่วมได้ในขณะนี้</string>
+    <string name="video_call_toast_feature_block">คุณไม่สามารถใช้ฟีเจอร์นี้ขณะโทรได้</string>
+    <string name="call_notification_category_incoming_call">สายเรียกเข้า</string>
+    <string name="call_network_self_poor_tip">เครือข่ายของคุณไม่ดี คุณภาพการโทรอาจได้รับผลกระทบ</string>
+    <string name="call_network_peer_poor_tip">เครือข่ายของอีกฝ่ายไม่ดี คุณภาพการโทรอาจได้รับผลกระทบ</string>
+    <string name="call_failed_generic_title">การโทรล้มเหลว</string>
+    <string name="call_failed_declined_title">อีกฝ่ายปฏิเสธแล้ว</string>
+    <string name="call_timeout_retry_tip">การโทรหมดเวลา กรุณาลองอีกครั้ง</string>
+    <string name="call_version_incompatible_dialog_title">ไม่สามารถโทรออกได้ในขณะนี้</string>
+    <string name="call_group_all_incompatible_dialog_title">สมาชิกที่เลือกไม่สามารถเข้าร่วมการโทรได้</string>
+    <string name="call_group_partial_incompatible_dialog_title">สมาชิกบางคนไม่สามารถเข้าร่วมการโทรได้</string>
+    <string name="call_group_partial_incompatible_dialog_desc">เวอร์ชันแอปปัจจุบันของสมาชิกบางคนยังไม่รองรับการเข้าร่วมการโทร กรุณาแจ้งให้พวกเขาอัปเดตแล้วลองอีกครั้ง</string>
+    <string name="universal_i_got_it_button">เข้าใจแล้ว</string>
+    <string name="chat_panel_oppo_blocked_desc">ไม่สามารถเริ่มการสนทนาทางวิดีโอได้ เนื่องจากอีกฝ่ายยังไม่ได้เพิ่มคุณเป็นเพื่อน</string>
+    <string name="chat_panel_self_blocked_desc">ไม่สามารถเริ่มการสนทนาทางวิดีโอได้ เนื่องจากคุณได้บล็อกผู้ใช้งานอีกฝ่ายแล้ว</string>
+    <string name="call_start_failed_toast">โปรดลองอีกครั้งในภายหลัง</string>
+    <string name="call_connected_toast">เชื่อมต่อแล้ว</string>
+    <string name="call_callee_voice_request_message">%s ต้องการเริ่มการโทรด้วยเสียง</string>
+    <string name="call_callee_video_request_message">%s ต้องการเริ่มวิดีโอคอล</string>
+    <string name="call_group_call_invite_busy_tip">%s เริ่มการโทรแบบกลุ่ม แต่คุณกำลังอยู่ในสายอื่นและไม่สามารถเข้าร่วมได้ในขณะนี้</string>
+    <string name="call_notification_category_ongoing_call">การโทรที่กำลังดำเนินอยู่</string>
+</resources>

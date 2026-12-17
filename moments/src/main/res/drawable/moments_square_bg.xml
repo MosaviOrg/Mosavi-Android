@@ -1,0 +1,19 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bottom layer: lower-half color, fills everything -->
+    <item android:id="@+id/bottom_layer">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bg_color_container"/>
+        </shape>
+    </item>
+
+    <!-- Top layer: uses ClipDrawable to show half of the solid color from the top -->
+    <item android:id="@+id/top_clip">
+        <clip
+            android:clipOrientation="vertical"
+            android:gravity="top">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/font_gy_0"/>
+            </shape>
+        </clip>
+    </item>
+</layer-list>

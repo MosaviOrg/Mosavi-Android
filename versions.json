@@ -1,0 +1,20 @@
+[
+  {
+    "versionCode": 78,
+    "versionName": "1.7.0",
+    "forceUpdate": false,
+    "packageName": "io.mosavi.android"
+  },
+  {
+    "versionCode": 91,
+    "versionName": "1.8.0",
+    "forceUpdate": true,
+    "packageName": "io.mosavi.android"
+  },
+  {
+    "versionCode": 111,
+    "versionName": "1.9.5",
+    "forceUpdate": false,
+    "packageName": "io.mosavi.android"
+  }
+]

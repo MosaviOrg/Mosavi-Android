@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="universal_cancel_button">ยกเลิก</string>
+    <string name="share_qr_code_share_desc">สแกนคิวอาร์โค้ดเพื่อเพิ่มฉันเป็นเพื่อน</string>
+    <string name="share_qr_code_switch_to_scan_button">สแกน</string>
+    <string name="share_qr_code_share_button">บันทึกภาพ</string>
+    <string name="scan_qr_code_camera_off">เปิดใช้งานการอนุญาตกล้อง
+เพื่อให้คุณสามารถสแกนคิวอาร์โค้ดได้</string>
+    <string name="scan_qr_code_camera_of_button">การตั้งค่า</string>
+    <string name="scan_qr_code_switch_to_share_button">รหัส QR ของฉัน</string>
+    <string name="scan_qr_code_from_album">อัลบั้ม</string>
+    <string name="image_preview_title">รูปถ่าย</string>
+    <string name="share_qr_code_page_title">รหัส QR</string>
+    <string name="group_detail_QR_code_valid_date">*ใช้ได้จนถึง</string>
+    <string name="group_detail_QR_code_update">และจะอัปเดตข้อมูลเมื่อเข้าร่วมกลุ่มแล้ว</string>
+    <string name="contacts_group_chats_title">แชทกลุ่ม</string>
+    <string name="scan_qr_code_error_recognition">ไม่สามารถจดจำรหัส QR นี้ได้</string>
+    <string name="update_popup_prompt_updatable_button_update">อัปเดต</string>
+    <string name="video_call_toast_feature_block">คุณไม่สามารถใช้ฟีเจอร์นี้ขณะโทรได้</string>
+    <string name="image_preview_image_save_failed">บันทึกไม่สำเร็จ</string>
+    <string name="chat_panel_camera_tap_photo_hold_video">แตะเพื่อถ่ายรูป กดค้างไว้เพื่อบันทึกวิดีโอ</string>
+    <string name="chat_panel_camera_video_too_large_toast">ไฟล์วิดีโอมีขนาดใหญ่เกินไป โปรดบันทึกใหม่อีกครั้ง</string>
+    <string name="universal_operation_error_retry">เกิดข้อผิดพลาดบางอย่าง โปรดลองใหม่อีกครั้ง</string>
+    <string name="chat_panel_camera_tap_photo_only">แตะเพื่อถ่ายรูป</string>
+    <string name="channel_profile_qr_code_scan_version_required_tip">โปรดใช้แอป Mosavi เวอร์ชัน 1.9.0 ขึ้นไปสแกนเพื่อเข้าร่วมช่องนี้</string>
+    <string name="chat_panel_camera_tap_video_only">กดค้างเพื่อบันทึกวิดีโอ</string>
+</resources>

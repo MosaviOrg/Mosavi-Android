@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="image_preview_title">รูปถ่าย</string>
+    <string name="image_preview_full_photo">ภาพเต็ม</string>
+    <string name="image_preview_image_saved">บันทึกแล้ว</string>
+    <string name="image_preview_image_save_failed">บันทึกไม่สำเร็จ</string>
+    <string name="image_preview_save_photo">บันทึกรูปภาพ</string>
+    <string name="media_upload_album">เลือกจากอัลบั้ม</string>
+    <string name="media_upload_camera">ถ่ายรูป</string>
+    <string name="image_preview_download_not_switch">โปรดอย่าสลับแอปไปยังเดสก์ท็อปหรือปิดแอป</string>
+    <string name="image_preview_qr_code">สแกนคิวอาร์โค้ด</string>
+    <string name="scan_qr_code_error_recognition">ไม่สามารถจดจำรหัส QR นี้ได้</string>
+    <string name="video_call_toast_feature_block">คุณไม่สามารถใช้ฟีเจอร์นี้ขณะโทรได้</string>
+    <string name="universal_delete">ลบ</string>
+    <string name="message_file_upload_title_android">อัปโหลดไฟล์</string>
+    <string name="message_file_upload_uploading_android">กำลังอัปโหลด</string>
+    <string name="universal_confirm_delete_action_sheet_title">ลบรายการนี้?</string>
+    <string name="universal_chat_video_unplayable_maybe_device_unsupported">วิดีโอนี้ไม่สามารถเล่นได้ อุปกรณ์ปัจจุบันอาจไม่รองรับ</string>
+    <string name="share_qr_code_open_builtin_browser_tip">เปิดในเบราว์เซอร์ในตัว</string>
+    <string name="chat_media_gallery_title">รูปภาพและวิดีโอ</string>
+    <string name="chat_media_gallery_section_this_week">สัปดาห์นี้</string>
+    <string name="chat_media_gallery_section_this_month">เดือนนี้</string>
+    <string name="chat_media_gallery_empty_state">ไม่มีเนื้อหา</string>
+</resources>

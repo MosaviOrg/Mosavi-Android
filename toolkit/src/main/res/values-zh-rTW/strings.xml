@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="universal_cancel_button">取消</string>
+    <string name="share_qr_code_share_desc">掃一掃上面的二維碼圖案，加我為朋友</string>
+    <string name="share_qr_code_switch_to_scan_button">掃一掃</string>
+    <string name="share_qr_code_share_button">保存圖片</string>
+    <string name="scan_qr_code_camera_off">點擊並開啟相機權限以掃描二維碼</string>
+    <string name="scan_qr_code_camera_of_button">去設置</string>
+    <string name="scan_qr_code_switch_to_share_button">我的二維碼</string>
+    <string name="scan_qr_code_from_album">相冊</string>
+    <string name="image_preview_title">圖片</string>
+    <string name="share_qr_code_page_title">二維碼</string>
+    <string name="group_detail_QR_code_valid_date">*該二維碼7天內有效</string>
+    <string name="group_detail_QR_code_update">重新進入將更新</string>
+    <string name="contacts_group_chats_title">群聊</string>
+    <string name="scan_qr_code_error_recognition">無法識別此二維碼</string>
+    <string name="update_popup_prompt_updatable_button_update">更新</string>
+    <string name="video_call_toast_feature_block">妳正在通話中，此功能暫時無法使用</string>
+    <string name="image_preview_image_save_failed">保存失敗</string>
+    <string name="chat_panel_camera_tap_photo_hold_video">輕觸拍照，長按攝像</string>
+    <string name="chat_panel_camera_video_too_large_toast">視頻過大，請重新拍攝。</string>
+    <string name="universal_operation_error_retry">操作出錯，請重試。</string>
+    <string name="chat_panel_camera_tap_photo_only">輕觸拍照</string>
+    <string name="channel_profile_qr_code_scan_version_required_tip">請使用 1.9.0 以上版本的摩斯 App 掃碼以加入此頻道</string>
+    <string name="chat_panel_camera_tap_video_only">長按錄影</string>
+</resources>

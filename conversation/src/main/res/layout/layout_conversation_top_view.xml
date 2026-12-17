@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <LinearLayout
+        android:id="@+id/conversation_top_group_call"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_container_radius"
+        android:drawableEnd="@drawable/ic_right_arrow"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/conversation_top_group_call_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawableEnd="@drawable/ic_right_arrow_24"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:paddingVertical="8dp"
+            android:textColor="@color/text_color_placeholder"
+            android:textSize="@dimen/font_body_medium"
+            tools:text="1 members in the call" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/conversation_top_group_callee_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <View
+            android:id="@+id/conversation_top_group_call_divider"
+            style="@style/Divider"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/conversation_top_group_call_join"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingVertical="8dp"
+            android:text="@string/universal_join_button"
+            android:textColor="@color/brand_7"
+            android:textSize="@dimen/font_body_medium"
+            tools:text="join" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/conversation_top_group_join_request"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_container_radius"
+        android:drawableStart="@drawable/ic_conversation_join_request"
+        android:drawableEnd="@drawable/ic_right_arrow_24"
+        android:drawablePadding="8dp"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="8dp"
+        android:singleLine="true"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="@dimen/font_body_medium"
+        tools:text="group join request" />
+
+    <TextView
+        android:id="@+id/conversation_top_group_notice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_container_radius"
+        android:drawableStart="@drawable/ic_conversation_notice"
+        android:drawableEnd="@drawable/ic_right_arrow_24"
+        android:drawablePadding="8dp"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="8dp"
+        android:singleLine="true"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="@dimen/font_body_medium"
+        tools:text="group notice" />
+
+    <TextView
+        android:id="@+id/conversation_top_group_tranfer_invite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_container_radius"
+        android:drawableStart="@drawable/ic_conversation_top_group_transfer"
+        android:drawableEnd="@drawable/ic_right_arrow_24"
+        android:drawablePadding="8dp"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="8dp"
+        android:singleLine="true"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="@dimen/font_body_medium"
+        tools:text="group transfer" />
+</merge>

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="contacts_tab_name">Contacts</string>
+    <string name="me_tab_my_pubkey">My Pubkey</string>
+    <string name="new_friends_title">New Friends</string>
+    <string name="tags_title">Tags</string>
+    <string name="contacts_title">Contacts</string>
+    <string name="new_friend_moss">Friend request</string>
+    <string name="new_friend_other">Other app</string>
+    <string name="contact_tab_scan_qr_code">Scan QR Code</string>
+    <string name="add_contacts_title">Add Contacts</string>
+    <string name="contact_tab_my_pubkey">My pubkey:</string>
+    <string name="contacts_search_bar_desc">Search by Pubkey</string>
+    <string name="user_profile_reply_button">Reply</string>
+    <string name="user_profile_waiting_for_confirm_button">Wating for Confirm</string>
+    <string name="user_profile_go_confirm">Go Confirm</string>
+    <string name="description_title">What\'s up</string>
+    <string name="user_profile_messages_button">Messages</string>
+    <string name="user_profile_messages_calls_button">Voice or Video Call</string>
+    <string name="send_request_title">Send Friend Request</string>
+    <string name="send_request_input_title">Send Friend Request</string>
+    <string name="alias_title">Alias</string>
+    <string name="send_request_send_button">Send</string>
+    <string name="user_profile_add_button">Add</string>
+    <string name="profile_settings_title">Settings</string>
+    <string name="edit_contacts_title">Edit Contact</string>
+    <string name="delete_contact_button">Delete Contact</string>
+    <string name="universal_delete">Delete</string>
+    <string name="delete_contact_popup_desc">You delete all the messages and history, if you want to chat with this person, you should add him/her back are you sure to continue?</string>
+    <string name="confirm_request_title">Confirm Friend Request</string>
+    <string name="remark_title">Remark</string>
+    <string name="recently_sector">recently</string>
+    <string name="overdays_sector">3 days ago</string>
+    <string name="friend_request_status_added">added</string>
+    <string name="friend_request_status_view">view</string>
+    <string name="friend_request_status_waiting">waiting</string>
+    <string name="friend_request_status_expired">expired</string>
+    <string name="user_name_title">Name</string>
+    <string name="region_title">Region</string>
+    <string name="chat_single_content_default_greetings">wants to add you</string>
+    <string name="chat_single_content_me">Me</string>
+    <string name="block_button">Block</string>
+    <string name="report_button">Report</string>
+    <string name="profile_settings_share_contact">share Contact</string>
+    <string name="universal_cancel_button">cancel</string>
+    <string name="chat_sent_to_popup_input_sug">Leave a message</string>
+    <string name="chat_sent_to_popup_title">send to</string>
+    <string name="profile_block_confirm_desc">You will not see content in your feed OR receive messages in chats and public groups from this user</string>
+    <string name="settings_blocked_list">blocked list</string>
+    <string name="profile_blocked_status">You’ve blocked this user. You won’t receive any message from this user.</string>
+    <string name="user_profile_add_blocked_desc">Unable to add blocked users as contacts. Unblock the user first.</string>
+    <string name="send_request_input_desc">I’m</string>
+    <string name="send_request_blocked_desc">Message declined by other user</string>
+    <string name="chat_panel_voice">Voice Call</string>
+    <string name="chat_panel_video">Video Call</string>
+    <string name="universal_done_button">done</string>
+    <string name="group_create_button">Create</string>
+    <string name="group_create_title">Create Group</string>
+    <string name="group_edit_info_group_name">group name</string>
+    <string name="group_create_group_name_tip">Enter group name</string>
+    <string name="group_member_list_title">Group Members</string>
+    <string name="group_manage_group_title">Manage Group</string>
+    <string name="group_manage_group_allow_sharing">Invitation Approval</string>
+    <string name="group_manage_sharing_desc">Once enabled, users who want to join need group owner or group admin approval before they enter the group</string>
+    <string name="group_select_join_request_title">Join Requests</string>
+    <string name="group_manage_disband">Disband group</string>
+    <string name="group_edit_info_title">Edit Group Info</string>
+    <string name="group_remark_title">remark</string>
+    <string name="group_alias_in_group_title">My Alias in Group</string>
+    <string name="group_remark_desc">The group name customized with your remark is only visible to you</string>
+    <string name="group_alias_in_group_desc">Editing your alias only changes your name displayed in this group. It is visible to all group memebers</string>
+    <string name="contacts_group_chats_title">group chats</string>
+    <string name="contacts_counts_group_chats">groups</string>
+    <string name="contacts_counts_friends">friends</string>
+    <string name="universal_notice">notice</string>
+    <string name="group_group_size_limit_desc">The group size limit of 200 people has been reached</string>
+    <string name="group_select_member_confirm_remove_desc">You will remove these members from this group, are you sure to process?</string>
+    <string name="group_select_member_confirm_remove_button">remove</string>
+    <string name="group_detail_leave_popup_desc">Leaving group chat</string>
+    <string name="group_detail_clear_chat_history">Clear Chat History</string>
+    <string name="group_detail_leave">leave</string>
+    <string name="group_join_request_check_join_button">join</string>
+    <string name="group_detail_group_notice">group notice</string>
+    <string name="group_notice_post_desc">All members will be notified  of this notice. Post it now?</string>
+    <string name="group_notice_post_button">post</string>
+    <string name="group_notice_clear_desc">Clear Group Notice?</string>
+    <string name="group_notice_clear_button">clear</string>
+    <string name="group_edit_info_group_input">use this</string>
+    <string name="group_notice_reject_edit">Only group owner can edit</string>
+    <string name="universal_edit_button">edit</string>
+    <string name="universal_ok_button">ok</string>
+    <string name="group_select_member_confirm_approve_button">approve</string>
+    <string name="group_select_member_confirm_approve_desc">Approve these people to the group?</string>
+    <string name="group_select_mention_all_member">all</string>
+    <string name="chat_message_menu_select_all">selectAll</string>
+    <string name="group_join_request_check_sent_toast">Request has been sent to the founder, please wait for review.</string>
+    <string name="group_select_member_list_title_add">Friends</string>
+    <string name="group_select_member_list_title_remove">remove</string>
+    <string name="group_select_member_list_title_join_request">Join Requests</string>
+    <string name="empty_list_contact_saved_group">No saved groups</string>
+    <string name="empty_list_blocklist">No blocked users</string>
+    <string name="empty_list_join_group_request">No join requests</string>
+    <string name="empty_list_friend_request">No friend requests</string>
+    <string name="se_select_chats_title">Select Chats</string>
+    <string name="se_select_chats_menu_select_from_contacts">Select from Contacts</string>
+    <string name="se_select_chats_recent_chats_title">Recent Chats</string>
+    <string name="group_call_select_member_limit">We currently supports voice call with up to 15 people.</string>
+    <string name="group_call_select_member">Select members</string>
+    <string name="video_call_toast_feature_block">You can\'t use this feature when calling</string>
+    <string name="official_team_info_about_title">about</string>
+    <string name="sign_up_next_button">Next</string>
+    <string name="se_select_chats_menu_select_group_chats">Select Group Chats</string>
+    <string name="moments_title_generic">Moments</string>
+    <string name="universal_fallback_action_failed_with_error_code_tip">Action failed. Please try again later.\nError code: </string>
+    <string name="group_join_request_check_member_limit_remaining_popup_content">The group member limit is %s; currently, only %s can be added.</string>
+    <string name="universal_i_got_it_button">Got it</string>
+
+    <string name="group_manage_admin_menu" comment="group_manage_admin_menu Menu entry for the group admin feature; also used as the group admin page title">Group Admin</string>
+    <string name="group_manage_admin_permissions_and_limit_tips" comment="group_manage_admin_permissions_and_limit_tips Description at the top of the group admin page; multiple sentences share one string">Admins can assist the group owner to manage the group chat and have permissions to issue group notices and remove group members.\nOnly the group owner has permissions to set or remove admins and disband the group chat.\nUp to %s admins can be set.</string>
+    <string name="group_manage_admin_add_member" comment="group_manage_admin_add_member Add Members button on the group admin page">Add Admin</string>
+    <string name="group_manage_admin_select_members_list_title" comment="group_manage_admin_select_members_list_title Title of the Select Group Members list opened by tapping Add Members on the group admin page">Select Members</string>
+    <string name="group_manage_admin_count_limit_exceeded_toast" comment="group_manage_admin_count_limit_exceeded_toast Toast shown when selecting more new admins than allowed in the Select Group Members list on the group admin page">The total number of admins cannot exceed %s</string>
+    <string name="group_manage_admin_remove_btn" comment="group_manage_admin_remove_btn Remove text button on the right side of the group admin list">Remove</string>
+    <string name="group_manage_admin_remove_confirm_tip" comment="group_manage_admin_remove_confirm_tip Description in the remove-admin action sheet opened by tapping Remove">After removal, “%s” will no longer be able to manage the group chat.</string>
+    <string name="group_manage_admin_remove_permissions_btn" comment="group_manage_admin_remove_permissions_btn Confirm button in the remove-admin action sheet opened by tapping Remove">Remove Admin Permissions</string>
+    <string name="group_manage_admin_removed_toast" comment="group_manage_admin_removed_toast Toast shown after confirming removal in the remove-admin action sheet">Removed</string>
+    <string name="group_manage_admin_assigned_by_owner_msg" comment="group_manage_admin_assigned_by_owner_msg Gray system message in the group when you are made a group admin">You have been set as an admin by the group owner “%s”</string>
+    <string name="universal_please_try_again_later_toast" comment="universal_please_try_again_later_toast Generic please-try-again-later text">Please try again later</string>
+    <string name="group_transfer_ownership_menu" comment="group_transfer_ownership_menu Group Info &gt; Group Management &gt; Transfer Group Ownership menu name">Transfer Ownership</string>
+    <string name="group_transfer_select_new_owner_page_title" comment="group_transfer_select_new_owner_page_title Select new owner list page - title">Select New Owner</string>
+    <string name="group_transfer_invite_new_owner_popup_content" comment="group_transfer_invite_new_owner_popup_content Confirmation popup shown when the current owner taps a member in the Select New Owner list">Invite %s to be the new owner.\nIf they accept, you’ll automatically give up ownership.</string>
+    <string name="group_transfer_ownership_menu_status_awaiting_recipient_confirmation" comment="group_transfer_ownership_menu_status_awaiting_recipient_confirmation Pending status shown to the right of the Transfer Group Ownership menu after the invitation is sent">Awaiting confirmation</string>
+    <string name="group_transfer_ownership_page_invite_pending_tips" comment="group_transfer_ownership_page_invite_pending_tips Description on the Transfer Group Ownership page">After they accept the transfer invitation, you’ll automatically give up ownership.\nBefore they accept, you can withdraw this transfer invitation</string>
+    <string name="group_transfer_ownership_page_invite_pending_expiry_text" comment="group_transfer_ownership_page_invite_pending_expiry_text Invitation expiry text on the Transfer Group Ownership page">*Transfer invitation valid until %s</string>
+    <string name="group_transfer_ownership_page_invite_pending_withdraw_btn" comment="group_transfer_ownership_page_invite_pending_withdraw_btn Withdraw invitation button on the Transfer Group Ownership page">Withdraw Invitation</string>
+    <string name="group_transfer_invite_unavailable_toast" comment="group_transfer_invite_unavailable_toast Toast shown when the backend returns an error because the transfer invitation is no longer valid (e.g. already handled, or the recipient left the group)">Transfer invitation is no longer valid.</string>
+    <string name="contacts_tab_group_notices_menu" comment="contacts_tab_group_notices_menu Group Notifications menu in the Contacts tab">Group Notices</string>
+    <string name="contacts_tab_group_notices_clear_btn" comment="contacts_tab_group_notices_clear_btn Clear button at the top right of the Group Notifications page in the Contacts tab">Clear</string>
+    <string name="contacts_tab_group_notices_clear_all_confirm_popup_content" comment="contacts_tab_group_notices_clear_all_confirm_popup_content Confirmation popup content after tapping Clear on the Group Notifications page">Clear all group notices?</string>
+    <string name="contacts_tab_group_notices_group_transfer_notice_content_initiator" comment="contacts_tab_group_notices_group_transfer_notice_content_initiator Group transfer notification content - original owner">Transfer group ownership to %s</string>
+    <string name="contacts_tab_group_notices_group_transfer_notice_content_recipient" comment="contacts_tab_group_notices_group_transfer_notice_content_recipient Group transfer notification content - recipient">%s is transferring group ownership to you</string>
+    <string name="contacts_tab_group_notices_group_transfer_status_pending_initiator" comment="contacts_tab_group_notices_group_transfer_status_pending_initiator Group transfer notification status - pending - original owner">Awaiting confirmation</string>
+    <string name="contacts_tab_group_notices_group_transfer_status_pending_recipient" comment="contacts_tab_group_notices_group_transfer_status_pending_recipient Group transfer notification status - pending - recipient">Awaiting your confirmation</string>
+    <string name="contacts_tab_group_notices_group_transfer_status_withdrawn_initiator" comment="contacts_tab_group_notices_group_transfer_status_withdrawn_initiator Group transfer notification status - withdrawn - original owner">You withdrew the invitation</string>
+    <string name="contacts_tab_group_notices_group_transfer_status_withdrawn_recipient" comment="contacts_tab_group_notices_group_transfer_status_withdrawn_recipient Group transfer notification status - withdrawn - recipient">No longer valid</string>
+    <string name="contacts_tab_group_notices_group_transfer_status_accepted_initiator" comment="contacts_tab_group_notices_group_transfer_status_accepted_initiator Group transfer notification status - accepted - original owner">Accepted</string>
+    <string name="contacts_tab_group_notices_group_transfer_status_accepted_recipient" comment="contacts_tab_group_notices_group_transfer_status_accepted_recipient Group transfer notification status - accepted - recipient">You accepted</string>
+    <string name="contacts_tab_group_notices_group_transfer_status_declined_initiator" comment="contacts_tab_group_notices_group_transfer_status_declined_initiator Group transfer notification status - declined - original owner">Declined</string>
+    <string name="contacts_tab_group_notices_group_transfer_status_declined_recipient" comment="contacts_tab_group_notices_group_transfer_status_declined_recipient Group transfer notification status - declined - recipient">You declined</string>
+    <string name="contacts_tab_group_notices_group_transfer_status_expired" comment="contacts_tab_group_notices_group_transfer_status_expired Group transfer notification status - expired; shared by the original owner and the recipient">Expired</string>
+    <string name="group_transfer_ownership_page_withdraw_invitation_confirm_popup_content" comment="group_transfer_ownership_page_withdraw_invitation_confirm_popup_content Confirmation popup content for withdrawing a group transfer invitation">Withdraw the group ownership transfer invitation sent to “%s”?</string>
+    <string name="group_transfer_ownership_success_push_content" comment="group_transfer_ownership_success_push_content Push notification content received by the original owner after the recipient accepts (group name not included)">Group ownership transfer successful</string>
+    <string name="universal_user_submitted_action_not_applied_error_code_toast" comment="universal_user_submitted_action_not_applied_error_code_toast Toast shown when an action submitted to the backend has no effect (e.g. a management action by the former owner after the group was transferred)">Action wasn’t applied.\nError code: </string>
+    <string name="group_transfer_ownership_invitation_declined_push_content" comment="group_transfer_ownership_invitation_declined_push_content Push notification content received by the original owner after the recipient declines (group name not included)">The recipient declined the group ownership transfer invitation</string>
+    <string name="group_transfer_ownership_invitation_expired_push_content" comment="group_transfer_ownership_invitation_expired_push_content Push notification content received by the original owner when the transfer expires (group name not included)">Your group ownership transfer invitation has expired</string>
+    <string name="group_chat_group_transfer_ownership_invitation_banner" comment="group_chat_group_transfer_ownership_invitation_banner Group transfer invitation banner shown at the top when the recipient enters the group">Transfer Ownership Invitation</string>
+    <string name="group_transfer_recipient_invitation_no_longer_valid_toast" comment="group_transfer_recipient_invitation_no_longer_valid_toast Toast shown when the recipient acts on a group transfer that has just become invalid">This group ownership transfer invitation is no longer valid.</string>
+    <string name="group_transfer_ownership_page_invite_pending_accept_btn" comment="group_transfer_ownership_page_invite_pending_accept_btn Recipient primary button on the Transfer Group Ownership page - accept invitation">Accept</string>
+    <string name="group_transfer_ownership_page_invite_pending_decline_btn" comment="group_transfer_ownership_page_invite_pending_decline_btn Recipient text button on the Transfer Group Ownership page - decline">Decline</string>
+    <string name="group_transfer_ownership_invitation_update_app_push_content" comment="group_transfer_ownership_invitation_update_app_push_content Push notification received by a recipient whose app version does not support group transfer">Group ownership transfer invitation received. Please update the app to respond.</string>
+    <string name="contacts_tab_group_notices_page_empty_text" comment="contacts_tab_group_notices_page_empty_text Empty-state text on the Group Notifications page; also to be used for channel notifications">No notices yet</string>
+    <string name="group_transfer_ownership_page_invite_pending_tips_recipient" comment="group_transfer_ownership_page_invite_pending_tips_recipient Description on the Transfer Group Ownership page - recipient view">After you accept the invitation, you’ll become the new owner\nBefore you accept, they can withdraw the transfer</string>
+    <string name="group_qrcode_or_card_version_outdated_toast" comment="group_qrcode_or_card_version_outdated_toast Version 1.8.0+ added new fields, so group QR codes and group cards from older versions cannot be used; this toast is shown in that case">The app version used to generate this QR code or group card is outdated. Please ask them to upgrade and regenerate it.</string>
+    <string name="universal_group_chat_not_member_toast">You are no longer in this Group.</string>
+
+    <string name="channel_create_channel_guide_title">Better Connections</string>
+    <string name="channel_create_channel_guide_feature_desc" comment="channel_create_channel_guide_feature_desc Channel guide page - feature overview (four sentences joined by line breaks, no bullet dots)">Open Community: Join freely, built for large-scale communities\nPrivacy First: Use Invisible Mode to participate without revealing your identity\nFocused Discussions: Use mute-all to reduce flooding and keep discussions on track\nCommunity Safety: One-tap blacklist to remove violators and prevent them from rejoining</string>
+    <string name="channel_create_channel_guide_create_btn">Create Now</string>
+
+    <string name="channel_create_channel_page_title">Create Channel</string>
+    <string name="channel_create_channel_name_input_label">Channel Name*</string>
+    <string name="channel_create_channel_name_input_hint">Enter name</string>
+    <string name="channel_create_channel_desc_input_label">Description</string>
+    <string name="channel_create_channel_desc_input_hint">Add description</string>
+    <string name="channel_create_channel_success_toast" comment="channel_create_channel_success_toast Toast shown after the channel is created, before any members are added">Channel created. Please select channel members.</string>
+    <string name="channel_add_channel_members_page_title" comment="channel_add_channel_members_page_title Title of the member selection page when adding people to a channel">Select Channel Members</string>
+    <string name="channel_add_channel_members_loading_desc_toast" comment="channel_add_channel_members_loading_desc_toast Description appended to the existing loading text when adding people to a channel">If any invitees require their own consent before being added to the channel, channel cards will be sent to them via direct message, and they can decide whether to join the channel.</string>
+    <string name="channel_share_link_landing_page_member_count" comment="channel_share_link_landing_page_member_count Member count on the channel share link landing page">%s members</string>
+    <string name="channel_profile_manage_page_title" comment="channel_profile_manage_page_title Channel management menu entry on the channel info page; also the channel management page title">Channel Management</string>
+    <string name="channel_profile_manage_public_search_switch_label" comment="channel_profile_manage_public_search_switch_label Label of the public search switch on the channel management page">Publicly Searchable</string>
+    <string name="channel_profile_manage_public_search_switch_desc" comment="channel_profile_manage_public_search_switch_desc Description of the public search switch on the channel management page">When enabled, non-members can find this channel in search.</string>
+    <string name="channel_profile_manage_mute_all_members_switch_label" comment="channel_profile_manage_mute_all_members_switch_label Label of the Mute All Members switch on the channel management page">Mute All Members</string>
+    <string name="channel_profile_manage_mute_all_members_enabled_toast" comment="channel_profile_manage_mute_all_members_enabled_toast Toast shown to the owner/admin who enabled Mute All Members">Muted all members. Only the channel owner and admins can send messages.</string>
+    <string name="channel_profile_manage_ban_menu" comment="channel_profile_manage_ban_menu Block menu on the channel management page">Ban</string>
+    <string name="channel_profile_manage_ban_list_page_title" comment="channel_profile_manage_ban_list_page_title Channel blocklist page title">Channel Ban List</string>
+    <string name="channel_profile_manage_ban_list_empty_text" comment="channel_profile_manage_ban_list_empty_text Empty-state text when the channel blocklist is empty">No one has been banned yet</string>
+    <string name="channel_profile_manage_ban_list_remove_btn" comment="channel_profile_manage_ban_list_remove_btn Remove from Blocklist button at the bottom of the channel blocklist page">Unban</string>
+    <string name="channel_profile_manage_ban_select_members_page_title" comment="channel_profile_manage_ban_select_members_page_title Select Members to Block page title">Select Members to Ban</string>
+    <string name="channel_profile_manage_ban_remove_members_page_title" comment="channel_profile_manage_ban_remove_members_page_title Select Members to Unblock page title">Select Members to Remove</string>
+    <string name="channel_ban_confirm_popup_content" comment="channel_ban_confirm_popup_content Confirmation popup content before blocking (title reuses Block); lists the consequences on separate lines">• Remove from the channel.\n• Delete their recent messages in the channel.\n• Add them to the channel ban list so they cannot rejoin.\n\nAre you sure you want to ban the selected member(s)?</string>
+    <string name="channel_profile_manage_ban_list_remove_popup_content" comment="channel_profile_manage_ban_list_remove_popup_content Confirmation popup content when tapping Remove from Blocklist with members selected">After removal from the ban list, these users will be able to join the channel again.\nAre you sure you want to continue removing them?</string>
+    <string name="channel_profile_manage_admin_menu" comment="channel_profile_manage_admin_menu Channel info page - Channel Management - channel admin menu entry; also used as the channel admin page title">Channel Admin</string>
+    <string name="channel_profile_manage_admin_count_limit_exceeded_toast" comment="channel_profile_manage_admin_count_limit_exceeded_toast Shown when selecting more new admins than allowed in the channel admin member list; %s is the admin limit">The total number of admins cannot exceed %s</string>
+    <string name="channel_profile_manage_admin_select_members_list_title" comment="channel_profile_manage_admin_select_members_list_title Title of the Select Channel Members list opened by tapping Add Members on the channel admin page">Select Members</string>
+    <string name="channel_profile_manage_admin_add_member" comment="channel_profile_manage_admin_add_member Add Members entry as the first item of the channel admin list">Add Admin</string>
+    <string name="channel_profile_manage_admin_limit_reached_tip" comment="channel_profile_manage_admin_limit_reached_tip Disabled hint on the first list entry when the channel admin limit is reached; %s is the admin limit">Admin limit reached (%s)</string>
+    <string name="channel_invisible_restricted_action_toast" comment="channel_invisible_restricted_action_toast Unless stated otherwise, any action by an invisible member that could reveal their nickname is rejected with this toast">This action isn\'t available in Invisible Mode.\nTo turn off Invisible Mode, send any message in this channel.</string>
+    <string name="channel_transfer_ownership_transfer_menu" comment="channel_transfer_ownership_transfer_menu Channel Info &gt; Channel Management &gt; Transfer Channel Ownership menu name">Transfer Ownership</string>
+    <string name="channel_profile_manage_dissolve_channel_btn" comment="channel_profile_manage_dissolve_channel_btn Channel management - disband channel button">Dissolve Channel</string>
+    <string name="channel_preview_page_join_option_public_title" comment="channel_preview_page_join_option_public_title Public join option - title">Join Publicly</string>
+    <string name="channel_preview_page_join_option_public_desc" comment="channel_preview_page_join_option_public_desc Public join option - description">All channel members can view your profile</string>
+    <string name="channel_preview_page_join_option_invisible_title" comment="channel_preview_page_join_option_invisible_title Invisible join option - title">Join in Invisible Mode</string>
+    <string name="channel_preview_page_join_option_invisible_desc" comment="channel_preview_page_join_option_invisible_desc Invisible join option - description">Other channel members, except the channel owner and admins, cannot view your profile.\nBut if you send a message in the channel, Invisible Mode will be turned off.</string>
+    <string name="channel_preview_page_join_channel_btn" comment="channel_preview_page_join_channel_btn Join This Channel button">Join This Channel</string>
+    <string name="channel_profile_info_edit_page_title" comment="channel_profile_info_edit_page_title Edit Channel Info - title of the channel info edit page for the owner/admin">Edit Channel Info</string>
+    <string name="channel_profile_announcement_entry_label" comment="channel_profile_announcement_entry_label Channel Announcement label on the channel info page">Channel Announcement</string>
+    <string name="channel_profile_announcement_edit_permission_footer_label" comment="channel_profile_announcement_edit_permission_footer_label Edit permission note at the bottom of the channel announcement page">Only the channel owner and admins can edit</string>
+    <string name="channel_profile_remark_visible_only_to_you_tip" comment="channel_profile_remark_visible_only_to_you_tip &quot;Channel remark visible only to you&quot; text">Your note for the channel is only visible to you</string>
+    <string name="channel_profile_my_nickname_entry_label" comment="channel_profile_my_nickname_entry_label Title of the My Nickname in This Channel feature on the channel info page">My Nickname in This Channel</string>
+    <string name="channel_profile_my_nickname_visibility_tip" comment="channel_profile_my_nickname_visibility_tip Channel nickname description: once changed it is shown only in this channel and is visible to channel members">After you change your nickname, it will only be shown in this channel and will be visible to channel members, unless Stealth Mode is enabled</string>
+    <string name="channel_terms_channel_titlecase" comment="channel_terms_channel_titlecase Channel (capitalized)">Channel</string>
+    <string name="universal_search" comment="universal_search Search">Search</string>
+
+    <string name="channel_profile_info_entry_label" comment="channel_profile_info_entry_label Menu title for viewing/editing channel info on the channel info page">Channel Info</string>
+    <string name="channel_profile_announcement_publish_confirm_popup_content" comment="channel_profile_announcement_publish_confirm_popup_content Confirmation popup content after tapping Done while editing the channel announcement">Publishing this announcement will notify all channel members</string>
+    <string name="channel_profile_announcement_clear_confirm_popup_content" comment="channel_profile_announcement_clear_confirm_popup_content Confirmation popup content after tapping Done while clearing the channel announcement">Clear the channel announcement?</string>
+    <string name="channel_invite_check_member_limit_remaining_popup_content" comment="channel_invite_check_member_limit_remaining_popup_content Popup shown when the selected contacts exceed the number that can currently be added to the channel">The channel member limit is %s; currently, only %s can be added.</string>
+    <string name="contacts_tab_channel_notices_title" comment="contacts_tab_channel_notices_title Channel Notifications title in the Contacts tab">Channel Notices</string>
+    <string name="contacts_tab_channel_notices_clear_all_confirm_popup_content" comment="contacts_tab_channel_notices_clear_all_confirm_popup_content Confirmation popup content after tapping Clear on the Channel Notifications page">Clear all channel notices?</string>
+    <string name="channel_profile_member_avatars_label" comment="channel_profile_member_avatars_label Title of the channel member avatar section">Channel Members</string>
+    <string name="channel_profile_member_list_tab_all" comment="channel_profile_member_list_tab_all Channel member list tab - All">All</string>
+    <string name="channel_profile_member_list_tab_invisible" comment="channel_profile_member_list_tab_invisible Channel member list tab - Invisible members">Invisible</string>
+    <string name="channel_profile_member_list_invisible_empty" comment="channel_profile_member_list_invisible_empty Empty-state text for the Invisible tab of the channel member list">No invisible members</string>
+    <string name="empty_list_no_removable_members" comment="empty_list_no_removable_members Empty-list text when there are no removable members">No members can be removed</string>
+    <string name="empty_list_no_selectable_members" comment="empty_list_no_selectable_members Empty-list text when there are no selectable members (translations are overridden in app/values-XX)">No selectable members</string>
+    <string name="channel_profile_member_list_owner_section_header" comment="channel_profile_member_list_owner_section_header Channel member list section header - Owner">Channel Owner</string>
+    <string name="channel_profile_member_list_admin_section_header" comment="channel_profile_member_list_admin_section_header Channel member list section header - Channel admins">Channel Admins</string>
+    <string name="channel_member_role_badge_owner" comment="channel_member_role_badge_owner Inline role badge in the channel member list - Owner (English for all languages except Chinese)">Owner</string>
+    <string name="channel_member_role_badge_admin" comment="channel_member_role_badge_admin Inline role badge in the channel member list - Admin (English for all languages except Chinese)">Admin</string>
+    <string name="universal_alias" comment="universal_alias Contact alias">alias</string>
+    <string name="channel_member_list_remove_confirm_popup_content" comment="channel_member_list_remove_confirm_popup_content Confirmation popup content when the owner/admin removes channel members from the member list/avatar section">Are you sure you want to remove these channel members?</string>
+    <string name="channel_transfer_invite_new_owner_confirm_popup_content" comment="channel_transfer_invite_new_owner_confirm_popup_content Confirmation popup shown when the current owner taps a member in the Select New Channel Owner list">Invite %s to be the new owner.\nIf they accept, you’ll automatically give up ownership.</string>
+    <string name="empty_list_contact_saved_channel" comment="empty_list_contact_saved_channel Contacts - saved channels">No saved channels</string>
+    <string name="channel_transfer_ownership_page_invite_pending_tips_recipient" comment="channel_transfer_ownership_page_invite_pending_tips_recipient Description on the Transfer Channel Ownership page - recipient view">After you accept the invitation, you’ll become the new owner\nBefore you accept, they can withdraw the transfer</string>
+    <string name="channel_transfer_ownership_page_invite_pending_expiry_text" comment="channel_transfer_ownership_page_invite_pending_expiry_text Invitation expiry text on the Transfer Channel Ownership page">*Transfer invitation valid until %s</string>
+    <string name="channel_transfer_ownership_page_invite_pending_tips" comment="channel_transfer_ownership_page_invite_pending_tips Description on the Transfer Channel Ownership page - original owner view">After they accept the transfer invitation, you’ll automatically give up ownership.\nBefore they accept, you can withdraw this transfer invitation</string>
+    <string name="channel_transfer_ownership_page_withdraw_invitation_confirm_popup_content" comment="channel_transfer_ownership_page_withdraw_invitation_confirm_popup_content Confirmation popup content for withdrawing a channel transfer invitation">Withdraw the channel ownership transfer invitation sent to “%s”?</string>
+    <string name="se_select_chats_menu_select_channel_chats" comment="se_select_chats_menu_select_channel_chats Menu for choosing share recipients from channels saved in Contacts">Select Channel Chats</string>
+    <string name="channel_terms_channel_count_text" comment="channel_terms_channel_count_text Channel count text (one string for singular and plural to avoid errors when machine-translating new languages)">%s channel(s)</string>
+    <string name="universal_batch_member_count_limit_popup_content" comment="universal_batch_member_count_limit_popup_content Popup content when a single batch operation exceeds the member limit">The limit for a single batch operation is %s people. If this number is exceeded, please proceed in batches.</string>
+    <string name="channel_member_count_limit_reached_toast" comment="channel_member_count_limit_reached_toast Toast shown when the user tries to join or invite others to a channel that has reached its member limit">This channel has reached its member limit</string>
+    <string name="channel_terms_channels_titlecase_plural" comment="channel_terms_channels_titlecase_plural Channels (capitalized, plural)">Channels</string>
+    <string name="channel_transfer_select_new_owner_page_title" comment="channel_transfer_select_new_owner_page_title Select new channel owner list page - title">Select New Owner</string>
+    <string name="channel_profile_manage_admin_permissions_and_limit_tips" comment="channel_profile_manage_admin_permissions_and_limit_tips Channel info - Channel Management - description at the top of the channel admin page; multiple sentences share one string">Admins can assist the channel owner in managing the channel and have permissions to publish channel announcements, mute all members, and ban channel members.\nOnly the channel owner has permissions to assign or remove channel admins and dissolve the channel.\nUp to %s admins can be set.</string>
+    <string name="contacts_tab_channel_notices_channel_transfer_notice_content_initiator" comment="contacts_tab_channel_notices_channel_transfer_notice_content_initiator Channel transfer notification content - original owner">Transfer channel ownership to %s</string>
+    <string name="contacts_tab_channel_notices_channel_transfer_notice_content_recipient" comment="contacts_tab_channel_notices_channel_transfer_notice_content_recipient Channel transfer notification content - recipient">%s is transferring channel ownership to you</string>
+    <string name="universal_channel_chat_not_member_toast" comment="universal_channel_chat_not_member_toast Toast shown when an action would normally open a channel chat but the user is no longer in that channel (left or removed by the owner)">You are no longer in this channel</string>
+    <string name="channel_profile_manage_admin_remove_confirm_tip" comment="channel_profile_manage_admin_remove_confirm_tip Channel info - Channel Management - description in the remove-admin action sheet opened by tapping Remove">After removal, “%s” will no longer be able to manage the channel.</string>
+    <string name="channel_profile_manage_admin_remove_permissions_btn" comment="channel_profile_manage_admin_remove_permissions_btn Channel info - Channel Management - confirm button in the remove-admin action sheet opened by tapping Remove">Remove Admin Permissions</string>
+    <string name="call_group_invite_version_banner_tip" comment="call_group_invite_version_banner_tip Group voice call invite popup - top reminder banner">If any member can\'t join the voice call, please remind them to update to the latest version.</string>
+</resources>

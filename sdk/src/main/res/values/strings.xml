@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="BUILD_INFO" translatable="false">build</string>
+    <string name="sign_in_invalid_account_delete">This account was deleted</string>
+    <string name="universal_network_unstable_tip" comment="universal_network_unstable_tip Network timeout tip: the network seems unstable, please try again later">The network seems unstable. Please try again later.</string>
+    <string name="universal_server_error_generic_tip" comment="universal_server_error_generic_tip Error code returned by the server, not caused by user action; shown on screen when no single-button dialog is triggered">Error code:</string>
+    <string name="toast_network_error">Network error</string>
+
+    <string name="chat_disappear_msg_time_unit_week_plural" comment="chat_disappear_msg_time_unit_week_plural Week, plural; use this key when the number and unit are on the same screen">{count, plural, one {# week} other {# weeks}}</string>
+    <string name="chat_disappear_msg_time_unit_week_generic" comment="chat_disappear_msg_time_unit_week_generic Week, generic; use this key when the number and unit are separate, e.g. in a custom picker">Weeks</string>
+    <string name="chat_disappear_msg_time_unit_day_plural" comment="chat_disappear_msg_time_unit_day_plural Day, plural">{count, plural, one {# day} other {# days}}</string>
+    <string name="chat_disappear_msg_time_unit_day_generic" comment="chat_disappear_msg_time_unit_day_generic Day, generic">Days</string>
+    <string name="chat_disappear_msg_time_unit_hour_plural" comment="chat_disappear_msg_time_unit_hour_plural Hour, plural">{count, plural, one {# hour} other {# hours}}</string>
+    <string name="chat_disappear_msg_time_unit_hour_generic" comment="chat_disappear_msg_time_unit_hour_generic Hour, generic">Hours</string>
+    <string name="chat_disappear_msg_time_unit_minute_plural" comment="chat_disappear_msg_time_unit_minute_plural Minute, plural">{count, plural, one {# minute} other {# minutes}}</string>
+    <string name="chat_disappear_msg_time_unit_minute_generic" comment="chat_disappear_msg_time_unit_minute_generic Minute, generic">Minutes</string>
+    <string name="chat_disappear_msg_time_unit_second_plural" comment="chat_disappear_msg_time_unit_second_plural Second, plural">{count, plural, one {# second} other {# seconds}}</string>
+
+    <string name="moments_feed_post_published_time_minutes_icu" comment="moments_feed_post_published_time_minutes_icu Moments square post time shown as xx ago - minutes">{count, plural, one {# minute ago} other {# minutes ago}}</string>
+    <string name="moments_feed_post_published_time_hours_icu" comment="moments_feed_post_published_time_hours_icu Moments square post time shown as xx ago - hours">{count, plural, one {# hour ago} other {# hours ago}}</string>
+    <string name="moments_feed_post_published_time_yesterday" comment="moments_feed_post_published_time_yesterday Moments square post time shown as yesterday">Yesterday</string>
+    <string name="moments_feed_post_published_time_days_icu" comment="moments_feed_post_published_time_days_icu Moments square post time shown as xx ago - days">{count, plural, one {# day ago} other {# days ago}}</string>
+    <string name="chat_upgrade_required_to_view_message_placeholder">[Please update to the latest version of Mosavi to view this type of message.]</string>
+    <string name="group_member_not_in_group_or_channel_toast" comment="group_member_not_in_group_or_channel_toast Client text for Group service error code 6603 member not found; also used for similar channel cases">The member is no longer in this group or channel.\nError code:</string>
+    <string name="group_manage_no_longer_admin_action_blocked" comment="group_manage_no_longer_admin_action_blocked Toast shown when the action requires group admin rights but the submitter is no longer an admin">You are no longer a group admin and cannot perform this action.</string>
+    <string name="group_error_group_not_found_toast" comment="group_error_group_not_found_toast Client text for Group service error code 6601 group not found">Group does not exist.\nError code:</string>
+    <string name="group_error_group_already_exists_toast" comment="group_error_group_already_exists_toast Client text for Group service error code 6602 group already exists">Group already exists.\nError code:</string>
+    <string name="group_error_no_permission_toast" comment="group_error_no_permission_toast Client text for Group service error code 6604 insufficient permission">You do not have permission to perform this action.\nError code:</string>
+    <string name="group_error_owner_permission_required_toast" comment="group_error_owner_permission_required_toast Client text for Group service error code 6606 owner only">Only the group owner can perform this action.\nError code:</string>
+    <string name="group_error_join_request_not_found_toast" comment="group_error_join_request_not_found_toast Client text for Group service error code 6607 join request not found">Join request does not exist.\nError code:</string>
+    <string name="group_error_join_request_expired_toast" comment="group_error_join_request_expired_toast Client text for Group service error code 6610 join request expired">Join request has expired.\nError code:</string>
+    <string name="group_error_member_limit_reached_toast" comment="group_error_member_limit_reached_toast Client text for Group service error code 6611 member limit reached">Group member limit has been reached.\nError code:</string>
+    <string name="channel_member_count_limit_reached_toast" comment="channel_member_count_limit_reached_toast Toast when the channel member limit is reached and the user tries to join or invite others">This channel has reached its member limit</string>
+    <string name="group_error_group_disbanded_toast" comment="group_error_group_disbanded_toast Client text for Group service error code 6612 group dissolved">This group has been disbanded.\nError code:</string>
+    <string name="group_error_admin_limit_reached_toast" comment="group_error_admin_limit_reached_toast Client text for Group service error code 6614 admin limit exceeded">Group admin limit has been reached.\nError code:</string>
+    <string name="group_error_joined_group_limit_reached_toast" comment="group_error_joined_group_limit_reached_toast Client text for Group service error code 6615 joined group limit exceeded">You have reached the limit of groups you can join.\nError code:</string>
+    <string name="group_error_owned_group_limit_reached_toast" comment="group_error_owned_group_limit_reached_toast Client text for Group service error code 6616 owned group limit exceeded">You have reached the limit of groups you can own.\nError code:</string>
+    <string name="group_error_admin_role_limit_reached_toast" comment="group_error_admin_role_limit_reached_toast Client text for Group service error code 6617 managed group limit exceeded">You have reached the limit of groups you can administrate.\nError code:</string>
+    <string name="group_error_group_name_too_long_toast" comment="group_error_group_name_too_long_toast Client text for Group service error code 6618 group name too long">Group name is too long.\nError code:</string>
+    <string name="group_error_announcement_too_long_toast" comment="group_error_announcement_too_long_toast Client text for Group service error code 6619 announcement too long">Group announcement is too long.\nError code:</string>
+    <string name="group_error_member_group_nickname_too_long_toast" comment="group_error_member_group_nickname_too_long_toast Client text for Group service error code 6620 member nickname too long">Group nickname is too long.\nError code:</string>
+    <string name="group_error_version_mismatch_data_toast" comment="group_error_version_mismatch_data_toast Client text for Group service error code 6621 version mismatch; on 6621 the client refetches data in the background, so ask the user to retry later">Data is being updated. Please try again later.\nError code:</string>
+    <string name="group_error_group_member_count_mismatch_toast" comment="group_error_group_member_count_mismatch_toast Client text for Group service error code 6626 member count mismatch">Group member count mismatch.\nError code:</string>
+    <string name="group_error_batch_operation_limit_exceeded_toast" comment="group_error_batch_operation_limit_exceeded_toast Client text for Group service error code 6625 batch operation limit exceeded">Too many items in one operation. Please reduce the number and try again.\nError code:</string>
+    <string name="universal_fallback_action_failed_with_error_code_tip" comment="universal_fallback_action_failed_with_error_code_tip Generic client error text used for unknown errors with no specific message">Action failed. Please try again later.\nError code:</string>
+    <string name="group_transfer_invite_unavailable_toast" comment="group_transfer_invite_unavailable_toast Toast for the backend error when a group transfer invitation is no longer valid (e.g. already handled or the transferee left the group)">Transfer invitation is no longer valid.</string>
+    <string name="group_transfer_ownership_invitation_duplicate_request_toast" comment="group_transfer_ownership_invitation_duplicate_request_toast Toast for backend error code 6628 when the group already has a pending ownership transfer and the owner requests again">This group already has a pending ownership transfer invitation. The owner has submitted a duplicate request.</string>
+    <string name="universal_service_error_submit_feedback_toast" comment="universal_service_error_submit_feedback_toast Generic toast for service errors">Service error. Please submit Feedback\nError code:</string>
+</resources>

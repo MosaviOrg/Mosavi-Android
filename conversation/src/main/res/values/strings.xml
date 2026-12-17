@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name_android" />
+    <string name="chats_tab_name">Chats</string>
+    <string name="chat_details_title">details</string>
+    <string name="chat_details_history">search chat history</string>
+    <string name="chat_details_mute">mute notifications</string>
+    <string name="chat_details_top">stick on top</string>
+    <string name="chat_details_clear_history">clear chat history</string>
+    <string name="chats_menu_new_chat">New Chat</string>
+    <string name="chats_menu_add_contacts">Add Contacts</string>
+    <string name="chats_menu_scan_qr">Scan</string>
+    <string name="chats_item_slides_read">Read</string>
+    <string name="chats_item_slides_hide">Hide</string>
+    <string name="chats_item_slides_unread">Unread</string>
+    <string name="chats_item_slides_delete">Delete</string>
+    <string name="chats_status_loading">loading</string>
+    <string name="chats_status_disconnected">disconnected</string>
+
+    <string name="universal_search">Search</string>
+
+    <string name="message_tag_contact">Contact Card</string>
+    <string name="message_tag_group_card">Group Card</string>
+    <string name="message_tag_link">Link</string>
+
+    <string name="message_recall_inform_self">You recalled a message</string>
+    <string name="message_recall_inform_other">recalled a message</string>
+    <string name="chat_quoted_recalled">Quoted content was recalled</string>
+    <string name="chat_quoted_deleted">Quoted content was deleted</string>
+    <string name="message_tag_drafts">Draft</string>
+    <string name="chats_menu_hide_pinned_chats">Hide pinned chats</string>
+    <string name="chats_menu_pinned_chats">Chat(s) Stickied to the top</string>
+    <string name="chat_resend_popup_desc">Resend this message?</string>
+    <string name="chat_resend_popup_button">resend</string>
+    <string name="chat_single_content_blocked_inform">This message is successfully sent but rejected by the receiver.</string>
+    <string name="chat_single_content_deleted_inform">Please send a friend request first and wait for verification</string>
+    <string name="settings_text_size_showcase_self">If enabled,text size in chats will be changed.</string>
+    <string name="settings_text_size_showcase_oppo">Adjust the slider bar below to change the text size.</string>
+    <string name="chat_single_content_deleted_add">Send Friend Request</string>
+    <string name="chat_single_content_block_add_friend_popup">You\'re already friends with each other.</string>
+    <string name="audio_message_hold_to_talk">Hold to Talk</string>
+    <string name="audio_message_panel_release_send">Release to Send</string>
+    <string name="audio_message_panel_release_cancel">Release to Cancel</string>
+    <string name="audio_message_panel_countdown_android">Recording will stop in %s</string>
+    <string name="chat_single_content_new_added_self_android">%s accepted your friend request. You can start chatting now.</string>
+    <string name="chat_single_content_new_added_opposite">I’ve accepted your friend request. Now let’s chat!</string>
+    <string name="audio_message_too_short_info">Message too short</string>
+    <string name="chat_panel_message_menu_new_line">New Line</string>
+    <string name="chat_single_content_duration">Duration</string>
+    <string name="chat_single_content_declined">Declined</string>
+    <string name="chat_single_content_canceled">Canceled</string>
+    <string name="chat_single_content_self_timeout">Call not answered</string>
+    <string name="group_detail_more_member">View More Members</string>
+    <string name="group_edit_info_group_name">group name</string>
+    <string name="group_detail_remark">Remark</string>
+    <string name="group_detail_manage_group">Manage Group</string>
+    <string name="group_detail_QR_code">Group QR Code</string>
+    <string name="group_detail_alias_in_group">My Alias in Group</string>
+    <string name="group_detail_group_notice">group notice</string>
+    <string name="group_detail_save_to_contact">Save to Contacts</string>
+    <string name="group_detail_leave">leave</string>
+    <string name="group_detail_not_set">not set</string>
+    <string name="group_notice_reject_edit">Only group owner can edit</string>
+    <string name="settings_notification_pop_up_ok">ok</string>
+    <string name="message_tag_alarm_join_request">Join Request</string>
+    <string name="message_inform_group_created">created this group</string>
+    <string name="message_inform_group_add_single">was invited to this group</string>
+    <string name="message_inform_group_add_multi_android">and %s other members were invited to this group</string>
+    <string name="message_inform_group_self_invited">has invited you to join the group</string>
+    <string name="message_inform_group_self_removed">removed you from this group</string>
+    <string name="message_inform_group_remove_single">was removed from this group</string>
+    <string name="message_inform_group_remove_multi_android">remove</string>
+    <string name="group_select_mention_all_member">all</string>
+    <string name="message_inform_group_name_change">changed group name to</string>
+    <string name="message_inform_group_self_left">You left this group</string>
+    <string name="message_tag_alarm_group_notice">group notice</string>
+    <string name="message_tag_alarm_mentioned">You’ve mentioned</string>
+    <string name="message_inform_group_disband">disbanded this group.</string>
+    <string name="message_tag_file">file</string>
+    <string name="chat_panel_file">file</string>
+    <string name="chat_panel_album">album</string>
+    <string name="chat_panel_camera">Camera</string>
+    <string name="chat_panel_contact">Contact Card</string>
+    <string name="chat_panel_voice">Voice Call</string>
+    <string name="chat_panel_video">Video Call</string>
+    <string name="group_invitation_sender">invited you to join the group</string>
+    <string name="group_invitation_prompt_action">Enter to see it.</string>
+    <string name="group_detail_on_screen_name">On Screen Names</string>
+    <string name="group_chat_chat_disable_disbanded">Unable to send message in disbanded group</string>
+    <string name="group_detail_title">group</string>
+    <string name="group_detail_delete_chat">Delete Chat</string>
+    <string name="group_chat_chat_disable_exited">Unable to send message in an exited group chat</string>
+    <string name="chat_messages">new messages</string>
+    <string name="universal_sent_toast">sent</string>
+    <string name="message_inform_group_joined_by_sharing_self">You joined the group by sharing</string>
+    <string name="message_inform_group_joined_by_sharing">joined the group by sharing</string>
+    <string name="chat_details_report_spam_menu">report</string>
+    <string name="chat_details_report_spam_popup_desc">Mosavi will be notified that this person may be sending spam. Mosavi can\'t see the content of any chats</string>
+    <string name="chat_details_report_spam_popup_menu_report">Report Spam</string>
+    <string name="chat_single_content_delete_popup_desc">Really want to delete this message?</string>
+    <string name="universal_ok_button">ok</string>
+    <string name="universal_send_button">send</string>
+    <string name="se_confirm_sheet_title">send to</string>
+    <string name="se_multi_files_forward_text_one_by_one">One-by-One Forward</string>
+    <string name="se_multi_files_forward_suffix_one_by_one">item(s)</string>
+    <string name="se_confirm_sheet_textfield_placeholder">Leave a message</string>
+    <string name="chat_panel_group_call">group call</string>
+    <string name="message_inform_group_call_started">has started a voice call</string>
+    <string name="message_inform_group_call_ended">Voice call ended</string>
+    <string name="call_group_call_not_joined_label">Did Not Join This Group Call</string>
+    <string name="message_tag_group_call_member_count">members in the call</string>
+    <string name="universal_join_button">join</string>
+    <string name="video_call_toast_feature_block">You can\'t use this feature when calling</string>
+    <string name="group_call_join_current_call_desc">Group is in voice call, join now?</string>
+    <string name="universal_loading">loading</string>
+    <string name="msg_too_long_err_title">Text Too Long</string>
+    <string name="msg_too_long_err_content">This message is too long to send.</string>
+    <string name="settings_feedback">Feedback</string>
+    <string name="settings_faq_menu">FAQ</string>
+    <string name="se_single_chat_forward_link">Link</string>
+    <string name="settings_general_dedicated_send_btn" comment="settings_general_dedicated_send_btn Use a dedicated send button - button text">Send</string>
+    <string name="chat_disappear_msg_private_timer_page_below_title_tip" comment="chat_disappear_msg_private_timer_page_below_title_tip Hint below the title bar on the private chat disappearing message timer page">If enabled, new messages in this chat will disappear after they are viewed.
+Note that if the other person uses an older version without disappearing messages, they won\'t receive disappearing messages, and content sent from older versions won\'t disappear.</string>
+    <string name="chat_disappear_msg_generic_name" comment="chat_disappear_msg_generic_name Generic name of the disappearing messages feature; use this key wherever the UI needs that name unless stated otherwise">Disappearing Message</string>
+    <string name="chat_disappear_msg_time_unit_week_plural" comment="chat_disappear_msg_time_unit_week_plural Week, plural; use this key when the value and unit are on the same screen">{count, plural, one {# week} other {# weeks}}</string>
+    <string name="chat_disappear_msg_time_unit_week_generic" comment="chat_disappear_msg_time_unit_week_generic Week, generic; use this key when the value and unit are separate, e.g. in a custom picker">Weeks</string>
+    <string name="chat_disappear_msg_time_unit_day_plural" comment="chat_disappear_msg_time_unit_day_plural Day, plural">{count, plural, one {# day} other {# days}}</string>
+    <string name="chat_disappear_msg_time_unit_day_generic" comment="chat_disappear_msg_time_unit_day_generic Day, generic">Days</string>
+    <string name="chat_disappear_msg_time_unit_hour_plural" comment="chat_disappear_msg_time_unit_hour_plural Hour, plural">{count, plural, one {# hour} other {# hours}}</string>
+    <string name="chat_disappear_msg_time_unit_hour_generic" comment="chat_disappear_msg_time_unit_hour_generic Hour, generic">Hours</string>
+    <string name="chat_disappear_msg_time_unit_minute_plural" comment="chat_disappear_msg_time_unit_minute_plural Minute, plural">{count, plural, one {# minute} other {# minutes}}</string>
+    <string name="chat_disappear_msg_time_unit_minute_generic" comment="chat_disappear_msg_time_unit_minute_generic Minute, generic">Minutes</string>
+    <string name="chat_disappear_msg_time_unit_second_plural" comment="chat_disappear_msg_time_unit_second_plural Second, plural">{count, plural, one {# second} other {# seconds}}</string>
+    <string name="chat_disappear_msg_custom_time_picker_title" comment="chat_disappear_msg_custom_time_picker_title Custom time picker title">Custom Time</string>
+    <string name="chat_disappear_msg_chat_page_self_enabled_tip" comment="chat_disappear_msg_chat_page_self_enabled_tip Gray hint in the chat when you enable disappearing messages">You set messages to disappear after %s.</string>
+    <string name="chat_disappear_msg_chat_page_self_disabled_tip" comment="chat_disappear_msg_chat_page_self_disabled_tip Gray hint in the chat when you disable disappearing messages">You have turned off disappearing messages.</string>
+    <string name="chat_disappear_msg_chat_page_other_enabled_tip" comment="chat_disappear_msg_chat_page_other_enabled_tip Gray hint in the chat when someone else enables disappearing messages">%s set messages to disappear after %s.</string>
+    <string name="chat_disappear_msg_chat_page_other_disabled_tip" comment="chat_disappear_msg_chat_page_other_disabled_tip Gray hint in the chat when someone else disables disappearing messages">%s turned off disappearing messages.</string>
+    <string name="chat_disappear_msg_chat_page_old_version_enable_tip" comment="chat_disappear_msg_chat_page_old_version_enable_tip For private or group disappearing messages: when someone uses an old client without the feature and another person enables it, the old client receives this hint as a regular message">%s has enabled disappearing messages. Your app version does not support this feature. Please upgrade to view disappearing messages.</string>
+    <string name="chat_disappear_msg_chat_page_old_version_disable_tip" comment="chat_disappear_msg_chat_page_old_version_disable_tip For private or group disappearing messages: when someone uses an old client without the feature and another person disables it, the old client receives this hint as a regular message">%s has disabled disappearing messages. Your app version does not support this feature. Please upgrade to enjoy the full functionality.</string>
+    <string name="chat_disappear_msg_time_disappear_settings" comment="chat_disappear_msg_time_disappear_settings Title of the timer submenu below the disappearing messages switch once it is on">Timer Settings</string>
+    <string name="universal_i_got_it_button">Got it</string>
+    <string name="chats_syncing_history_banner_tip">Syncing historical messages. Please keep the network stable.\nDo not close the app before the sync is complete to ensure message integrity.</string>
+    <string name="chats_syncing_history_failed_retry_banner_tip">Failed to complete message sync. Please click to retry.</string>
+    <string name="chats_syncing_history_close_retry_popup_content">The historical messages have not been fully synced. Are you sure you want to close the retry prompt and stop showing it in the future?</string>
+    <string name="chat_main_loading_history_toast" comment="chat_main_loading_history_toast If the main process is still loading, entering a group doesn't start a separate fetch and only shows that history is loading">Loading historical messages...</string>
+    <string name="chat_disappear_msg_relationship_error_popup_content" comment="chat_disappear_msg_relationship_error_popup_content Popup content when a party who was deleted or blocked tries to change disappearing message settings">Unable to modify the Disappearing Message settings. Please confirm if the friendship between both parties is normal.</string>
+    <string name="chat_disappear_msg_group_toggle_no_permission_popup_content" comment="chat_disappear_msg_group_toggle_no_permission_popup_content Popup content when a member who isn't a group admin taps the disappearing messages switch">Only the group owner or admins can enable, disable, or adjust the disappearing message timer.</string>
+    <string name="chat_single_content_blank_content" comment="chat_single_content_blank_content Description for the blank message popup">Unable to send blank message</string>
+    <string name="toast_network_error" comment="toast_network_error Network error">Network error</string>
+    <string name="universal_shared_success_toast" comment="universal_shared_success_toast Shared text in the toast after sharing to Moments; may also be used anywhere else that needs Shared">Shared successfully</string>
+    <string name="moments_upgrade_required_to_view" comment="moments_upgrade_required_to_view Prompt to update when an older version can't parse a new Moments post type from a newer version">[Update to view this content]</string>
+    <string name="message_recall_edit_again_btn" comment="message_recall_edit_again_btn Message recall - re-edit (text button)">Edit again</string>
+    <string name="chat_file_detail_saved_path" comment="chat_file_detail_saved_path Saved to internal storage text on the file details page opened by tapping a downloaded file card in the chat">Saved to Internal Storage</string>
+    <string name="chat_file_detail_file_size" comment="chat_file_detail_file_size File size text on the file details page opened by tapping a downloaded file card in the chat">File Size</string>
+    <string name="chat_file_detail_open_with_another_app" comment="chat_file_detail_open_with_another_app Open with another app button on the file details page opened by tapping a downloaded file card in the chat">Open with Another App</string>
+    <string name="message_recall_edit_expired" comment="message_recall_edit_expired Message recall - toast shown when tapping re-edit after the re-edit cache period has passed">The time limit for re-editing has expired.</string>
+
+    <string name="group_manage_admin_assigned_by_owner_msg" comment="group_manage_admin_assigned_by_owner_msg Gray system message in the group when you are made a group admin">You have been set as an admin by the group owner “%s”</string>
+    <string name="group_manage_admin_view_details_btn" comment="group_manage_admin_view_details_btn View details text button to the right of group admin messages in the group">View Details</string>
+    <string name="group_manage_admin_added_multiple_by_owner_msg" comment="group_manage_admin_added_multiple_by_owner_msg Gray system message in the group when others are made group admins and you are the owner">“%s” already added as group admin</string>
+    <string name="group_manage_admin_added_others_msg" comment="group_manage_admin_added_others_msg Gray system message in the group when others are made group admins and you are not the owner">“%s” already added as group admin</string>
+    <string name="group_manage_admin_removed_by_owner_former_admin_msg" comment="group_manage_admin_removed_by_owner_former_admin_msg Gray system message in the group when you are removed as a group admin">You have been removed from admins by the group owner “%s”</string>
+    <string name="group_manage_admin_removed_by_owner_executor_msg" comment="group_manage_admin_removed_by_owner_executor_msg Gray system message in the group when another admin is removed and you are the owner">“%s” has already been removed from the group admin</string>
+    <string name="group_manage_admin_removed_by_owner_viewer_msg" comment="group_manage_admin_removed_by_owner_viewer_msg Gray system message in the group when another admin is removed, seen by a third party">“%s” has already been removed from the group admin</string>
+    <string name="group_manage_no_longer_admin_action_blocked" comment="group_manage_no_longer_admin_action_blocked Toast shown when the submitted action needs group admin permission but the submitter is no longer a group admin">You are no longer a group admin and cannot perform this action.</string>
+    <string name="group_manage_transfer_you_are_new_owner">You are now the new group owne</string>
+    <string name="group_manage_transfer_user_is_new_owner">owner</string>
+    <string name="group_chat_group_transfer_ownership_invitation_banner" comment="group_chat_group_transfer_ownership_invitation_banner Group transfer invitation banner shown at the top when the recipient enters the group">Transfer Ownership Invitation</string>
+    <string name="group_transfer_recipient_invitation_no_longer_valid_toast" comment="group_transfer_recipient_invitation_no_longer_valid_toast Toast shown when the recipient acts on a group transfer that has just become invalid">This group ownership transfer invitation is no longer valid.</string>
+    <string name="universal_done_button" comment="universal_done_button Generic done button">Done</string>
+    <string name="group_detail_group_info" comment="group_detail_group_info Group details page - group info">Group Info</string>
+    <string name="channel_create_channel_menu">Create Channel</string>
+    <string name="channel_profile_info_entry_label" comment="channel_profile_info_entry_label Menu title for viewing/editing channel info on the channel info page">Channel Info</string>
+    <string name="channel_profile_member_avatars_label" comment="channel_profile_member_avatars_label Title of the channel member avatar section">Channel Members</string>
+    <string name="channel_profile_qr_code_entry_label" comment="channel_profile_qr_code_entry_label Title of the channel QR code entry on the channel info page">Channel QR Code</string>
+    <string name="channel_profile_announcement_entry_label" comment="channel_profile_announcement_entry_label Channel Announcement label on the channel info page">Channel Announcement</string>
+    <string name="channel_profile_manage_page_title" comment="channel_profile_manage_page_title Channel management menu entry on the channel info page; also the channel management page title">Channel Management</string>
+    <string name="channel_profile_my_nickname_entry_label" comment="channel_profile_my_nickname_entry_label Title of the My Nickname in This Channel feature on the channel info page">My Nickname in This Channel</string>
+    <string name="channel_profile_show_member_nickname_switch_label" comment="channel_profile_show_member_nickname_switch_label Label of the switch to show channel member nicknames">Show Member Nicknames</string>
+    <string name="channel_profile_manage_ban_menu" comment="channel_profile_manage_ban_menu Block menu on the channel management page">Ban</string>
+    <string name="channel_ban_confirm_popup_content" comment="channel_ban_confirm_popup_content Confirmation popup content before blocking">• Remove from the channel.\n• Delete their recent messages in the channel.\n• Add them to the channel ban list so they cannot rejoin.\n\nAre you sure you want to ban the selected member(s)?</string>
+    <string name="channel_profile_announcement_edit_permission_footer_label" comment="channel_profile_announcement_edit_permission_footer_label Edit permission note at the bottom of the channel announcement page">Only the channel owner and admins can edit</string>
+    <string name="channel_chat_cannot_send_after_leave_tip" comment="channel_chat_cannot_send_after_leave_tip Hint in the chat input area that messages can't be sent after the user left the channel and kept the chat history">You can\'t send messages in a channel you\'ve left</string>
+    <string name="channel_profile_manage_dissolve_channel_cannot_send_message_tip" comment="channel_profile_manage_dissolve_channel_cannot_send_message_tip Channel management - disband channel - hint that messages can't be sent in a disbanded channel">You can’t send messages in a dissolved channel</string>
+    <string name="channel_profile_leave_channel_label" comment="channel_profile_leave_channel_label Generic Leave Channel text on the channel info page and in the leave flow">Leave Channel</string>
+    <string name="channel_profile_delete_channel_btn" comment="channel_profile_delete_channel_btn Channel info page - delete channel button shown after leaving the channel">Delete Channel</string>
+    <string name="channel_share_link_invite_desc" comment="channel_share_link_invite_desc Invitation description after the channel share link">%s invited you to join the Mosavi channel \"%s\"</string>
+    <string name="message_tag_channel_card" comment="message_tag_channel_card Channel card">Channel Card</string>
+    <string name="message_tag_channel_card_desc" comment="message_tag_channel_card_desc Channel card - &quot;View Channel&quot; text">View Channel</string>
+    <string name="channel_invisible_restricted_action_toast" comment="channel_invisible_restricted_action_toast Unless stated otherwise, any action by an invisible member that could reveal their nickname is rejected with this toast">This action isn\'t available in Invisible Mode.\nTo turn off Invisible Mode, send any message in this channel.</string>
+    <string name="channel_transfer_ownership_pending_push_content" comment="channel_transfer_ownership_pending_push_content Push notification content when the recipient receives a channel transfer invitation (channel name not included)">Channel ownership transfer invite received; please take action.</string>
+
+    <!-- Channel chat system notifications (gray text) -->
+    <string name="channel_chat_noti_channel_created" comment="channel_chat_noti_channel_created Gray notification showing who created the channel when entering the channel chat after creation">%s created the channel \"%s\".</string>
+    <string name="channel_chat_noti_member_instantly_joined_single" comment="channel_chat_noti_member_instantly_joined_single Gray notification seen by the inviter when adding people to a channel - only one person joined immediately (either only one was added, or everyone else requires their own approval)">%s joined the channel.</string>
+    <string name="channel_chat_noti_member_instantly_joined_multiple" comment="channel_chat_noti_member_instantly_joined_multiple Gray notification seen by the inviter when adding people to a channel - multiple people joined immediately (others who require their own approval are not counted here)">%s and %s others joined the channel.</string>
+    <string name="channel_chat_noti_other_invitees_need_self_consent" comment="channel_chat_noti_other_invitees_need_self_consent Gray notification shown when some of the people added to a channel require their own approval">Other invitees require their own consent before being added to the channel and will join after they agree.</string>
+    <string name="channel_chat_noti_invited_you_to_channel" comment="channel_chat_noti_invited_you_to_channel Gray notification shown when someone adds you directly to a channel (visible only to the added person)">%s invited you to this channel.</string>
+    <string name="channel_chat_noti_preview_join_you_joined" comment="channel_chat_noti_preview_join_you_joined Gray text shown after joining via the channel preview page and choosing a join option - public join, your view">You joined this channel.</string>
+    <string name="channel_chat_noti_preview_join_member_joined" comment="channel_chat_noti_preview_join_member_joined Gray text shown after joining via the channel preview page and choosing a join option - public join, other members' view">%s joined this channel.</string>
+    <string name="channel_chat_noti_preview_join_you_joined_anonymously" comment="channel_chat_noti_preview_join_you_joined_anonymously Gray text shown after joining via the channel preview page and choosing a join option - invisible join, your view">You chose to join this channel anonymously. If you send messages, anonymity will be turned off automatically.</string>
+    <string name="channel_chat_noti_preview_join_someone_joined" comment="channel_chat_noti_preview_join_someone_joined Gray text shown after joining via the channel preview page and choosing a join option - invisible join, all members' view">Someone joined this channel.</string>
+    <string name="channel_chat_noti_member_removed_removed_user" comment="channel_chat_noti_member_removed_removed_user Channel chat, member removed gray notification - view of the removed member">An admin removed you from this channel</string>
+    <string name="channel_chat_noti_member_removed_others_single_visible" comment="channel_chat_noti_member_removed_others_single_visible Channel chat, member removed gray notification - other members' view - 1 person removed, not invisible">%s was removed from the channel</string>
+    <string name="channel_chat_noti_member_removed_others_single_invisible" comment="channel_chat_noti_member_removed_others_single_invisible Channel chat, member removed gray notification - all members' view - 1 person removed, invisible">Someone was removed from the channel</string>
+    <string name="channel_chat_noti_member_removed_others_multi_visible" comment="channel_chat_noti_member_removed_others_multi_visible Channel chat, member removed gray notification - other members' view - multiple removed at once, at least 1 not invisible">%s and %s others were removed from the channel</string>
+    <string name="channel_chat_noti_member_removed_others_multi_invisible" comment="channel_chat_noti_member_removed_others_multi_invisible Channel chat, member removed gray notification - all members' view - multiple removed at once, all invisible">%s members were removed from the channel</string>
+    <string name="channel_action_unavailable_after_exit_toast" comment="channel_action_unavailable_after_exit_toast Toast shown when an action is unavailable after leaving the channel">This action isn\'t available in a channel you\'ve left</string>
+    <string name="channel_chat_noti_info_channel_name_changed" comment="channel_chat_noti_info_channel_name_changed Gray message in the channel chat after the channel name is edited">%s changed the channel name to \"%s\"</string>
+    <string name="channel_chat_noti_info_channel_desc_changed_prefix" comment="channel_chat_noti_info_channel_desc_changed_prefix Gray message in the channel chat after the channel description is edited - the who-changed-it text before View Details">%s changed the channel description</string>
+    <string name="channel_chat_mute_all_members_enabled_noti_operator" comment="channel_chat_mute_all_members_enabled_noti_operator Mute all members turned on, operator's view">You enabled Mute All Members</string>
+    <string name="channel_chat_noti_you_left_channel" comment="channel_chat_noti_you_left_channel Gray notification in the chat after the user left the channel and kept the chat history">You left the channel</string>
+    <string name="channel_chat_noti_admin_assigned_by_owner" comment="channel_chat_noti_admin_assigned_by_owner Channel chat - gray message when you are made a channel admin">You have been made a channel admin by the channel owner “%s”</string>
+    <string name="channel_chat_noti_admin_added_multiple_by_owner" comment="channel_chat_noti_admin_added_multiple_by_owner Channel chat - gray message when others are made channel admins and you are the owner">Added to channel admins: %s</string>
+    <string name="channel_chat_noti_admin_added_others" comment="channel_chat_noti_admin_added_others Channel chat - gray message when others are made channel admins and you are not the owner">Added to channel admins: %s</string>
+    <string name="channel_chat_noti_admin_removed_by_owner_former_admin" comment="channel_chat_noti_admin_removed_by_owner_former_admin Channel chat - gray message when you are removed as a channel admin">You have been removed from channel admins by the channel owner “%s”</string>
+    <string name="channel_chat_noti_admin_removed_by_owner_executor" comment="channel_chat_noti_admin_removed_by_owner_executor Channel chat - gray message when another admin is removed and you are the owner">“%s” has been removed from channel admins</string>
+    <string name="channel_chat_noti_admin_removed_by_owner_viewer" comment="channel_chat_noti_admin_removed_by_owner_viewer Channel chat - gray message when another admin is removed, seen by a third party">“%s” has been removed from channel admins</string>
+    <string name="channel_chat_noti_transfer_new_owner_initiator" comment="channel_chat_noti_transfer_new_owner_initiator Gray text in the channel after a successful transfer - shown to the original owner and regular members">“%s” is now the new owner</string>
+    <string name="channel_chat_noti_transfer_new_owner_recipient" comment="channel_chat_noti_transfer_new_owner_recipient Gray text in the channel after a successful transfer - shown to the new owner (the recipient)">You are now the new owner</string>
+    <string name="channel_chat_mute_all_members_enabled_noti_others" comment="channel_chat_mute_all_members_enabled_noti_others Mute all members turned on, other members' view; %1$s is the operator">\"%1$s\" turned on Mute All Members</string>
+    <string name="channel_chat_mute_all_members_disabled_noti_operator" comment="channel_chat_mute_all_members_disabled_noti_operator Mute all members turned off, operator's view">You disabled Mute All Members</string>
+    <string name="channel_chat_mute_all_members_disabled_noti_others" comment="channel_chat_mute_all_members_disabled_noti_others Mute all members turned off, other members' view; %1$s is the operator">\"%1$s\" turned off Mute All Members</string>
+    <string name="channel_profile_manage_dissolve_noti_channel_dissolved" comment="channel_profile_manage_dissolve_noti_channel_dissolved Channel disbanded, view of the operator and other members; %1$s is the operator">\"%1$s\" disbanded the channel</string>
+    <string name="channel_chat_mute_all_members_enabled_input_area_hint" comment="channel_chat_mute_all_members_enabled_input_area_hint Hint at the bottom of the chat seen by regular members after Mute All Members is turned on">Mute All Members is enabled</string>
+    <string name="channel_chat_send_forbidden_all_members_muted">All members are muted</string>
+    <string name="channel_member_role_badge_admin" comment="channel_member_role_badge_admin Channel member role badge - Admin (English for all languages except Chinese)">Admin</string>
+    <string name="channel_member_role_badge_owner" comment="channel_member_role_badge_owner Channel member role badge - Owner (English for all languages except Chinese)">Owner</string>
+    <string name="group_member_role_badge_owner">Owner</string>
+    <string name="group_member_role_badge_admin">Admin</string>
+    <string name="channel_member_count_limit_reached_toast" comment="channel_member_count_limit_reached_toast Toast shown when the user tries to join or invite others to a channel that has reached its member limit">This channel has reached its member limit</string>
+    <string name="channel_terms_channel_titlecase" comment="channel_terms_channel_titlecase Channel (capitalized)">Channel</string>
+    <string name="channel_member_count_titlecase" comment="channel_member_count_titlecase Channel member count (capitalized, shared by singular and plural)">%s Members</string>
+    <string name="channel_transfer_recipient_invitation_no_longer_valid_toast" comment="channel_transfer_recipient_invitation_no_longer_valid_toast Toast shown when the recipient acts on a channel transfer that has just become invalid">This channel ownership transfer invitation is no longer valid.</string>
+    <string name="channel_chat_channel_transfer_ownership_invitation_banner" comment="channel_chat_channel_transfer_ownership_invitation_banner Channel transfer invitation banner shown at the top when the recipient enters the channel">Transfer Ownership Invitation</string>
+    <string name="channel_profile_report_spam_sheet_desc" comment="channel_profile_report_spam_sheet_desc Description in the report action sheet on the channel info page">Mosavi will notify the channel owner or admins that someone in the channel may have sent spam.\nMosavi cannot see any chat content</string>
+    <string name="group_details_report_spam_popup_desc" comment="group_details_report_spam_popup_desc Group - report spam popup description">Mosavi will be notified that the group owner may be sending spam. Mosavi can\'t see the content of any chats</string>
+    <string name="call_callee_missed_busy_label" comment="call_callee_missed_busy_label Status label for a missed call while busy, after the incoming call was silently dropped">Busy, Unanswered</string>
+</resources>

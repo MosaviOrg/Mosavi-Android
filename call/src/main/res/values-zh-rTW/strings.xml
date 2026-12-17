@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_call_float_call_request_desc">邀請妳加入多人通話</string>
+    <string name="group_call_float_call_request_member_count_android">人正在%s 群語音通話</string>
+    <string name="video_call_float_waiting">等待中</string>
+    <string name="video_call_earpiece">聽筒</string>
+    <string name="video_call_speaker_on">揚聲器</string>
+    <string name="video_call_bluetooth">藍牙設備</string>
+    <string name="video_call_wired_headset">有線耳機</string>
+    <string name="video_call_other_device">其他設備</string>
+    <string name="chat_panel_voice">語音通話</string>
+    <string name="chat_panel_video">視頻通話</string>
+    <string name="chat_panel_group_call">語音通話</string>
+    <string name="call_group_member_busy_single">%s 正在通話中，暫時無法加入</string>
+    <string name="call_group_member_busy_partial">部分成員正在通話中，暫時無法加入</string>
+    <string name="call_group_member_busy_other">其他成員正在通話中，暫時無法加入</string>
+    <string name="video_call_toast_feature_block">妳正在通話中，此功能暫時無法使用</string>
+    <string name="call_notification_category_incoming_call">來電</string>
+    <string name="call_network_self_poor_tip">你的網路不佳，通話品質可能受影響</string>
+    <string name="call_network_peer_poor_tip">對方網路不佳，通話品質可能受影響</string>
+    <string name="call_failed_generic_title">撥打失敗</string>
+    <string name="call_failed_declined_title">對方已拒絕</string>
+    <string name="call_timeout_retry_tip">撥打逾時，請重試</string>
+    <string name="call_version_incompatible_dialog_title">暫時無法撥打</string>
+    <string name="call_group_all_incompatible_dialog_title">所選成員無法加入通話</string>
+    <string name="call_group_partial_incompatible_dialog_title">部分成員無法加入通話</string>
+    <string name="call_group_partial_incompatible_dialog_desc">部分成員的目前版本暫不支援加入通話，請提醒成員更新後再試。</string>
+    <string name="universal_i_got_it_button">我知道了</string>
+    <string name="chat_panel_oppo_blocked_desc">由於對方未將您加為好友，因此無法開始視頻通話。</string>
+    <string name="chat_panel_self_blocked_desc">由於您已拉黑對方，因此無法開始視頻通話。</string>
+    <string name="call_start_failed_toast">請稍後再試</string>
+    <string name="call_connected_toast">已接通</string>
+    <string name="call_callee_voice_request_message">%s 請求語音通話</string>
+    <string name="call_callee_video_request_message">%s 請求視訊通話</string>
+    <string name="call_group_call_invite_busy_tip">%s 發起了群組通話，你正在通話中，暫時無法加入</string>
+    <string name="call_notification_category_ongoing_call">通話中</string>
+</resources>

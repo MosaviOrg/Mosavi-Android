@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/home_item_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_container"
+    android:paddingHorizontal="16dp"
+    android:paddingBottom="12dp">
+
+    <ImageView
+        android:id="@+id/home_item_avatar"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/ic_avatar_default" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/home_item_tv_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_home_item_badge"
+        android:gravity="center"
+        android:textColor="@color/white_1"
+        android:textSize="@dimen/font_body_extra_small"
+        app:layout_constraintCircle="@id/home_item_avatar"
+        app:layout_constraintCircleAngle="48"
+        app:layout_constraintCircleRadius="33dp"
+        tools:ignore="MissingConstraints"
+        tools:visibility="visible" />
+
+    <LinearLayout
+        android:id="@+id/home_item_name_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintEnd_toStartOf="@id/home_item_time"
+        app:layout_constraintStart_toEndOf="@id/home_item_avatar"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/home_item_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textColor="@color/text_color_secondary"
+            android:textSize="@dimen/font_title_medium"
+            tools:text="UserName" />
+    </LinearLayout>
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/home_item_state"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:scaleType="centerInside"
+        android:visibility="gone"
+        app:layout_constraintStart_toEndOf="@id/home_item_avatar"
+        app:layout_constraintTop_toBottomOf="@id/home_item_name_container"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true" />
+
+    <TextView
+        android:id="@+id/home_item_content"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="2dp"
+        android:singleLine="true"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="@dimen/font_body_medium"
+        app:layout_constraintEnd_toStartOf="@id/home_item_mute"
+        app:layout_constraintStart_toEndOf="@id/home_item_state"
+        app:layout_constraintTop_toBottomOf="@id/home_item_name_container"
+        app:layout_goneMarginStart="16dp"
+        tools:text="about" />
+
+    <TextView
+        android:id="@+id/home_item_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="time" />
+
+    <ImageView
+        android:id="@+id/home_item_mute"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_conversation_mute"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/home_item_content"
+        app:layout_constraintEnd_toStartOf="@id/home_item_group_call_state"
+        app:layout_constraintTop_toTopOf="@id/home_item_content"
+        tools:text="view"
+        tools:visibility="visible" />
+
+    <ImageView
+        android:id="@+id/home_item_group_call_state"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_conversation_group_call_state"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/home_item_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/home_item_content"
+        app:tint="@color/brand_7"
+        tools:visibility="visible" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name_android_new">Mosavi</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_empty_text_android">コピーできる秘密鍵を持つアカウントはありません</string>
+    <string name="sign_in_emergency_copy_key_content">アプリが予期せず終了しました。残したい各アカウントのアバターをタップして順に秘密鍵をコピーし、安全に保管してください。第三者に共有しないでください。再起動または再インストール後、対応する秘密鍵で元のアカウントにログインできます。</string>
+    <string name="sign_in_emergency_copy_key_title">アバターをタップして秘密鍵をコピー</string>
+    <string name="se_plain_text_not_supported">直接共有するプレーンテキストはサポートされていません。</string>
+    <string name="se_max_file_share_limit_android">一度に共有できるファイルは最大 %s 個です。</string>
+    <string name="se_file_format_error">ファイル形式が異常です</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_copy_success_toast_android">アカウントの秘密鍵をコピーしました。新しくダウンロードした Mosavi App に戻り、この秘密鍵でログインしてください。</string>
+</resources>

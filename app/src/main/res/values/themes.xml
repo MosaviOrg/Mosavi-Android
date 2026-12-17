@@ -1,0 +1,32 @@
+<resources>
+
+    <style name="Theme.Mosstr" parent="AppThemeLight" />
+
+    <style name="MosstrBottomNavigationView" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemTextAppearanceActive">@style/MosstrBottomNavigationView.TextAppearance
+        </item>
+        <item name="itemTextAppearanceInactive">@style/MosstrBottomNavigationView.TextAppearance
+        </item>
+        <item name="itemRippleColor">@null</item>
+    </style>
+
+    <style name="MosstrBottomNavigationView.TextAppearance" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">10sp</item>
+    </style>
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/bg_color_container</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.Mosstr</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- RouterActivity only passes the intent through; transparent theme avoids a splash flash -->
+    <style name="Theme.Router" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

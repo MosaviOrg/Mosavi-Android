@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Page background can be an image or a color-->
+    <attr name="openImage.background" format="reference|color" />
+    <!--Page swipe direction-->
+    <attr name="openImage.viewPager.orientation" format="enum">
+        <enum name="horizontal" value="0" />
+        <enum name="vertical" value="1" />
+    </attr>
+    <!--Indicator spacing settings below-->
+    <attr name="openImage.indicator.marginStart" format="dimension" />
+    <attr name="openImage.indicator.marginEnd" format="dimension" />
+    <attr name="openImage.indicator.marginTop" format="dimension" />
+    <attr name="openImage.indicator.marginBottom" format="dimension" />
+    <attr name="openImage.indicator.marginLeft" format="dimension" />
+    <attr name="openImage.indicator.marginRight" format="dimension" />
+    <!--Indicator position on the page-->
+    <attr name="openImage.indicator.gravity" format="flags">
+        <flag name="top" value="0x30" />
+        <flag name="bottom" value="0x50" />
+        <flag name="left" value="0x03" />
+        <flag name="right" value="0x05" />
+        <flag name="center_vertical" value="0x10" />
+        <flag name="center_horizontal" value="0x01" />
+        <flag name="center" value="0x11" />
+        <flag name="start" value="0x00800003" />
+        <flag name="end" value="0x00800005" />
+    </attr>
+    <!--Indicator text or image-->
+    <attr name="openImage.indicator.type" format="enum">
+        <enum name="text" value="0" />
+        <enum name="image" value="1" />
+        <enum name="none" value="2" />
+    </attr>
+    <!--If the indicator is text, it can be set like (%1$d/%2$d) &ndash;&gt; (1/10)-->
+    <attr name="openImage.indicator.textFormat" format="reference|string" />
+    <!--Text indicator color-->
+    <attr name="openImage.indicator.textColor" format="reference|color" />
+    <!--Text size-->
+    <attr name="openImage.indicator.textSize" format="dimension" />
+    <!--Image indicator resource-->
+    <attr name="openImage.indicator.imageRes" format="reference|color" />
+    <!--Spacing between image indicator items-->
+    <attr name="openImage.indicator.image.interval" format="dimension" />
+    <!--Image indicator orientation-->
+    <attr name="openImage.indicator.image.orientation" format="enum">
+        <enum name="horizontal" value="0" />
+        <enum name="vertical" value="1" />
+    </attr>
+    <!--Page status bar text color-->
+    <attr name="openImage.statusBar.fontStyle" format="enum">
+        <enum name="light" value="1" />
+        <enum name="dark" value="2" />
+        <enum name="full_screen" value="3" />
+    </attr>
+    <!--Spacing between cards-->
+    <attr name="openImage.viewPager.pageMargin" format="dimension" />
+    <!--Touch-to-close direction-->
+    <attr name="openImage.touchClose.orientation" format="enum">
+        <enum name="horizontal" value="0" />
+        <enum name="vertical" value="1" />
+    </attr>
+    <!--Whether the indicator hides on touch-->
+    <attr name="openImage.indicator.touchingHide" format="boolean" />
+    <!--Master switch for showing Toasts during download-->
+    <attr name="openImage.download.toast" format="boolean" />
+    <!--Toast text when the download starts; not shown when empty-->
+    <attr name="openImage.download.startToast" format="reference|string" />
+    <!--Toast text when the download finishes; not shown when empty-->
+    <attr name="openImage.download.successToast" format="reference|string" />
+    <!--Toast text when the download fails; not shown when empty-->
+    <attr name="openImage.download.errorToast" format="reference|string" />
+    <!--Text when requesting external storage read permission fails; not shown when empty-->
+    <attr name="openImage.requestWriteExternalStoragePermissionsFail" format="reference|string" />
+
+
+</resources>

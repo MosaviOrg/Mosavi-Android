@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/my_profile_toolbar"
+        style="@style/Toolbar"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <FrameLayout
+        android:id="@+id/my_profile_photo_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bg_color_container"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:drawableEnd="@drawable/ic_arrow_right_gray"
+            android:text="@string/profile_profile_photo"
+            android:textColor="@color/text_color_primary"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:id="@+id/my_profile_photo"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_gravity="end"
+            android:layout_marginEnd="32dp"
+            android:src="@drawable/ic_avatar_default" />
+
+    </FrameLayout>
+
+    <View
+        style="@style/GapDivider"
+        android:layout_width="match_parent" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/my_profile_username"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <View
+        style="@style/GapDivider"
+        android:layout_width="match_parent" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/my_profile_gender"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <View
+        style="@style/GapDivider"
+        android:layout_width="match_parent" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/my_profile_bio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <View
+        style="@style/GapDivider"
+        android:layout_width="match_parent" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/my_profile_region"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

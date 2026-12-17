@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_call_float_call_request_desc">menjemput anda ke panggilan kumpulan</string>
+    <string name="group_call_float_call_request_member_count_android">orang lain dalam panggilan daripada%s</string>
+    <string name="video_call_float_waiting">Menunggu...</string>
+    <string name="video_call_earpiece">Alat dengar</string>
+    <string name="video_call_speaker_on">Penceramah</string>
+    <string name="video_call_bluetooth">Bluetooth</string>
+    <string name="video_call_wired_headset">Fon Telinga Berwayar</string>
+    <string name="video_call_other_device">Peranti lain</string>
+    <string name="chat_panel_voice">Panggilan Suara</string>
+    <string name="chat_panel_video">Panggilan Video</string>
+    <string name="chat_panel_group_call">Panggilan Kumpulan</string>
+    <string name="call_group_member_busy_single">%s sedang dalam panggilan dan tidak dapat menyertai sekarang</string>
+    <string name="call_group_member_busy_partial">Sesetengah ahli sedang dalam panggilan dan tidak dapat menyertai sekarang</string>
+    <string name="call_group_member_busy_other">Ahli lain sedang dalam panggilan dan tidak dapat menyertai sekarang</string>
+    <string name="video_call_toast_feature_block">Anda tidak boleh menggunakan ciri ini semasa membuat panggilan</string>
+    <string name="call_notification_category_incoming_call">Panggilan Masuk</string>
+    <string name="call_network_self_poor_tip">Rangkaian anda lemah. Kualiti panggilan mungkin terjejas.</string>
+    <string name="call_network_peer_poor_tip">Rangkaian pihak lain lemah. Kualiti panggilan mungkin terjejas.</string>
+    <string name="call_failed_generic_title">Panggilan Gagal</string>
+    <string name="call_failed_declined_title">Pihak Lain Telah Menolak</string>
+    <string name="call_timeout_retry_tip">Panggilan Tamat Masa. Sila Cuba Lagi.</string>
+    <string name="call_version_incompatible_dialog_title">Tidak Dapat Membuat Panggilan Buat Masa Ini</string>
+    <string name="call_group_all_incompatible_dialog_title">Ahli yang Dipilih Tidak Dapat Menyertai Panggilan</string>
+    <string name="call_group_partial_incompatible_dialog_title">Sesetengah Ahli Tidak Dapat Menyertai Panggilan</string>
+    <string name="call_group_partial_incompatible_dialog_desc">Versi aplikasi semasa sesetengah ahli belum menyokong penyertaan panggilan. Sila ingatkan mereka untuk mengemas kini dan cuba lagi.</string>
+    <string name="universal_i_got_it_button">Faham</string>
+    <string name="chat_panel_oppo_blocked_desc">Tidak dapat memulakan panggilan video kerana pengguna lain belum menambah anda sebagai rakan.</string>
+    <string name="chat_panel_self_blocked_desc">Tidak dapat memulakan panggilan video kerana anda telah menyekat pengguna lain.</string>
+    <string name="call_start_failed_toast">Sila cuba lagi kemudian</string>
+    <string name="call_connected_toast">Disambungkan</string>
+    <string name="call_callee_voice_request_message">%s ingin memulakan panggilan suara</string>
+    <string name="call_callee_video_request_message">%s ingin memulakan panggilan video</string>
+    <string name="call_group_call_invite_busy_tip">%s memulakan panggilan kumpulan, tetapi anda sedang dalam panggilan lain dan tidak dapat menyertai sekarang</string>
+    <string name="call_notification_category_ongoing_call">Panggilan sedang berlangsung</string>
+</resources>

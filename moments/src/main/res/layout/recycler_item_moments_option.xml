@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="76dp"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:id="@+id/ll_moments_comment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_moments_comment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/icon_moments_comment" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/moments_feed_post_comment_button_label"
+            android:textColor="@color/text_color_placeholder"
+            android:textSize="@dimen/font_body_small" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_moments_likes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:gravity="center_vertical">
+
+        <io.mosavi.android.moments.widget.MomentsLikeView
+            android:id="@+id/iv_moments_like"
+            android:layout_width="14dp"
+            android:layout_height="14dp" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tv_moments_like"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/moments_feed_post_like_button_label"
+            android:textColor="@color/text_color_placeholder"
+            android:textSize="@dimen/font_body_small" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ll_moments_delete"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:gravity="center_vertical"
+        android:visibility="invisible">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/iv_moments_delete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:src="@drawable/icon_moments_post_delete" />
+
+    </LinearLayout>
+
+</LinearLayout>

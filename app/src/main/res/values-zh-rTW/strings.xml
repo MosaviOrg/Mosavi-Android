@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name_android_new">Mosavi</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_empty_text_android">暫無可拷貝私鑰的帳號</string>
+    <string name="sign_in_emergency_copy_key_content">應用程式意外退出。請輕觸需要保留的帳號頭像，依次複製並安全保存私鑰，切勿外洩。重啟或重裝後可使用對應私鑰登入原帳戶。</string>
+    <string name="sign_in_emergency_copy_key_title">輕觸頭像以拷貝私鑰</string>
+    <string name="se_plain_text_not_supported">不支援直接分享純文字內容。</string>
+    <string name="se_max_file_share_limit_android">每次最多只能分享 %s 個文件。</string>
+    <string name="se_file_format_error">文件格式異常</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_copy_success_toast_android">帳號私鑰已拷貝，請返回新下載的摩斯 App，使用此私鑰登入。</string>
+</resources>

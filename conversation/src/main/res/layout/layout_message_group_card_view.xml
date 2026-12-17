@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <TextView
+        android:id="@+id/group_card_invitation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:text="@string/message_tag_group_card"
+        android:textStyle="bold"
+        android:textColor="@color/text_color_secondary"
+        android:textSize="@dimen/font_title_small"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="name" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/group_card_avatar"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="4dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/group_card_invitation"
+        tools:src="@drawable/ic_avatar_default" />
+
+    <TextView
+        android:id="@+id/group_card_info"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:ellipsize="end"
+        android:maxLines="3"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="@dimen/font_body_small"
+        app:layout_constraintBottom_toBottomOf="@id/group_card_avatar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/group_card_avatar"
+        app:layout_constraintTop_toTopOf="@id/group_card_avatar"
+        tools:text="pubkey\npubkey\npubkey\npubkey\npubkey\npubkey\n" />
+
+</merge>

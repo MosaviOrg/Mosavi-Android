@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppBottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/white</item>
+    </style>
+
+    <style name="CustomBottomSheetDialog.Md3" parent="@style/ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/CustomBottomSheet.Md3</item>
+    </style>
+
+    <style name="CustomBottomSheet.Md3" parent="Widget.Material3.BottomSheet">
+        <item name="backgroundTint">@color/bg_color_container</item>
+        <item name="shapeAppearanceOverlay">@style/CustomShapeAppearanceBottomSheetDialog</item>
+    </style>
+
+    <style name="CustomShapeAppearanceBottomSheetDialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopRight">12dp</item>
+        <item name="cornerSizeTopLeft">12dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+    </style>
+
+    <style name="AppBottomSheetDialogLightBase" parent="Theme.MaterialComponents.Light.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="paddingRightSystemWindowInsets">false</item>
+        <item name="paddingBottomSystemWindowInsets">false</item>
+        <item name="paddingLeftSystemWindowInsets">false</item>
+
+        <!--        <item name="colorPrimary">@color/color_clash_light</item>-->
+        <!--        <item name="colorOnPrimary">@android:color/white</item>-->
+        <!--        <item name="colorControlNormal">@android:color/black</item>-->
+        <!--        <item name="colorClashStopped">@color/color_light_clash_stopped</item>-->
+        <!--        <item name="colorControlDisabled">@color/color_light_control_disabled</item>-->
+
+        <item name="colorPrimaryDark">?attr/colorPrimary</item>
+        <item name="colorSecondary">?attr/colorPrimary</item>
+        <item name="colorOnSecondary">?attr/colorOnPrimary</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="android:textColor">?attr/colorControlNormal</item>
+
+        <item name="bottomSheetStyle">@style/AppBottomSheetStyle</item>
+    </style>
+
+    <style name="AppThemeLightBase" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg_color_page</item>
+        <item name="android:ambientShadowAlpha">0.08</item>
+        <item name="android:spotShadowAlpha">0.08</item>
+        <item name="colorPrimaryContainer">?attr/colorPrimary</item>
+        <item name="colorOnPrimaryContainer">?attr/colorOnPrimary</item>
+
+        <item name="textAllCaps">false</item>
+        <item name="colorSurfaceContainerLow">@color/bg_color_page</item>
+        <item name="colorOnSurfaceVariant">@android:color/transparent</item>
+
+        <item name="colorPrimary">@color/brand_7</item>
+        <!--        <item name="colorOnPrimary">@android:color/white</item>-->
+        <!--        <item name="colorControlNormal">@android:color/black</item>-->
+        <!--        <item name="colorClashStopped">@color/color_light_clash_stopped</item>-->
+        <!--        <item name="colorControlDisabled">@color/color_light_control_disabled</item>-->
+        <!--        <item name="colorPrimaryDark">?attr/colorPrimary</item>-->
+        <!--        <item name="colorSecondary">?attr/colorPrimary</item>-->
+        <!--        <item name="colorOnSecondary">?attr/colorOnPrimary</item>-->
+        <!--        <item name="colorControlActivated">?attr/colorPrimary</item>-->
+        <!--        <item name="colorLogo">?attr/colorControlActivated</item>-->
+        <!--        <item name="android:textColor">?attr/colorControlNormal</item>-->
+
+        <item name="bottomSheetDialogTheme">@style/CustomBottomSheetDialog.Md3</item>
+    </style>
+
+    <style name="AppThemeLight" parent="AppThemeLightBase">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="DefaultPhotosTheme">
+        <!--        <item name="openImage.background">@mipmap/vp_bg</item>-->
+        <item name="openImage.indicator.type">image</item>
+        <item name="openImage.indicator.textFormat">(%1$d/%2$d)</item>
+        <item name="openImage.viewPager.orientation">horizontal</item>
+        <item name="openImage.indicator.textColor">@color/white_1</item>
+        <item name="openImage.indicator.textSize">16sp</item>
+        <item name="openImage.indicator.gravity">center_horizontal|bottom</item>
+        <item name="openImage.indicator.marginBottom">14dp</item>
+        <!--        <item name="openImage.indicator.marginEnd">30dp</item>-->
+        <item name="openImage.indicator.image.interval">4dp</item>
+        <item name="openImage.viewPager.pageMargin">10dp</item>
+        <item name="openImage.statusBar.fontStyle">dark</item>
+        <item name="openImage.indicator.imageRes">@drawable/indicator_image</item>
+        <item name="openImage.download.toast">true</item>
+        <item name="openImage.download.startToast">Download started</item>
+        <item name="openImage.download.successToast">Saved to: %1$s</item>
+        <item name="openImage.download.errorToast">Download failed</item>
+        <item name="openImage.requestWriteExternalStoragePermissionsFail">Please enable storage permission</item>
+    </style>
+
+    <style name="DefaultSwitchTheme" parent="@style/Widget.AppCompat.CompoundButton.Switch">
+        <item name="android:thumb">@drawable/ic_custom_thumb</item>
+        <item name="track">@drawable/ic_custom_track</item>
+        <item name="trackTint">@color/switch_track_color</item>
+    </style>
+
+    <style name="AppTheme.FullScreen" parent="AppThemeLight">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowTranslucentStatus">true</item>
+    </style>
+
+</resources>

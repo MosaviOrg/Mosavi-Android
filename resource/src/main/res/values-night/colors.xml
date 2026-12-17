@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main  Start -->
+    <color name="bg_color_page">@color/gray_14</color>
+    <color name="bg_color_container">@color/gray_13</color>
+    <color name="bg_color_secondarycontainer">@color/gray_11</color>
+    <color name="bg_color_select">#1F4E3A</color>
+    <color name="bg_color_component">@color/gray_10</color>
+    <color name="bg_color_popup">#242424</color>
+
+    <color name="component_stroke">@color/bg_color_component</color>
+
+    <color name="text_color_primary">@color/font_wh_0</color>
+    <color name="text_color_secondary">@color/font_wh_1</color>
+    <color name="text_color_placeholder">@color/font_wh_2</color>
+    <color name="text_color_disabled">@color/font_wh_3</color>
+    <color name="text_color_anti">@color/font_gy_0</color>
+    <color name="text_color_brand">@color/brand_7</color>
+    <color name="text_color_link">@color/brand_8</color>
+    <color name="text_color_select">@color/font_wh_3</color>
+    <color name="text_color_moments">@color/blue_1</color>
+
+    <color name="bg_color_container_active">@color/gray_12</color>
+    <color name="bg_color_secondarycontainer_active">@color/gray_12</color>
+    <color name="bg_color_component_active">@color/gray_6</color>
+    <color name="bg_color_component_disabled">@color/gray_14</color>
+
+
+    <color name="bg_color_bottom_background">@color/gray_14</color>
+    <color name="bg_color_bottom_container">@color/gray_13</color>
+    <color name="bg_color_bottom_container_active">@color/gray_6</color>
+    <color name="bg_color_enter">@color/gray_15</color>
+    <color name="bg_color_enter_active">@color/gray_10</color>
+    <color name="bg_color_enter_container">@color/gray_11</color>
+    <color name="bg_color_button_background">@color/gray_14</color>
+    <color name="bt_color_card">#C0C0C0</color>
+    <!-- Main  End -->
+
+    <color name="text_size_slider">@color/white_1</color>
+    <color name="private_key">@color/gray_11</color>
+    <color name="bg_color_anti">@color/white_1</color>
+    <color name="bg_color_intro_indicator_select">@color/font_wh_0</color>
+    <color name="bg_color_intro_indicator">@color/font_wh_4</color>
+    <color name="bg_conversation_badge">@color/gray_11</color>
+    <color name="bt_color_delete">@color/gray_5</color>
+
+
+    <color name="bg_channel_avatar">#4D4D4D</color>
+
+    <!-- Channel member role badges and the cancel button on the member search page; previously hard-coded colors in Compose -->
+    <color name="channel_member_role_owner_bg">#FFC700</color>
+    <color name="channel_member_role_admin_bg">#7B61FF</color>
+    <color name="channel_member_search_cancel_text">#455BC7</color>
+</resources>

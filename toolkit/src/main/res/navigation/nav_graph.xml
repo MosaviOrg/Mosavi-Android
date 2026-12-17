@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/permissions_fragment">
+
+    <fragment
+        android:id="@+id/permissions_fragment"
+        android:name="io.mosavi.android.toolkit.camera.fragments.PermissionsFragment"
+        android:label="Permissions">
+
+        <action
+            android:id="@+id/action_permissions_to_capture"
+            app:destination="@id/capture_fragment"
+            app:popUpTo="@id/permissions_fragment"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/capture_fragment"
+        android:name="io.mosavi.android.toolkit.camera.fragments.CaptureFragment"
+        android:label="Capture">
+
+        <action
+            android:id="@+id/action_capture_to_permissions"
+            app:destination="@id/permissions_fragment" />
+
+        <action
+            android:id="@+id/action_capture_to_video_viewer"
+            app:destination="@id/video_viewer" />
+
+        <action
+            android:id="@+id/action_capture_to_image_viewer"
+            app:destination="@id/image_viewer" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/video_viewer"
+        android:name="io.mosavi.android.toolkit.camera.fragments.VideoViewerFragment"
+        android:label="fragment_video_viewer"
+        tools:layout="@layout/fragment_video_viewer">
+
+        <action
+            android:id="@+id/action_videoViewer_to_videoTrimming"
+            app:destination="@id/video_trimming" />
+
+        <argument
+            android:name="uri"
+            app:argType="android.net.Uri" />
+
+        <argument
+            android:name="duration"
+            android:defaultValue="0L"
+            app:argType="long" />
+
+        <argument
+            android:name="fileSize"
+            android:defaultValue="0L"
+            app:argType="long" />
+
+        <argument
+            android:name="formattedSize"
+            android:defaultValue=""
+            app:argType="string" />
+
+        <argument
+            android:name="aspectRatio"
+            android:defaultValue="1"
+            app:argType="integer" />
+
+        <argument
+            android:name="isLandscape"
+            android:defaultValue="false"
+            app:argType="boolean" />
+
+        <argument
+            android:name="width"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="height"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/video_trimming"
+        android:name="io.mosavi.android.toolkit.camera.fragments.VideoTrimmingFragment"
+        android:label="Video Trimming"
+        tools:layout="@layout/fragment_video_trimming">
+
+        <argument
+            android:name="uri"
+            app:argType="android.net.Uri" />
+
+        <argument
+            android:name="width"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="height"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/image_viewer"
+        android:name="io.mosavi.android.toolkit.camera.fragments.ImageViewerFragment"
+        android:label="fragment_image_viewer"
+        tools:layout="@layout/fragment_image_viewer">
+
+        <argument
+            android:name="uri"
+            app:argType="android.net.Uri" />
+
+        <argument
+            android:name="aspectRatio"
+            android:defaultValue="1"
+            app:argType="integer" />
+
+        <argument
+            android:name="isLandscape"
+            android:defaultValue="false"
+            app:argType="boolean" />
+
+        <argument
+            android:name="width"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="height"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+    </fragment>
+
+</navigation>

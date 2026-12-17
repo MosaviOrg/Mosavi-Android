@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_section_name_contacts">連絡先</string>
+    <string name="search_section_name_chat_history">チャット履歴</string>
+    <string name="search_section_more_contacts">その他の連絡先</string>
+    <string name="search_section_more_chat_history">その他のチャット履歴</string>
+    <string name="search_no_result_search_pubkey">公開鍵を検索</string>
+    <string name="search_chat_history_message_count">関連メッセージ</string>
+    <string name="universal_alias">エイリアス</string>
+    <string name="search_no_result">結果が見つかりません。</string>
+    <string name="message_tag_contact">連絡先カード</string>
+    <string name="search_section_name_group_chat">グループチャット</string>
+    <string name="search_section_more_group_chat">その他のグループチャット</string>
+    <string name="universal_group_member">メンバー</string>
+    <string name="universal_cancel_button">キャンセル</string>
+    <string name="universal_ok_button">確認</string>
+    <string name="group_transfer_invite_new_owner_popup_content">%sを新しいオーナーとして招待します。\n相手が招待を承諾すると、あなたは自動的にオーナー権限を放棄します。</string>
+    <string name="search_section_channel_joined_title">参加済みのチャンネル</string>
+    <string name="search_section_channel_joined_more_btn">さらに参加済みのチャンネル</string>
+    <string name="search_section_channel_not_joined_title">その他の公開チャンネル</string>
+    <string name="search_section_channel_not_joined_more_btn">公開チャンネルをもっと見る</string>
+    <string name="channel_share_link_landing_page_member_count">%s メンバー</string>
+    <string name="chat_media_search_placeholder">チャット内容をすばやく検索</string>
+</resources>

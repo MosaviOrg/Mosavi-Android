@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sign_in_invalid_account_delete">Akaun ini telah dipadamkan</string>
+    <string name="toast_network_error">Ralat rangkaian</string>
+    <string name="chat_disappear_msg_time_unit_week_plural">{count, plural, other {# minggu}}</string>
+    <string name="chat_disappear_msg_time_unit_week_generic">minggu</string>
+    <string name="chat_disappear_msg_time_unit_day_plural">{count, plural, other {# hari}}</string>
+    <string name="chat_disappear_msg_time_unit_day_generic">hari</string>
+    <string name="chat_disappear_msg_time_unit_hour_plural">{count, plural, other {# jam}}</string>
+    <string name="chat_disappear_msg_time_unit_hour_generic">jam</string>
+    <string name="chat_disappear_msg_time_unit_minute_plural">{count, plural, other {# minit}}</string>
+    <string name="chat_disappear_msg_time_unit_minute_generic">jam</string>
+    <string name="chat_disappear_msg_time_unit_second_plural">{count, plural, other {# saat}}</string>
+    <string name="moments_feed_post_published_time_minutes_icu">{count, plural, other {# minit yang lalu}}</string>
+    <string name="moments_feed_post_published_time_hours_icu">{count, plural, other {# jam yang lalu}}</string>
+    <string name="moments_feed_post_published_time_yesterday">Semalam</string>
+    <string name="moments_feed_post_published_time_days_icu">{count, plural, other {# hari yang lalu}}</string>
+    <string name="chat_upgrade_required_to_view_message_placeholder">[Sila kemas kini kepada versi terkini Mosavi untuk melihat mesej jenis ini.]</string>
+    <string name="group_member_not_in_group_or_channel_toast">Ahli ini tidak lagi berada dalam kumpulan atau saluran ini.</string>
+    <string name="group_manage_no_longer_admin_action_blocked">Anda bukan lagi pentadbir kumpulan dan tidak boleh melakukan tindakan ini.</string>
+    <string name="group_error_group_not_found_toast">Kumpulan tidak wujud.</string>
+    <string name="group_error_group_already_exists_toast">Kumpulan sudah wujud.</string>
+    <string name="group_error_no_permission_toast">Anda tidak mempunyai kebenaran untuk melakukan tindakan ini.</string>
+    <string name="group_error_owner_permission_required_toast">Hanya pemilik kumpulan boleh melakukan tindakan ini.</string>
+    <string name="group_error_join_request_not_found_toast">Permohonan menyertai kumpulan tidak wujud.</string>
+    <string name="group_error_join_request_expired_toast">Permohonan menyertai kumpulan telah tamat tempoh.</string>
+    <string name="group_error_member_limit_reached_toast">Bilangan ahli kumpulan telah mencapai had.</string>
+    <string name="channel_member_count_limit_reached_toast">Saluran ini telah mencapai had ahli</string>
+    <string name="group_error_group_disbanded_toast">Kumpulan ini telah dibubarkan.</string>
+    <string name="group_error_admin_limit_reached_toast">Bilangan pentadbir kumpulan telah mencapai had.</string>
+    <string name="group_error_joined_group_limit_reached_toast">Anda telah mencapai had bilangan kumpulan yang boleh disertai.</string>
+    <string name="group_error_owned_group_limit_reached_toast">Anda telah mencapai had bilangan kumpulan yang boleh dimiliki.</string>
+    <string name="group_error_admin_role_limit_reached_toast">Anda telah mencapai had bilangan kumpulan yang boleh ditadbir.</string>
+    <string name="group_error_group_name_too_long_toast">Nama kumpulan terlalu panjang.</string>
+    <string name="group_error_announcement_too_long_toast">Pengumuman kumpulan terlalu panjang.</string>
+    <string name="group_error_member_group_nickname_too_long_toast">Nama samaran dalam kumpulan terlalu panjang.</string>
+    <string name="group_error_version_mismatch_data_toast">Data sedang dikemas kini. Sila cuba lagi kemudian.</string>
+    <string name="group_error_group_member_count_mismatch_toast">Bilangan ahli kumpulan tidak sepadan.</string>
+    <string name="group_error_batch_operation_limit_exceeded_toast">Terlalu banyak item dalam satu operasi. Sila kurangkan bilangan dan cuba lagi.</string>
+    <string name="universal_fallback_action_failed_with_error_code_tip">Tindakan gagal. Sila cuba lagi nanti.</string>
+    <string name="group_transfer_invite_unavailable_toast">Jemputan pemindahan ini tidak lagi sah.</string>
+    <string name="group_transfer_ownership_invitation_duplicate_request_toast">Kumpulan ini sudah mempunyai jemputan pindahkan pemilikan yang belum disahkan. Pemilik kumpulan telah menghantar permintaan berganda.</string>
+    <string name="universal_service_error_submit_feedback_toast">Ralat perkhidmatan. Sila hantar Maklum balas</string>
+</resources>

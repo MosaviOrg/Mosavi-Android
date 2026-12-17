@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_section_name_contacts">Contacts</string>
+    <string name="search_section_name_chat_history">Chat History</string>
+    <string name="search_section_more_contacts">More Contacts</string>
+    <string name="search_section_more_chat_history">More Chat History</string>
+    <string name="search_no_result_search_pubkey">Search Pubkey</string>
+    <string name="search_chat_history_message_count">related mesages</string>
+    <string name="universal_alias">alias</string>
+    <string name="search_no_result">No result found.</string>
+    <string name="message_tag_contact">Contact Card</string>
+    <string name="search_section_name_group_chat">group chat</string>
+    <string name="search_section_more_group_chat">More Group Chats</string>
+    <string name="universal_group_member">members</string>
+    <string name="universal_cancel_button">Cancel</string>
+    <string name="universal_ok_button">OK</string>
+    <string name="group_transfer_invite_new_owner_popup_content" comment="group_transfer_invite_new_owner_popup_content Content of the confirmation dialog shown when the current group owner taps any member in the &quot;Choose New Owner&quot; list">Invite %s to be the new owner.\nIf they accept, you’ll automatically give up ownership.</string>
+    <string name="search_section_channel_joined_title" comment="search_section_channel_joined_title Search - Channels - Joined channels - section title">Joined Channels</string>
+    <string name="search_section_channel_joined_more_btn" comment="search_section_channel_joined_more_btn Search - Channels - Joined channels - more joined channels">More Joined Channels</string>
+    <string name="search_section_channel_not_joined_title" comment="search_section_channel_not_joined_title Search - Channels - Other public channels - section title">Other Public Channels</string>
+    <string name="search_section_channel_not_joined_more_btn" comment="search_section_channel_not_joined_more_btn Search - Channels - Other public channels - more public channels">More Public Channels</string>
+    <string name="channel_share_link_landing_page_member_count" comment="channel_share_link_landing_page_member_count Channel member count on the channel share landing page">%s members</string>
+    <string name="chat_media_search_placeholder" comment="chat_media_search_placeholder Search Chat History page - shortcut section title">Quickly search chat content</string>
+</resources>

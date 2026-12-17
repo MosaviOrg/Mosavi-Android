@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_container"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/toolbar"
+        style="@style/Toolbar"
+        android:layout_width="match_parent"
+        android:background="@color/bg_color_page" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="73dp"
+        android:layout_marginBottom="21dp"
+        android:contentDescription="@string/settings_feedback"
+        android:src="@drawable/ic_feedback_success" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingHorizontal="16dp"
+        android:text="@string/settings_feedback_submitted_successfully_tip_title"
+        android:textColor="@color/brand_7"
+        android:textSize="@dimen/font_headline_small"/>
+
+    <TextView
+        android:id="@+id/feedback_success_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="88dp"
+        android:paddingVertical="16dp"
+        android:text="@string/settings_feedback_submitted_successfully_tip_content"
+        android:textColor="@color/text_color_primary"
+        android:textSize="@dimen/font_body_medium"/>
+
+    <Button
+        android:id="@+id/button_normal_question"
+        style="@style/PositiveButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:text="@string/settings_faq_menu"/>
+
+    <TextView
+        android:id="@+id/text_close"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:gravity="center"
+        android:paddingVertical="16dp"
+        android:text="@string/universal_close_button"
+        android:textColor="@color/error_color"
+        android:textSize="@dimen/font_body_large"/>
+
+</androidx.appcompat.widget.LinearLayoutCompat>

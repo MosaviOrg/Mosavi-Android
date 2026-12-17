@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="image_preview_title">Foto</string>
+    <string name="image_preview_full_photo">Imej penuh</string>
+    <string name="image_preview_image_saved">Disimpan</string>
+    <string name="image_preview_image_save_failed">Gagal menyimpan</string>
+    <string name="image_preview_save_photo">Simpan Foto</string>
+    <string name="media_upload_album">Pilih daripada Album</string>
+    <string name="media_upload_camera">Ambil Foto</string>
+    <string name="image_preview_download_not_switch">Tolong jangan tukar aplikasi ke desktop atau matikan aplikasi tersebut</string>
+    <string name="image_preview_qr_code">Imbas Kod QR</string>
+    <string name="scan_qr_code_error_recognition">Tidak dapat mengecam kod QR ini</string>
+    <string name="video_call_toast_feature_block">Anda tidak boleh menggunakan ciri ini semasa membuat panggilan</string>
+    <string name="universal_delete">Padam</string>
+    <string name="message_file_upload_title_android">Muat Naik Fail</string>
+    <string name="message_file_upload_uploading_android">Memuat naik</string>
+    <string name="universal_confirm_delete_action_sheet_title">Padam item ini?</string>
+    <string name="universal_chat_video_unplayable_maybe_device_unsupported">Video ini tidak boleh dimainkan. Peranti semasa anda mungkin tidak menyokongnya</string>
+    <string name="share_qr_code_open_builtin_browser_tip">Buka dalam pelayar terbina dalam</string>
+    <string name="chat_media_gallery_title">Foto dan Video</string>
+    <string name="chat_media_gallery_section_this_week">Minggu Ini</string>
+    <string name="chat_media_gallery_section_this_month">Bulan Ini</string>
+    <string name="chat_media_gallery_empty_state">Tiada Kandungan</string>
+</resources>

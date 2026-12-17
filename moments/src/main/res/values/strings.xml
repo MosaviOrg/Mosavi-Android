@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_general_dedicated_send_btn" comment="settings_general_dedicated_send_btn Use a dedicated send button - button text">Send</string>
+    <string name="universal_delete" comment="universal_delete Delete">Delete</string>
+    <string name="toast_network_error">network error</string>
+    <string name="moments_no_friends_posts_empty_state" comment="moments_no_friends_posts_empty_state Moments square empty-state text">You don’t have any friends’ posts yet. Try sharing your first moment.</string>
+    <string name="moments_compose_post_create_btn" comment="moments_compose_post_create_btn Post button at the top right of the Moments compose page">Post</string>
+    <string name="moments_compose_text_input_hint" comment="moments_compose_text_input_hint Gray hint shown in the text input when it is empty and not focused">Say something...</string>
+    <string name="moments_compose_text_too_long_toast" comment="moments_compose_text_too_long_toast Toast for post text that is too long">The content exceeds the length limit. Please shorten it or post in multiple parts.</string>
+    <string name="universal_confirm_delete_action_sheet_title" comment="universal_confirm_delete_action_sheet_title Title of the delete action sheet opened by tapping the trash icon at the top right of the image/video preview">Delete this item?</string>
+    <string name="universal_drag_here_to_delete_instruction" comment="universal_drag_here_to_delete_instruction When an image/video is dragged onto the red delete area at the bottom, the text under the trash icon changes from Delete to this">Drag here and release to delete</string>
+    <string name="moments_compose_keep_edit_popup_content" comment="moments_compose_keep_edit_popup_content Popup content asking whether to keep the draft when leaving the Moments compose page">Keep this edit?</string>
+    <string name="moments_compose_keep_edit_discard_btn" comment="moments_compose_keep_edit_discard_btn Popup asking whether to keep the draft when leaving the Moments compose page - discard">Discard</string>
+    <string name="moments_compose_keep_edit_save_btn" comment="moments_compose_keep_edit_save_btn Popup asking whether to keep the draft when leaving the Moments compose page - keep">Save</string>
+    <string name="moments_feed_post_send_failed_tap_to_retry" comment="moments_feed_post_send_failed_tap_to_retry Shown below a Moments post that failed to send">Send failed. Tap to retry</string>
+    <string name="moments_feed_post_send_failed_retrying" comment="moments_feed_post_send_failed_retrying After tapping the failed-to-send hint on a Moments post, the text changes to Sending">Sending…</string>
+    <string name="moments_detail_delete_failed_post_popup_content" comment="moments_detail_delete_failed_post_popup_content Popup content when the user tries to delete a post that failed to send on the Moments details page">Delete it?</string>
+    <string name="moments_feed_post_text_expand_btn" comment="moments_feed_post_text_expand_btn Shown when post text is collapsed in the Moments square">Read more</string>
+    <string name="moments_feed_post_text_collapse_btn" comment="moments_feed_post_text_collapse_btn Shown after collapsed post text is expanded in the Moments square">Show less</string>
+    <string name="moments_feed_post_published_time_minutes_icu" comment="moments_feed_post_published_time_minutes_icu Post time in the Moments square shown as xx ago - minutes">{count, plural, one {# minute ago} other {# minutes ago}}</string>
+    <string name="moments_feed_post_published_time_hours_icu" comment="moments_feed_post_published_time_hours_icu Post time in the Moments square shown as xx ago - hours">{count, plural, one {# hour ago} other {# hours ago}}</string>
+    <string name="moments_feed_post_published_time_yesterday" comment="moments_feed_post_published_time_yesterday Post time in the Moments square shown as yesterday">Yesterday</string>
+    <string name="moments_feed_post_published_time_days_icu" comment="moments_feed_post_published_time_days_icu Post time in the Moments square shown as xx ago - days">{count, plural, one {# day ago} other {# days ago}}</string>
+    <string name="moments_feed_post_like_button_label" comment="moments_feed_post_like_button_label Like text to the right of the like icon on a Moments post">Like</string>
+    <string name="moments_feed_post_unlike_button_label" comment="moments_feed_post_unlike_button_label Cancel text to the right of the like icon after liking a Moments post">Cancel</string>
+    <string name="moments_feed_post_and_more_likes_count" comment="moments_feed_post_and_more_likes_count Shown on a Moments post when it has more than 10 likes">and %s more likes</string>
+    <string name="moments_feed_post_comment_button_label" comment="moments_feed_post_comment_button_label Comment text to the right of the comment icon on a Moments post">Comment</string>
+    <string name="moments_feed_post_comment_reply_verb" comment="moments_feed_post_comment_reply_verb Reply text used in comments below a Moments post when replying to a specific person">Reply</string>
+    <string name="moments_feed_message_center_comment_deleted" comment="moments_feed_message_center_comment_deleted When a comment is deleted (by the commenter or by the post author), its content in the message center is shown as this text.">Comment deleted</string>
+    <string name="moments_feed_post_delete_my_comment_action_title" comment="moments_feed_post_delete_my_comment_action_title Title of the action sheet opened by tapping your own comment">Delete My Comment</string>
+    <string name="chat_panel_camera_tap_photo_only" comment="chat_panel_camera_tap_photo_only Android chat camera screen with only tap-to-take-photo text and no hold-to-record text">Tap to photo</string>
+    <string name="moments_post_limit_unsent_toast" comment="moments_post_limit_unsent_toast Toast shown when the user taps Post after the limit of unsent posts has been reached">Limit reached for unsent posts: please wait for in‑progress ones; delete failed ones or try again later.</string>
+    <string name="discover_tab_name" comment="discover_tab_name Discover tab name">Discover</string>
+    <string name="moments_detail_content_not_visible" comment="moments_detail_content_not_visible Page text when opening the details page of a deleted Moments post from an interaction notification">This content is no longer visible</string>
+    <string name="moments_detail_comment_not_sent" comment="moments_detail_comment_not_sent Toast shown when someone tries to comment on the details page of a deleted Moments post">Comment not sent</string>
+    <string name="moments_detail_like_not_sent" comment="moments_detail_like_not_sent Toast shown when someone tries to like on the details page of a deleted Moments post">Like not sent</string>
+    <string name="moments_my_empty_try_first_moment" comment="moments_my_empty_try_first_moment Page text shown when entering My Moments with no posts">Try sharing your first moment</string>
+    <string name="moments_feed_post_main_comment_hint" comment="moments_feed_post_main_comment_hint Hint of the main comment input below a Moments post (without the trailing colon; a main comment is one not replying to a specific person)">Comment</string>
+    <string name="moments_feed_post_comment_too_long_toast" comment="moments_feed_post_comment_too_long_toast Toast shown when a Moments comment is too long">Your comment is too long. Please shorten it and try again.</string>
+    <string name="moments_feed_post_comment_view_more" comment="moments_feed_post_comment_view_more Shown when a post in the Moments square has more comments than the limit (currently 100); tapping opens the details page">View More Comments</string>
+    <string name="moments_feed_post_comment_sent_toast" comment="moments_feed_post_comment_sent_toast Toast shown after the user taps the comment send button">Comment sent</string>
+    <string name="moments_detail_page_title" comment="moments_detail_page_title Moments post details page title">Details</string>
+    <string name="moments_feed_post_comment_page_title" comment="moments_feed_post_comment_page_title Title of the full comment page opened by tapping More on a collapsed Moments comment (includes the commenter nickname placeholder)">%s’s comments</string>
+    <string name="moments_interactions_list_unread_view_title" comment="moments_interactions_list_unread_view_title Unread interactions list - page title">Messages</string>
+    <string name="moments_interactions_list_all_view_title" comment="moments_interactions_list_all_view_title All interactions list - page title">All interaction messages</string>
+    <string name="moments_feed_post_new_messages_banner_ios" comment="moments_feed_post_new_messages_banner_ios Temporary entry text for unread interactions in the Moments square; tapping opens the message center - iOS">%s new messages</string>
+    <string name="moments_interactions_list_more_sheet_notifications_title" comment="moments_interactions_list_more_sheet_notifications_title Interactions list - entry action sheet - message list menu - title">Notifications</string>
+    <string name="moments_delete_post_dialog_confirm_content" comment="moments_delete_post_dialog_confirm_content Confirmation popup content when deleting a Moments post">Delete this Moment?</string>
+    <string name="universal_shared_success_toast">Shared successfully</string>
+    <string name="settings_notification_pop_up_hide" comment="settings_notification_pop_up_hide Settings popup">Don\'t show again</string>
+    <string name="universal_ok_button">OK</string>
+    <string name="moments_title_generic" comment="moments_title_generic The word Moments used for the Moments square entry; generic text within this module">Moments</string>
+    <string name="report_button" comment="report_button Report entry">Report</string>
+    <string name="post_report_success_toast" comment="post_report_success_toast Report success hint">Report Submitted</string>
+    <string name="post_report_confirm_desc" comment="post_report_confirm_desc Report confirmation popup - description">Are you sure you want to report this post? Once reported, we\'ll review it as soon as possible.</string>
+    <string name="service_general_back_btn" comment="service_general_back_btn Back button text">Back</string>
+</resources>

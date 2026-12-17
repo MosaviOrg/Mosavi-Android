@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="CommonItem">
+        <!-- paddingStart -->
+        <attr name="innerPaddingStart" format="dimension" />
+    </declare-styleable>
+
+    <!-- Permission host page: only used to show the system permission dialog; it must not have visible content itself.
+         The parent theme must be AppCompat (required by both AppCompatActivity and MaterialDialog). -->
+    <style name="Theme.Moss.PermissionHost" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

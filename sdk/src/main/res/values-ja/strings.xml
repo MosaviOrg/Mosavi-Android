@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sign_in_invalid_account_delete">アカウントは削除されました</string>
+    <string name="toast_network_error">ネットワークエラー</string>
+    <string name="chat_disappear_msg_time_unit_week_plural">{count, plural, other {# 週間}}</string>
+    <string name="chat_disappear_msg_time_unit_week_generic">週間</string>
+    <string name="chat_disappear_msg_time_unit_day_plural">{count, plural, other {# 日}}</string>
+    <string name="chat_disappear_msg_time_unit_day_generic">日</string>
+    <string name="chat_disappear_msg_time_unit_hour_plural">{count, plural, other {# 時間}}</string>
+    <string name="chat_disappear_msg_time_unit_hour_generic">時間</string>
+    <string name="chat_disappear_msg_time_unit_minute_plural">{count, plural, other {# 分}}</string>
+    <string name="chat_disappear_msg_time_unit_minute_generic">分</string>
+    <string name="chat_disappear_msg_time_unit_second_plural">{count, plural, other {# 秒}}</string>
+    <string name="moments_feed_post_published_time_minutes_icu">{count, plural, other {# 分前}}</string>
+    <string name="moments_feed_post_published_time_hours_icu">{count, plural, other {# 時間前}}</string>
+    <string name="moments_feed_post_published_time_yesterday">昨日</string>
+    <string name="moments_feed_post_published_time_days_icu">{count, plural, other {# 日前}}</string>
+    <string name="chat_upgrade_required_to_view_message_placeholder">[この種別のメッセージを表示するには、Mosavi を最新バージョンに更新してください。]</string>
+    <string name="group_member_not_in_group_or_channel_toast">このメンバーは既にこのグループまたはチャンネルにいません。</string>
+    <string name="group_manage_no_longer_admin_action_blocked">現在、あなたはグループ管理者ではないため、この操作は実行できません。</string>
+    <string name="group_error_group_not_found_toast">グループが存在しません。</string>
+    <string name="group_error_group_already_exists_toast">グループはすでに存在します。</string>
+    <string name="group_error_no_permission_toast">この操作を行う権限がありません。</string>
+    <string name="group_error_owner_permission_required_toast">グループオーナーのみがこの操作を行えます。</string>
+    <string name="group_error_join_request_not_found_toast">参加リクエストが存在しません。</string>
+    <string name="group_error_join_request_expired_toast">参加リクエストの有効期限が切れました。</string>
+    <string name="group_error_member_limit_reached_toast">グループメンバー数が上限に達しました。</string>
+    <string name="channel_member_count_limit_reached_toast">このチャンネルは参加人数の上限に達しました</string>
+    <string name="group_error_group_disbanded_toast">このグループは解散されました。</string>
+    <string name="group_error_admin_limit_reached_toast">グループ管理者数が上限に達しました。</string>
+    <string name="group_error_joined_group_limit_reached_toast">参加できるグループ数の上限に達しました。</string>
+    <string name="group_error_owned_group_limit_reached_toast">オーナーになれるグループ数の上限に達しました。</string>
+    <string name="group_error_admin_role_limit_reached_toast">管理者になれるグループ数の上限に達しました。</string>
+    <string name="group_error_group_name_too_long_toast">グループ名が長すぎます。</string>
+    <string name="group_error_announcement_too_long_toast">グループのお知らせが長すぎます。</string>
+    <string name="group_error_member_group_nickname_too_long_toast">グループ内ニックネームが長すぎます。</string>
+    <string name="group_error_version_mismatch_data_toast">データ更新中です。しばらくしてから再試行してください。</string>
+    <string name="group_error_group_member_count_mismatch_toast">グループメンバー数が一致しません。</string>
+    <string name="group_error_batch_operation_limit_exceeded_toast">一度に操作できる数が多すぎます。数を減らして再試行してください。</string>
+    <string name="universal_fallback_action_failed_with_error_code_tip">操作に失敗しました。しばらくしてからもう一度お試しください。</string>
+    <string name="group_transfer_invite_unavailable_toast">この譲渡の招待は無効です</string>
+    <string name="group_transfer_ownership_invitation_duplicate_request_toast">このグループには、承認待ちのオーナー権限の譲渡招待が既にあります。グループ所有者が重複申請しました。</string>
+    <string name="universal_service_error_submit_feedback_toast">サービスエラーが発生しました。フィードバックを送信してください</string>
+</resources>

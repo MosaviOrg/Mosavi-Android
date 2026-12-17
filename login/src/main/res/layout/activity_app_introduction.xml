@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cl_root_introduction"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/brand_7"
+    tools:context=".AppIntroductionActivity">
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/app_intro_pager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginBottom="140dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/app_intro_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="12dp"
+        android:layout_marginTop="20dp"
+        android:background="@android:color/transparent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/app_intro_pager"
+        app:tabBackground="@drawable/bg_intro_indicator"
+        app:tabIndicatorHeight="0dp"
+        app:tabMinWidth="0dp"
+        app:tabPaddingBottom="0dp"
+        app:tabPaddingEnd="10dp"
+        app:tabPaddingStart="10dp"
+        app:tabPaddingTop="0dp"
+        app:tabRippleColor="@null" />
+
+    <TextView
+        android:id="@+id/app_intro_login"
+        style="@style/NegativeButton"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/bg_secondary_container_radius4"
+        android:text="@string/landing_page_button_sign_in"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/app_intro_register"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/app_intro_register"
+        style="@style/NegativeButton"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/bg_secondary_container_radius4"
+        android:text="@string/landing_page_button_sign_up"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/app_intro_login" />
+
+    <ImageView
+        android:id="@+id/app_intro_loading"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:layout_marginBottom="6dp"
+        android:background="@drawable/ic_splash_loading"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/app_intro_loading_text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/app_intro_loading_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/landing_page_new_slogan_loading_status_starting"
+        android:textColor="@color/white_1"
+        android:textSize="@dimen/font_body_large"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

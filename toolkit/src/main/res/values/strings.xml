@@ -1,0 +1,27 @@
+<resources>
+    <string name="APP_SCHEME" translatable="false" />
+    <string name="NOSTR_SCHEME" translatable="false" />
+    <string name="universal_cancel_button">Cancel</string>
+    <string name="share_qr_code_share_desc">Scan the QR Code to add me as a friend</string>
+    <string name="share_qr_code_switch_to_scan_button">Scan</string>
+    <string name="share_qr_code_share_button">Save Image</string>
+    <string name="scan_qr_code_camera_off">Enable camera permission\nso that you can scan QR codes</string>
+    <string name="scan_qr_code_camera_of_button">Settings</string>
+    <string name="scan_qr_code_switch_to_share_button">My Qr Code</string>
+    <string name="scan_qr_code_from_album">Album</string>
+    <string name="image_preview_title">Photo</string>
+    <string name="share_qr_code_page_title">QR Code</string>
+    <string name="group_detail_QR_code_valid_date">*Valid until</string>
+    <string name="group_detail_QR_code_update">and will update upon joining group</string>
+    <string name="contacts_group_chats_title">Group Chats</string>
+    <string name="scan_qr_code_error_recognition">Unable to recognize this QR code</string>
+    <string name="update_popup_prompt_updatable_button_update">update</string>
+    <string name="video_call_toast_feature_block">You can\'t use this feature when calling</string>
+    <string name="image_preview_image_save_failed">Failed to save</string>
+    <string name="chat_panel_camera_tap_photo_hold_video">Tap to photo, hold to video</string>
+    <string name="chat_panel_camera_video_too_large_toast">The video is too large. Please record again.</string>
+    <string name="universal_operation_error_retry">Something went wrong. Please try again.</string>
+    <string name="chat_panel_camera_tap_photo_only">Tap to photo</string>
+    <string name="chat_panel_camera_tap_video_only">Hold to record video</string>
+    <string name="channel_profile_qr_code_scan_version_required_tip" comment="channel_profile_qr_code_scan_version_required_tip Channel QR code page - scanner version hint below the QR code">Please use Mosavi app version 1.9.0 or later to scan and join this channel</string>
+</resources>

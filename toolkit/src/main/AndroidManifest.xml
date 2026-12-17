@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+
+    <uses-sdk tools:overrideLibrary="androidx.pdf,androidx.pdf.viewer.fragment" />
+
+    <queries package="${applicationId}">
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE">
+
+            </action>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.ACTION_VIDEO_CAPTURE">
+
+            </action>
+        </intent>
+    </queries>
+    <application android:requestLegacyExternalStorage="true">
+        <activity android:name=".web.WebActivity" />
+        <activity android:name=".qr.QRScanActivity" />
+        <activity android:name=".qr.QRCodeActivity" />
+        <activity android:name=".text.TextPreviewActivity" />
+        <activity android:name=".pdf.PDFActivity" />
+        <activity android:name=".camera.CaptureActivity"
+            android:theme="@style/AppTheme.FullScreen"/>
+    </application>
+</manifest>

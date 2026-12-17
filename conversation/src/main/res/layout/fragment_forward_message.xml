@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/conversation_share_send_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    app:layout_behavior="@string/bottom_sheet_behavior">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/ll_bottom_share"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_forward_message"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="24dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <TextView
+            android:id="@+id/share_send_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/se_confirm_sheet_title"
+            android:textColor="@color/text_color_primary"
+            android:textSize="@dimen/font_title_small"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/share_send_recycler"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="16dp"
+            android:scrollbars="vertical"
+            app:layout_constraintBottom_toTopOf="@id/share_send_input"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/share_send_title" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/share_send_input"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_share_message_input"
+            android:gravity="center_vertical"
+            android:hint="@string/se_confirm_sheet_textfield_placeholder"
+            android:imeOptions="actionDone"
+            android:inputType="text"
+            android:paddingHorizontal="10dp"
+            android:textColor="@color/text_color_primary"
+            android:textColorHint="@color/text_color_disabled"
+            android:textSize="@dimen/font_body_large"
+            app:layout_constraintBottom_toTopOf="@id/ll_share_options" />
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:id="@+id/ll_share_options"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="42dp"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <TextView
+                android:id="@+id/share_send_cancel"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginEnd="10dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_cancel_btn"
+                android:gravity="center"
+                android:text="@string/universal_cancel_button"
+                android:textColor="@color/text_color_secondary"
+                android:textSize="@dimen/font_mark_large"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/share_send_confirm"
+                style="@style/PositiveButton"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:text="@string/universal_send_button"
+                app:layout_constraintStart_toEndOf="@id/share_send_cancel" />
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

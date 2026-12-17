@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="universal_cancel_button">取消</string>
+    <string name="share_qr_code_share_desc">扫一扫上面的二维码图案，加我为朋友</string>
+    <string name="share_qr_code_switch_to_scan_button">扫一扫</string>
+    <string name="share_qr_code_share_button">保存图片</string>
+    <string name="scan_qr_code_camera_off">点击并开启相机权限以扫描二维码</string>
+    <string name="scan_qr_code_camera_of_button">去设置</string>
+    <string name="scan_qr_code_switch_to_share_button">我的二维码</string>
+    <string name="scan_qr_code_from_album">相册</string>
+    <string name="image_preview_title">图片</string>
+    <string name="share_qr_code_page_title">二维码</string>
+    <string name="group_detail_QR_code_valid_date">*该二维码7天内有效</string>
+    <string name="group_detail_QR_code_update">重新进入将更新</string>
+    <string name="contacts_group_chats_title">群聊</string>
+    <string name="scan_qr_code_error_recognition">无法识别此二维码</string>
+    <string name="update_popup_prompt_updatable_button_update">更新</string>
+    <string name="video_call_toast_feature_block">你正在通话中，此功能暂时无法使用</string>
+    <string name="image_preview_image_save_failed">保存失败</string>
+    <string name="chat_panel_camera_tap_photo_hold_video">轻触拍照，长按摄像</string>
+    <string name="chat_panel_camera_video_too_large_toast">视频过大，请重新拍摄。</string>
+    <string name="universal_operation_error_retry">操作出错，请重试。</string>
+    <string name="chat_panel_camera_tap_photo_only">轻触拍照</string>
+    <string name="channel_profile_qr_code_scan_version_required_tip">请使用1.9.0以上版本的摩斯 App 扫码以加入此频道</string>
+    <string name="chat_panel_camera_tap_video_only">长按摄像</string>
+</resources>

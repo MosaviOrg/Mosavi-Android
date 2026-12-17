@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/notification_toolbar"
+        style="@style/Toolbar"
+        android:layout_width="match_parent" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="8dp"
+        android:text="@string/settings_push_notification" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/notification_setting"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <View style="@style/GapDivider" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/notification_show_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

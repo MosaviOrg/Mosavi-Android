@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="8dp"
+    tools:parentTag="androidx.constraintlayout.widget.ConstraintLayout">
+
+    <ImageView
+        android:id="@+id/conversation_avatar"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/ic_avatar_default" />
+
+    <TextView
+        android:id="@+id/conversation_user_name"
+        style="@style/ConversationUserName"
+        android:layout_width="wrap_content"
+        android:layout_height="18dp"
+        android:layout_marginStart="12dp"
+        android:gravity="center_vertical"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintEnd_toStartOf="@id/conversation_user_mark_layout"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toEndOf="@id/conversation_avatar"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="John Doe John Doe e John"
+        tools:visibility="visible" />
+
+    <FrameLayout
+        android:id="@+id/conversation_user_mark_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="18dp"
+        android:layout_marginEnd="54dp"
+        app:layout_constraintBottom_toBottomOf="@id/conversation_user_name"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/conversation_user_name"
+        app:layout_constraintTop_toTopOf="@id/conversation_user_name">
+
+        <TextView
+            android:id="@+id/conversation_user_mark"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="top"
+            android:drawablePadding="4dp"
+            android:gravity="center"
+            android:paddingHorizontal="8dp"
+            android:singleLine="true"
+            android:textColor="@color/white_1"
+            android:textSize="@dimen/font_body_extra_small"
+            tools:background="@drawable/bg_member_role_owner"
+            tools:drawableStart="@drawable/ic_member_role_owner"
+            tools:text="12:30 PM" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/conversation_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:gravity="start"
+        android:minHeight="38dp"
+        android:orientation="horizontal"
+        app:layout_constrainedHeight="true"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintEnd_toStartOf="@id/conversation_state"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toEndOf="@id/conversation_avatar"
+        app:layout_constraintTop_toBottomOf="@id/conversation_user_name"
+        app:layout_constraintVertical_bias="1"
+        tools:layout_height="100dp"
+        tools:layout_width="100dp" />
+
+    <io.mosavi.android.home.widget.MessageStateView
+        android:id="@+id/conversation_state"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginEnd="12dp"
+        app:layout_constraintBottom_toBottomOf="@id/conversation_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/conversation_content" />
+</merge>

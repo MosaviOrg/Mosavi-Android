@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tos_instruction">Dengan mengklik Setuju dan Teruskan, anda bersetuju dengan EULA kami</string>
+    <string name="tos_link">EULA (Perjanjian Lesen Pengguna Akhir)</string>
+    <string name="landing_page_button_sign_in">Log Masuk</string>
+    <string name="landing_page_button_sign_up">Daftar</string>
+    <string name="gender_option_he">Lelaki</string>
+    <string name="gender_option_she">Perempuan</string>
+    <string name="gender_selection_title">Tetapkan Jantina</string>
+    <string name="sign_up_gender_option_none">Lebih suka tidak memilih</string>
+    <string name="sign_in_invalid_account_delete">Akaun ini telah dipadamkan</string>
+    <string name="sign_up_page_title">Daftar</string>
+    <string name="user_name_title">Nama</string>
+    <string name="user_name_tips">Masukkan alias</string>
+    <string name="description_title">Apa khabar</string>
+    <string name="description_tips">Tetapkan Apa yang sedang berlaku</string>
+    <string name="gender_title">Jantina</string>
+    <string name="region_title">Wilayah</string>
+    <string name="region_tips">Tetapkan Wilayah</string>
+    <string name="sign_in_title">Log Masuk</string>
+    <string name="sign_in_private_key_description">Masukkan kunci peribadi anda untuk log masuk</string>
+    <string name="sign_in_paste_button">Tampal Daripada Papan Klip</string>
+    <string name="sign_in_start_button">Terima dan Teruskan</string>
+    <string name="sign_up_next_button">Seterusnya</string>
+    <string name="sign_up_welcome_page_welcome">Selamat datang</string>
+    <string name="sign_up_welcome_page_desc">Sebelum bermula, terdapat dua kunci yang sangat penting yang memerlukan perhatian anda.</string>
+    <string name="sign_up_public_key_title">Kunci Awam</string>
+    <string name="sign_up_public_key_description">Kunci ini bertindak sebagai ID akaun anda. Anda boleh berkongsi Kunci Awam anda dengan rakan-rakan anda.</string>
+    <string name="sign_up_button_create">Terima dan Teruskan</string>
+    <string name="settings_notification_pop_up_desc">Pemberitahuan kini dilumpuhkan. Dayakan pemberitahuan Mosavi dalam peranti anda
+ \"Tetapan\" &gt; \"Pemberitahuan\"&gt;\"Mosavi\"</string>
+    <string name="settings_notification_pop_up_hide">Jangan Tunjukkan Lagi</string>
+    <string name="settings_notification_pop_up_ok">OK</string>
+    <string name="toast_network_error">Ralat rangkaian</string>
+    <string name="multi_account_relogin_title">Akaun Telah Log Masuk</string>
+    <string name="multi_account_relogin_content">Akaun yang anda cuba log masuk ialah akaun yang sedang anda gunakan:</string>
+    <string name="universal_i_got_it_button">Faham</string>
+    <string name="sign_in_failed_feedback_alert_title">Daftar Masuk Gagal</string>
+    <string name="sign_in_failed_feedback_alert_btn">Laporkan isu</string>
+    <string name="universal_cancel_button">Batal</string>
+    <string name="settings_feedback">Maklum balas</string>
+    <string name="settings_feedback_input_sug">Taip masalah anda di sini.</string>
+    <string name="universal_send_button">Hantar</string>
+    <string name="settings_feedback_limit_popup">Anda telah mencapai had harian untuk menghantar maklum balas. Kami telah menerima isu anda, jadi anda tidak perlu risau.</string>
+    <string name="universal_succeed">Kemas kini selesai</string>
+    <string name="video_call_toast_feature_block">Anda tidak boleh menggunakan ciri ini semasa membuat panggilan</string>
+    <string name="multi_account_switch">Tukar Akaun</string>
+    <string name="multi_account_switch_desc">Ketik Foto Profil untuk Beralih
+ Antara Akaun</string>
+    <string name="multi_account_manage">Urus</string>
+    <string name="multi_account_log_in">Log Masuk</string>
+    <string name="multi_account_sign_up">Daftar</string>
+    <string name="multi_account_add_account">Tambah Akaun</string>
+    <string name="multi_account_edit_accounts">Edit Akaun</string>
+    <string name="multi_account_edit_accounts_desc">Kosongkan sejarah log masuk, tetapi mengekalkan sejarah akaun</string>
+    <string name="multi_account_edit_accounts_clear_popup_desc">Memadam sejarah log masuk tidak memadamkan sebarang data sejarah.
+ Padam Sejarah Log Masuk untuk</string>
+    <string name="multi_account_edit_accounts_clear_popup_button">Jelas</string>
+    <string name="multi_account_limit_reached_popup_content_android">Anda telah mencapai had maksimum akaun %s . Untuk menambah akaun baharu, ketik \'Urus\' di penjuru kanan sebelah atas dan kosongkan akaun sedia ada. Pastikan anda menyimpan kunci peribadinya sebelum mengosongkan akaun.</string>
+    <string name="sign_in_temporarily_unavailable_try_again_later_popup_content">Sekarang tidak dapat log masuk. Sila cuba lagi kemudian.</string>
+    <string name="landing_page_new_slogan_1_privacy_protection">Perlindungan Privasi</string>
+    <string name="landing_page_new_slogan_2_direct_messaging">Pemesejan peribadi yang disulitkan</string>
+    <string name="landing_page_new_slogan_3_voice_and_video_calls">Panggilan suara dan video</string>
+    <string name="landing_page_new_slogan_4_voice_messages">Mesej suara</string>
+    <string name="landing_page_new_slogan_5_private_group_chats">Sembang kumpulan dengan tenang</string>
+    <string name="landing_page_new_slogan_6_share_your_moments">Kongsi Detik-detik Anda</string>
+    <string name="landing_page_new_slogan_loading_status_starting">Memulakan</string>
+</resources>

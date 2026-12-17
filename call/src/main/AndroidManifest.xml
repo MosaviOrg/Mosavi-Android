@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Required for self-managed calls. WRITE_CALL_LOG is intentionally not requested: calls stay out of the system call log. -->
+    <uses-permission android:name="android.permission.MANAGE_OWN_CALLS" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Proximity wake lock that turns the screen off near the ear during voice calls (BaseCallActivity.ProximityScreenOffEffect) -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- Keeps calls alive: the type is declared at runtime based on permissions actually granted -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <!-- FGS type during ringing: on Android 13+ FGS notifications are exempt from POST_NOTIFICATIONS, so the incoming
+         call notification relies on it to still appear without the notification permission -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL" />
+
+    <application>
+        <!-- Call screen
+             singleTask + dedicated taskAffinity: the call is its own task, while transparent permission screens can still land on it;
+             the four configChanges: PiP resizing triggers config changes, and recreating would interrupt the streaming VideoView;
+             showWhenLocked / turnScreenOn: lock-screen wake fallback; at runtime setShowWhenLocked / setTurnScreenOn take precedence. -->
+        <activity
+            android:name=".presentation.OneToOneCallActivity"
+            android:autoRemoveFromRecents="true"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:showWhenLocked="true"
+            android:supportsPictureInPicture="true"
+            android:taskAffinity="${applicationId}.call"
+            android:turnScreenOn="true" />
+
+        <!-- Group call screen; attributes must match OneToOneCallActivity since both share BaseCallActivity's PiP and lock-screen logic -->
+        <activity
+            android:name=".presentation.GroupCallActivity"
+            android:autoRemoveFromRecents="true"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:showWhenLocked="true"
+            android:supportsPictureInPicture="true"
+            android:taskAffinity="${applicationId}.call"
+            android:turnScreenOn="true" />
+
+        <!-- Host for notification actions: no permission checks and no HTTP, it only dispatches commands to the coordinator. -->
+        <receiver
+            android:name=".bootstrap.CallActionReceiver"
+            android:exported="false" />
+
+        <!-- Call foreground service: must stay alive while a media session exists -->
+        <service
+            android:name=".bootstrap.CallForegroundService"
+            android:exported="false"
+            android:foregroundServiceType="microphone|camera|phoneCall" />
+    </application>
+</manifest>

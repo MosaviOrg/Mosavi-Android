@@ -1,0 +1,193 @@
+[versions]
+agp = "8.13.2"
+kotlin = "2.2.20"
+coreKtx = "1.18.0"
+junit = "4.13.2"
+junitVersion = "1.2.1"
+espressoCore = "3.6.1"
+appcompat = "1.7.1"
+material = "1.12.0"
+activity = "1.13.0"
+constraintlayout = "2.2.1"
+relinker = "1.4.5"
+router = "v2.2.1"
+ksp = "2.2.20-2.0.4"
+splash = "1.2.0"
+spyglass = "3.0.3"
+coil = "2.7.0"
+wcdb = "2.1.15"
+mmkv = "1.3.16"
+kotlinCoroutines = "1.11.0"
+secp256k1KmpJniAndroid = "0.23.0"
+moshi = "1.15.2"
+okhttp = "5.4.0"
+retrofit = "3.0.0"
+barcodeScanning = "17.3.0"
+zxing = "3.5.3"
+pictureselector = "3.11.4"
+brv = "1.6.1"
+refreshHeader = "3.0.0-alpha"
+webkit = "1.14.0"
+fragmentKtx = "1.8.9"
+viewModel = "2.10.0"
+toast = "15.0"
+camerax = "1.5.0"
+crowdin = "1.17.0"
+spannable = "1.2.7"
+materialDialog = "3.2.1"
+exoplayer = "1.9.3"
+lazysodiumAndroid = "5.2.0"
+jna = "5.17.0"
+lottie = "6.6.7"
+openImageShapeImageView = "1.5.7"
+gsyPlayer = "12.0.0"
+googleService = "4.4.4"
+fireBase = "34.10.0"
+# When upgrading, re-check the internal API used by StreamGatewayImpl (notifications.internal.service.CallServiceConfigRegistry)
+streamVideo = "1.35.0"
+# Stream log depends on the old kotlinx.datetime.Instant/Clock, removed in kotlinx-datetime 0.7 (see the dependency substitution in app/build.gradle.kts)
+kotlinxDatetimeCompat = "0.7.1-0.6.x-compat"
+telecom = "1.0.1"
+annotationJvm = "1.10.0"
+#pdf = "1.0.0-alpha04"
+browser = "1.8.0"
+easylauncher = "6.4.1"
+pickerview = "2.0.7"
+navVersion = "2.9.0"
+concurrentFuturesKtx = "1.2.0"
+flexbox = "3.0.0"
+emoji2Emojipicker = "1.6.0"
+composeBom = "2026.05.01"
+activityCompose = "1.13.0"
+coil3 = "3.4.0"
+foundation = "1.11.2"
+navigation3 = "1.1.2"
+kotlinxSerialization = "1.11.0"
+openImage = "1.0.1"
+[libraries]
+# test
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+# kotlin
+kotlin-coroutines = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlinCoroutines" }
+# androidx
+androidx-annotation-jvm = { group = "androidx.annotation", name = "annotation-jvm", version.ref = "annotationJvm" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-fragment-ktx = { group = "androidx.fragment", name = "fragment-ktx", version.ref = "fragmentKtx" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+androidx-splash = { group = "androidx.core", name = "core-splashscreen", version.ref = "splash" }
+androidx-viewbinding = { group = "androidx.databinding", name = "viewbinding", version.ref = "agp" }
+androidx-webkit = { group = "androidx.webkit", name = "webkit", version.ref = "webkit" }
+androidx-viewmodel = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "viewModel" }
+androidx-camera-camera2 = { module = "androidx.camera:camera-camera2", version.ref = "camerax" }
+androidx-camera-core = { module = "androidx.camera:camera-core", version.ref = "camerax" }
+androidx-camera-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "camerax" }
+androidx-camera-view = { module = "androidx.camera:camera-view", version.ref = "camerax" }
+androidx-telecom = { module = "androidx.core:core-telecom", version.ref = "telecom" }
+androidx-navigation-fragment-ktx = { module = "androidx.navigation:navigation-fragment-ktx", version.ref = "navVersion" }
+androidx-navigation-ui-ktx = { module = "androidx.navigation:navigation-ui-ktx", version.ref = "navVersion" }
+# router
+router = { group = "com.github.xiaojinzi123.KComponent", name = "kcomponent", version.ref = "router" }
+router-ksp = { group = "com.github.xiaojinzi123.KComponent", name = "kcomponent-compiler", version.ref = "router" }
+# image loader
+coil = { group = "io.coil-kt", name = "coil", version.ref = "coil" }
+coil-gif = { group = "io.coil-kt", name = "coil-gif", version.ref = "coil" }
+coil-video = { group = "io.coil-kt", name = "coil-video", version.ref = "coil" }
+coil3 = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil3" }
+coil3-okhttp = { module = "io.coil-kt.coil3:coil-network-okhttp", version.ref = "coil3" }
+coil3-network-cache-control = { module = "io.coil-kt.coil3:coil-network-cache-control", version.ref = "coil3" }
+coil3-gif = { module = "io.coil-kt.coil3:coil-gif", version.ref = "coil3" }
+# db
+wcdb = { group = "com.tencent.wcdb", name = "main", version.ref = "wcdb" }
+wcdb-annotation = { group = "com.tencent.wcdb", name = "annotation", version.ref = "wcdb" }
+wcdb-ksp = { group = "com.tencent.wcdb", name = "compiler", version.ref = "wcdb" }
+# kv
+mmkv = { group = "com.tencent", name = "mmkv", version.ref = "mmkv" }
+# crypto
+secp256k1-kmp-jni-android = { group = "fr.acinq.secp256k1", name = "secp256k1-kmp-jni-android", version.ref = "secp256k1KmpJniAndroid" }
+lazysodium-android = { group = "com.goterl", name = "lazysodium-android", version.ref = "lazysodiumAndroid" }
+jna = { group = "net.java.dev.jna", name = "jna", version.ref = "jna" }
+# net
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp-bom", version.ref = "okhttp" }
+okhttp-log = { group = "com.squareup.okhttp3", name = "logging-interceptor", version.ref = "okhttp" }
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+retrofit-moshi = { group = "com.squareup.retrofit2", name = "converter-moshi", version.ref = "retrofit" }
+moshi-kotlin = { group = "com.squareup.moshi", name = "moshi-kotlin", version.ref = "moshi" }
+moshi-adapter = { group = "com.squareup.moshi", name = "moshi-adapters", version.ref = "moshi" }
+moshi-codegen = { group = "com.squareup.moshi", name = "moshi-kotlin-codegen", version.ref = "moshi" }
+# qr
+barcode-scanning = { module = "com.google.mlkit:barcode-scanning", version.ref = "barcodeScanning" }
+barcode-generate = { module = "com.google.zxing:core", version.ref = "zxing" }
+# image picker (MosaviOrg/picture_selector fork, published on JitPack)
+picture-selector = { module = "com.github.MosaviOrg.picture_selector:pictureselector", version.ref = "pictureselector" }
+picture-ucrop = { module = "com.github.MosaviOrg.picture_selector:ucrop", version.ref = "pictureselector" }
+picture-compress = { module = "com.github.MosaviOrg.picture_selector:compress", version.ref = "pictureselector" }
+# ui
+brv = { module = "com.github.liangjingkanji:BRV", version.ref = "brv" }
+refresh-header = { module = "io.github.scwang90:refresh-header-classics", version.ref = "refreshHeader" }
+refresh-kernel = { module = "io.github.scwang90:refresh-layout-kernel", version.ref = "refreshHeader" }
+refresh-material = { module = "io.github.scwang90:refresh-header-material", version.ref = "refreshHeader" }
+toast = { module = "com.github.getActivity:Toaster", version.ref = "toast" }
+spannable = { module = "com.github.liangjingkanji:spannable", version.ref = "spannable" }
+dialog = { module = "com.afollestad.material-dialogs:core", version.ref = "materialDialog" }
+lottie = { module = "com.airbnb.android:lottie", version.ref = "lottie" }
+open-image-shape-imageview = { module = "io.github.flyjingfish:shapeimageview", version.ref = "openImageShapeImageView" }
+gsy-java = { module = "io.github.carguo:gsyvideoplayer-java", version.ref = "gsyPlayer" }
+gsy-exo = { module = "io.github.carguo:gsyvideoplayer-exo2", version.ref = "gsyPlayer" }
+spyglass = { module = "com.linkedin.android.spyglass:spyglass", version.ref = "spyglass" }
+pickerview = { module = "com.github.zyyoona7.WheelPicker:pickerview", version.ref = "pickerview" }
+flexbox = { module = "com.google.android.flexbox:flexbox", version.ref = "flexbox" }
+#pdf = { module = "androidx.pdf:pdf-viewer-fragment", version.ref = "pdf" }
+browser = { module = "androidx.browser:browser", version.ref = "browser" }
+# i18n
+crowdin = { module = "com.github.crowdin.mobile-sdk-android:sdk", version.ref = "crowdin" }
+# exoplayer
+exoplayer = { module = "androidx.media3:media3-exoplayer", version.ref = "exoplayer" }
+exoplayer-ui = { module = "androidx.media3:media3-ui", version.ref = "exoplayer" }
+androidx-media3-common = { module = "androidx.media3:media3-common", version.ref = "exoplayer" }
+androidx-media3-database = { module = "androidx.media3:media3-database", version.ref = "exoplayer" }
+androidx-media3-datasource = { module = "androidx.media3:media3-datasource", version.ref = "exoplayer" }
+androidx-media3-datasource-okhttp = { module = "androidx.media3:media3-datasource-okhttp", version.ref = "exoplayer" }
+androidx-media3-transformer = { module = "androidx.media3:media3-transformer", version.ref = "exoplayer" }
+# firebase
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "fireBase" }
+firebase-messaging = { module = "com.google.firebase:firebase-messaging" }
+gms-base = { module = "com.google.android.gms:play-services-base" }
+# voice and video call
+stream-video-core = { module = "io.getstream:stream-video-android-core", version.ref = "streamVideo" }
+
+# tool
+relinker = { module = "com.getkeepsafe.relinker:relinker", version.ref = "relinker" }
+androidx-concurrent-futures-ktx = { module = "androidx.concurrent:concurrent-futures-ktx", version.ref = "concurrentFuturesKtx" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinCoroutines" }
+androidx-emoji2-emojipicker = { group = "androidx.emoji2", name = "emoji2-emojipicker", version.ref = "emoji2Emojipicker" }
+open-image-coil = { module = "com.github.MosaviOrg.OpenImage:open-image-coil", version.ref = "openImage" }
+open-image-full = { module = "com.github.MosaviOrg.OpenImage:open-image-full", version.ref = "openImage" }
+# compose
+compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+compose-ui = { group = "androidx.compose.ui", name = "ui" }
+compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+compose-activity = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+compose-viewmodel = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "viewModel" }
+androidx-foundation = { group = "androidx.compose.foundation", name = "foundation", version.ref = "foundation" }
+androidx-navigation3-runtime = { module = "androidx.navigation3:navigation3-runtime", version.ref = "navigation3" }
+androidx-navigation3-ui = { module = "androidx.navigation3:navigation3-ui", version.ref = "navigation3" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+[plugins]
+androidApplication = { id = "com.android.application", version.ref = "agp" }
+jetbrainsKotlinAndroid = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+androidLibrary = { id = "com.android.library", version.ref = "agp" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+googleService = { id = "com.google.gms.google-services", version.ref = "googleService" }
+iconBadge = { id = "com.starter.easylauncher", version.ref = "easylauncher" }
+navigation-safeargs = { id = "androidx.navigation.safeargs.kotlin", version.ref = "navVersion" }
+kotlin-parcelize = { id = "kotlin-parcelize" }
+kotlinx-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+component-plugin = { id = "com.xiaojinzi.kcomponent.plugin", version.ref = "router" }
+composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sign_in_invalid_key_value">Kunci tidak sah</string>
+    <string name="sign_up_next_button">Seterusnya</string>
+    <string name="group_error_app_version_too_low_toast">Versi App terlalu rendah. Sila kemas kini App terlebih dahulu.</string>
+    <string name="universal_name_cannot_contain_mosavi">Nama tidak boleh mengandungi Mosavi atau ejaan yang serupa</string>
+    <string name="call_group_version_incompatible_initiator_gray_text">Tidak dapat memulakan panggilan suara kumpulan kerana versi aplikasi ahli sudah lapuk</string>
+    <string name="call_version_incompatible_video_gray_text">Tidak dapat memulakan panggilan video kerana versi aplikasi pihak lain sudah lapuk</string>
+    <string name="call_version_incompatible_voice_gray_text">Tidak dapat memulakan panggilan suara kerana versi aplikasi pihak lain sudah lapuk</string>
+    <string name="tpl_generate_key_header">, %1$s</string>
+</resources>

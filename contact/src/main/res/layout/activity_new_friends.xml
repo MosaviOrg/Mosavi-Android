@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/new_friend_toolbar"
+        style="@style/Toolbar"
+        android:background="@color/bg_color_page" />
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:id="@+id/new_friend_appbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/bg_color_page"
+            android:elevation="0dp"
+            app:elevation="0dp">
+
+            <io.mosavi.android.base.widget.SearchHintView
+                android:id="@+id/new_friend_search"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                app:layout_scrollFlags="scroll" />
+
+            <com.google.android.material.tabs.TabLayout
+                android:id="@+id/new_friend_tab"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_container"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_scrollFlags="scroll"
+                app:tabGravity="center"
+                app:tabIndicatorColor="@color/brand_7"
+                app:tabIndicatorFullWidth="false"
+                app:tabMode="fixed"
+                app:tabPaddingTop="0dp"
+                app:tabSelectedTextAppearance="@style/TabText.selected"
+                app:tabSelectedTextColor="@color/text_color_secondary"
+                app:tabTextAppearance="@style/TabText"
+                app:tabTextColor="@color/text_color_placeholder" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/divider_height"
+                android:background="@color/component_stroke"
+                app:layout_scrollFlags="scroll" />
+        </com.google.android.material.appbar.AppBarLayout>
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/new_friend_pager"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</LinearLayout>

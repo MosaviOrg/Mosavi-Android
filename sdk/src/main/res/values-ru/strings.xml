@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sign_in_invalid_account_delete">Эта учетная запись была удалена</string>
+    <string name="toast_network_error">Сетевая ошибка</string>
+    <string name="chat_disappear_msg_time_unit_week_plural">{count, plural, one {# неделя} few {# недели} other {# недель}}</string>
+    <string name="chat_disappear_msg_time_unit_week_generic">недель</string>
+    <string name="chat_disappear_msg_time_unit_day_plural">{count, plural, one {# день} few {# дня} other {# дней}}</string>
+    <string name="chat_disappear_msg_time_unit_day_generic">дней</string>
+    <string name="chat_disappear_msg_time_unit_hour_plural">{count, plural, one {# час} few {# часа} other {# часов}}</string>
+    <string name="chat_disappear_msg_time_unit_hour_generic">часов</string>
+    <string name="chat_disappear_msg_time_unit_minute_plural">{count, plural, one {# минута} few {# минуты} other {# минут}}</string>
+    <string name="chat_disappear_msg_time_unit_minute_generic">минут</string>
+    <string name="chat_disappear_msg_time_unit_second_plural">{count, plural, one {# секунда} few {# секунды} other {# секунд}}</string>
+    <string name="moments_feed_post_published_time_minutes_icu">{count, plural, one {# минуту назад} few {# минуты назад} other {# минут назад}}</string>
+    <string name="moments_feed_post_published_time_hours_icu">{count, plural, one {# час назад} few {# часа назад} other {# часов назад}}</string>
+    <string name="moments_feed_post_published_time_yesterday">Вчера</string>
+    <string name="moments_feed_post_published_time_days_icu">{count, plural, one {# день назад} few {# дня назад} other {# дней назад}}</string>
+    <string name="chat_upgrade_required_to_view_message_placeholder">[Обновите Mosavi до последней версии, чтобы просмотреть это сообщение.]</string>
+    <string name="group_member_not_in_group_or_channel_toast">Этот участник больше не состоит в этой группе или канале.</string>
+    <string name="group_manage_no_longer_admin_action_blocked">Вы больше не являетесь администратором группы и не можете выполнить это действие.</string>
+    <string name="group_error_group_not_found_toast">Группа не существует.</string>
+    <string name="group_error_group_already_exists_toast">Группа уже существует.</string>
+    <string name="group_error_no_permission_toast">У вас нет прав для выполнения этого действия.</string>
+    <string name="group_error_owner_permission_required_toast">Только владелец группы может выполнить это действие.</string>
+    <string name="group_error_join_request_not_found_toast">Заявка на вступление не существует.</string>
+    <string name="group_error_join_request_expired_toast">Срок действия заявки на вступление истёк.</string>
+    <string name="group_error_member_limit_reached_toast">Достигнут лимит участников группы.</string>
+    <string name="channel_member_count_limit_reached_toast">Канал достиг лимита участников</string>
+    <string name="group_error_group_disbanded_toast">Эта группа была расформирована.</string>
+    <string name="group_error_admin_limit_reached_toast">Достигнут лимит администраторов группы.</string>
+    <string name="group_error_joined_group_limit_reached_toast">Вы достигли лимита групп, в которые можно вступить.</string>
+    <string name="group_error_owned_group_limit_reached_toast">Вы достигли лимита групп, которыми можете владеть.</string>
+    <string name="group_error_admin_role_limit_reached_toast">Вы достигли лимита групп, в которых можете быть администратором.</string>
+    <string name="group_error_group_name_too_long_toast">Название группы слишком длинное.</string>
+    <string name="group_error_announcement_too_long_toast">Объявление группы слишком длинное.</string>
+    <string name="group_error_member_group_nickname_too_long_toast">Никнейм в группе слишком длинный.</string>
+    <string name="group_error_version_mismatch_data_toast">Данные обновляются. Пожалуйста, повторите попытку позже.</string>
+    <string name="group_error_group_member_count_mismatch_toast">Несоответствие количества участников группы.</string>
+    <string name="group_error_batch_operation_limit_exceeded_toast">Слишком много элементов за одну операцию. Пожалуйста, уменьшите количество и попробуйте снова.</string>
+    <string name="universal_fallback_action_failed_with_error_code_tip">Операция не выполнена. Повторите попытку позже.</string>
+    <string name="group_transfer_invite_unavailable_toast">Приглашение на передачу больше не действует.</string>
+    <string name="group_transfer_ownership_invitation_duplicate_request_toast">В этой группе уже есть ожидающее подтверждения приглашение на передачу прав владельца. Владелец отправил повторный запрос.</string>
+    <string name="universal_service_error_submit_feedback_toast">Сбой сервиса. Отправьте Обратную связь</string>
+</resources>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".settings.GeneralActivity">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/my_settings_general"
+        style="@style/Toolbar"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/my_settings_general_language"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <View
+        style="@style/GapDivider"
+        android:layout_width="match_parent" />
+
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/my_settings_general_dark_mode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <View
+        style="@style/GapDivider"
+        android:layout_width="match_parent" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/my_settings_general_text_size"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <View
+        style="@style/GapDivider"
+        android:layout_width="match_parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_container"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="15dp">
+
+        <!-- Top title -->
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_general_dedicated_send_title"
+            android:textColor="@color/text_color_secondary"
+            android:textSize="@dimen/font_title_medium"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/btn_switch"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Bottom subtitle -->
+        <TextView
+            android:id="@+id/subtitleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_general_dedicated_send_subtitle"
+            android:textColor="@color/text_color_placeholder"
+            android:textSize="@dimen/font_body_small"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btn_switch"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/titleText" />
+
+        <!-- Switch on the right -->
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/btn_switch"
+            style="@style/DefaultSwitchTheme"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</LinearLayout>
+

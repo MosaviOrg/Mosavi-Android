@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_color_container"
+    android:orientation="vertical">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/apply_friend_toolbar"
+        style="@style/Toolbar"
+        android:layout_width="match_parent" />
+
+    <TextView
+        android:id="@+id/apply_friend_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="@dimen/font_title_small" />
+
+    <EditText
+        android:id="@+id/apply_friend_message"
+        android:layout_width="match_parent"
+        android:layout_height="92dp"
+        android:layout_margin="16dp"
+        android:background="@drawable/bg_input_secondcontainer"
+        android:gravity="top|start"
+        android:padding="8dp"
+        android:textColor="@color/text_color_secondary"
+        android:textSize="@dimen/font_body_medium" />
+
+    <TextView
+        android:id="@+id/apply_friend_alias_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/text_color_placeholder"
+        android:textSize="@dimen/font_title_small" />
+
+    <EditText
+        android:id="@+id/apply_friend_alias"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_input_secondcontainer"
+        android:maxLength="32"
+        android:padding="8dp"
+        android:textColor="@color/text_color_secondary"
+        android:textSize="@dimen/font_title_large" />
+
+    <Button
+        android:id="@+id/apply_friend_submit"
+        style="@style/PositiveButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="30dp" />
+</LinearLayout>

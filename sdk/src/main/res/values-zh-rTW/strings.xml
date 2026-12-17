@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sign_in_invalid_account_delete">該賬號已被刪除</string>
+    <string name="toast_network_error">網絡錯誤，請重試</string>
+    <string name="chat_disappear_msg_time_unit_week_plural">{count, plural, other {# 週}}</string>
+    <string name="chat_disappear_msg_time_unit_week_generic">週</string>
+    <string name="chat_disappear_msg_time_unit_day_plural">{count, plural, other {# 天}}</string>
+    <string name="chat_disappear_msg_time_unit_day_generic">天</string>
+    <string name="chat_disappear_msg_time_unit_hour_plural">{count, plural, other {# 小時}}</string>
+    <string name="chat_disappear_msg_time_unit_hour_generic">小時</string>
+    <string name="chat_disappear_msg_time_unit_minute_plural">{count, plural, other {# 分鐘}}</string>
+    <string name="chat_disappear_msg_time_unit_minute_generic">分鐘</string>
+    <string name="chat_disappear_msg_time_unit_second_plural">{count, plural, other {# 秒}}</string>
+    <string name="moments_feed_post_published_time_minutes_icu">{count, plural, other {# 分鐘前}}</string>
+    <string name="moments_feed_post_published_time_hours_icu">{count, plural, other {# 小時前}}</string>
+    <string name="moments_feed_post_published_time_yesterday">昨天</string>
+    <string name="moments_feed_post_published_time_days_icu">{count, plural, other {# 天前}}</string>
+    <string name="chat_upgrade_required_to_view_message_placeholder">[請更新至摩斯最新版本以查看此類訊息。]</string>
+    <string name="group_member_not_in_group_or_channel_toast">該成員已不在本群或本頻道中</string>
+    <string name="group_manage_no_longer_admin_action_blocked">您當前已不是群組管理員，無法執行此操作</string>
+    <string name="group_error_group_not_found_toast">群組不存在</string>
+    <string name="group_error_group_already_exists_toast">群組已存在</string>
+    <string name="group_error_no_permission_toast">您無權限發起此操作</string>
+    <string name="group_error_owner_permission_required_toast">僅群組擁有者可發起此操作</string>
+    <string name="group_error_join_request_not_found_toast">入群申請不存在</string>
+    <string name="group_error_join_request_expired_toast">入群申請已過期</string>
+    <string name="group_error_member_limit_reached_toast">群組成員數量已達上限</string>
+    <string name="channel_member_count_limit_reached_toast">当前频道人数已达上限</string>
+    <string name="group_error_group_disbanded_toast">該群組已被解散</string>
+    <string name="group_error_admin_limit_reached_toast">群組管理員數量已達上限</string>
+    <string name="group_error_joined_group_limit_reached_toast">加入群組的數量已達上限</string>
+    <string name="group_error_owned_group_limit_reached_toast">擔任群組擁有者的數量已達上限</string>
+    <string name="group_error_admin_role_limit_reached_toast">擔任群組管理員的數量已達上限</string>
+    <string name="group_error_group_name_too_long_toast">群組名稱過長</string>
+    <string name="group_error_announcement_too_long_toast">群組公告內容過長</string>
+    <string name="group_error_member_group_nickname_too_long_toast">群組暱稱過長</string>
+    <string name="group_error_version_mismatch_data_toast">資料更新中，請稍後重試。</string>
+    <string name="group_error_group_member_count_mismatch_toast">群組人數不一致</string>
+    <string name="group_error_batch_operation_limit_exceeded_toast">操作數量過多，請減少後再重試</string>
+    <string name="universal_fallback_action_failed_with_error_code_tip">操作失敗，請稍後再試。</string>
+    <string name="group_transfer_invite_unavailable_toast">此轉讓邀請已失效</string>
+    <string name="group_transfer_ownership_invitation_duplicate_request_toast">該群組已有待確認的群組建立者管理權轉讓邀請，群主重複申請</string>
+    <string name="universal_service_error_submit_feedback_toast">服務異常，請提交用戶反饋</string>
+</resources>

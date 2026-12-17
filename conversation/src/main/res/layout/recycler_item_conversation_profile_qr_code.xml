@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/conversation_profile_item_common"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/conversation_profile_qr_code"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|center_vertical"
+        android:layout_marginEnd="50dp"
+        android:src="@drawable/ic_qr_code" />
+</FrameLayout>

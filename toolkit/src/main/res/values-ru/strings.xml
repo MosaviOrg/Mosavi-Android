@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="universal_cancel_button">отменить</string>
+    <string name="share_qr_code_share_desc">Отсканируйте QR-код, чтобы добавить меня в друзья</string>
+    <string name="share_qr_code_switch_to_scan_button">Сканируйте</string>
+    <string name="share_qr_code_share_button">Сохранить картинку</string>
+    <string name="scan_qr_code_camera_off">Нажмите и разрешите доступ к камере для сканирования QR-кода.</string>
+    <string name="scan_qr_code_camera_of_button">Настройки</string>
+    <string name="scan_qr_code_switch_to_share_button">Мой QR-код</string>
+    <string name="scan_qr_code_from_album">Фотоальбом</string>
+    <string name="image_preview_title">Фото</string>
+    <string name="share_qr_code_page_title">QR-код</string>
+    <string name="group_detail_QR_code_valid_date">*Действителен до</string>
+    <string name="group_detail_QR_code_update">и будет обновлён при вступлении в группу</string>
+    <string name="contacts_group_chats_title">Групповые чаты</string>
+    <string name="scan_qr_code_error_recognition">Невозможно распознать этот QR-код.</string>
+    <string name="update_popup_prompt_updatable_button_update">Обновить</string>
+    <string name="video_call_toast_feature_block">Вы сейчас в разговоре, эта функция временно недоступна.</string>
+    <string name="image_preview_image_save_failed">Не удалось сохранить</string>
+    <string name="chat_panel_camera_tap_photo_hold_video">Нажмите для фото, удерживайте для видео</string>
+    <string name="chat_panel_camera_video_too_large_toast">Видео слишком большое. Пожалуйста, снимите заново.</string>
+    <string name="universal_operation_error_retry">Произошла ошибка. Пожалуйста, попробуйте снова.</string>
+    <string name="chat_panel_camera_tap_photo_only">Нажмите для фото</string>
+    <string name="channel_profile_qr_code_scan_version_required_tip">Используйте приложение Mosavi версии 1.9.0 или выше, чтобы отсканировать код и присоединиться к этому каналу</string>
+    <string name="chat_panel_camera_tap_video_only">Удерживайте для записи видео</string>
+</resources>

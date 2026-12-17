@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/recycler_item_conversation_module_more"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:drawablePadding="4dp"
+    android:gravity="center"
+    android:textSize="@dimen/font_body_extra_small">
+
+</TextView>

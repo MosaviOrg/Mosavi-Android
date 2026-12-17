@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="brand_color">@color/brand_7</color>
+    <color name="brand_color_active">@color/brand_8</color>
+    <color name="brand_color_disabled">@color/brand_3</color>
+    <color name="brand_color_focus">@color/brand_2</color>
+    <color name="brand_color_light">@color/brand_1</color>
+    <color name="brand_color_light_active">@color/brand_3</color>
+    <color name="error_color">@color/error_6</color>
+    <color name="error_color_active">@color/error_7</color>
+    <color name="error_color_disabled">@color/error_3</color>
+    <color name="error_color_focus">@color/error_2</color>
+    <color name="error_color_light">@color/error_1</color>
+    <color name="warning_color">@color/warning_5</color>
+    <color name="warning_color_active">@color/warning_6</color>
+    <color name="warning_color_disabled">@color/warning_3</color>
+    <color name="warning_color_focus">@color/warning_2</color>
+    <color name="warning_color_light">@color/warning_1</color>
+
+    <!-- Common Start -->
+    <color name="brand_1">#FAFFFD</color>
+    <color name="brand_2">#C4F8E3</color>
+    <color name="brand_3">#8FF3C9</color>
+    <color name="brand_4">#58EFB1</color>
+    <color name="brand_5">#21EA96</color>
+    <color name="brand_6">#14E48D</color>
+    <color name="brand_7">#14D282</color>
+    <color name="brand_8">#09784B</color>
+    <color name="brand_9">#064329</color>
+    <color name="brand_10">#010D08</color>
+
+    <color name="font_gy_0">#000000</color>
+    <color name="font_gy_1">#E6000000</color>
+    <color name="font_gy_2">#99000000</color>
+    <color name="font_gy_3">#66000000</color>
+    <color name="font_gy_4">#42000000</color>
+
+    <color name="font_wh_0">#CCFFFFFF</color>
+    <color name="font_wh_1">#FFFFFF</color>
+    <color name="font_wh_2">#8CFFFFFF</color>
+    <color name="font_wh_3">#59FFFFFF</color>
+    <color name="font_wh_4">#38FFFFFF</color>
+
+    <color name="white_1">#FFFFFF</color>
+    <color name="gray_0">#000000</color>
+    <color name="gray_1">#F3F3F3</color>
+    <color name="gray_2">#EDEDED</color>
+    <color name="gray_3">#E7E7E7</color>
+    <color name="gray_4">#DCDCDC</color>
+    <color name="gray_5">#C5C5C5</color>
+    <color name="gray_6">#A6A6A6</color>
+    <color name="gray_7">#8B8B8B</color>
+    <color name="gray_8">#777777</color>
+    <color name="gray_9">#5E5E5E</color>
+    <color name="gray_10">#4B4B4B</color>
+    <color name="gray_11">#383838</color>
+    <color name="gray_12">#2C2C2C</color>
+    <color name="gray_13">#242424</color>
+    <color name="gray_14">#181818</color>
+    <color name="gray_15">#222222</color>
+
+    <color name="error_1">#FFF0ED</color>
+    <color name="error_2">#FFD8D2</color>
+    <color name="error_3">#FFB9B0</color>
+    <color name="error_4">#FF9285</color>
+    <color name="error_5">#F6685D</color>
+    <color name="error_6">#D54941</color>
+    <color name="error_7">#AD352F</color>
+    <color name="error_8">#881F1C</color>
+    <color name="error_9">#68070A</color>
+    <color name="error_10">#490002</color>
+
+    <color name="warning_1">#FFF1E9</color>
+    <color name="warning_2">#FFD9C2</color>
+    <color name="warning_3">#FFB98C</color>
+    <color name="warning_4">#FA9550</color>
+    <color name="warning_5">#E37318</color>
+    <color name="warning_6">#BE5A00</color>
+    <color name="warning_7">#954500</color>
+    <color name="warning_8">#713300</color>
+    <color name="warning_9">#532300</color>
+    <color name="warning_10">#3B1700</color>
+
+    <color name="friend_color1">#13C3D2</color>
+    <color name="friend_color2">#7F62D9</color>
+    <color name="friend_color3">#455BC7</color>
+    <color name="friend_color4">#EAFC79</color>
+    <color name="purple">#7B61FF</color>
+    <color name="blue_1">#98AEFF</color>
+    <color name="blue_2">#455BC7</color>
+
+    <color name="black_warning_tip">#060E12</color>
+
+    <!-- Common End -->
+</resources>

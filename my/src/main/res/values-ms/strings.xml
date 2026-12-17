@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">Profil Saya</string>
+    <string name="user_name_title">Nama</string>
+    <string name="user_name_tips">Masukkan alias</string>
+    <string name="gender_title">Jantina</string>
+    <string name="description_title">Apa khabar</string>
+    <string name="description_tips">Tetapkan Apa yang sedang berlaku</string>
+    <string name="region_title">Wilayah</string>
+    <string name="region_tips">Tetapkan Wilayah</string>
+    <string name="profile_profile_photo">Foto Profil</string>
+    <string name="universal_done_button">Selesai</string>
+    <string name="profile_set_name_error">Nama pengguna tidak sah</string>
+    <string name="gender_selection_title">Tetapkan Jantina</string>
+    <string name="gender_option_he">Lelaki</string>
+    <string name="gender_option_she">Perempuan</string>
+    <string name="universal_save_button">Simpan</string>
+    <string name="me_tab_my_pubkey">Pubkey Saya</string>
+    <string name="me_tab_my_qr_code">Kod QR Saya</string>
+    <string name="me_tab_name">Saya</string>
+    <string name="settings_language_title">Bahasa</string>
+    <string name="settings_text_size_title">Saiz Teks</string>
+    <string name="settings_text_size_default">Lalai</string>
+    <string name="settings_dark_mode_title">Mod Gelap</string>
+    <string name="settings_dark_mode_disabled">Orang Kurang Upaya</string>
+    <string name="settings_dark_mode_enabled">Didayakan</string>
+    <string name="settings_account_sign_out">Log Keluar</string>
+    <string name="universal_cancel_button">Batal</string>
+    <string name="sign_out_popup_desc">Dengan meneruskan, anda akan log keluar, pastikan anda telah menyimpan kunci peribadi anda.</string>
+    <string name="delete_account_desc">Dengan meneruskan, akaun anda dan semua kandungan anda akan dipadamkan secara kekal.
+ Anda tidak akan dapat log masuk ke mana-mana produk Nostr menggunakan kunci ini.
+
+ ADAKAH ANDA PASTI UNTUK MEMADAM?</string>
+    <string name="delete_account_popup_title">Padam Akaun</string>
+    <string name="settings_account_title">Keselamatan Akaun</string>
+    <string name="settings_general">Jeneral</string>
+    <string name="settings_privacy">Privasi</string>
+    <string name="delete_account">Padam Akaun</string>
+    <string name="settings_dark_mode_automatic">Automatik</string>
+    <string name="settings_dark_mode_light">Mod Cahaya</string>
+    <string name="settings_dark_mode_dark">Mod Gelap</string>
+    <string name="settings_blocked_list">Senarai Disekat</string>
+    <string name="relays_add_relay_title">Tambah Relay</string>
+    <string name="relays_add_error">URL geganti hendaklah bermula dengan wss://</string>
+    <string name="settings_push_notification">Pemberitahuan Tolak</string>
+    <string name="settings_notification">Pemberitahuan</string>
+    <string name="settings_notification_system_text">Pemberitahuan Sistem</string>
+    <string name="settings_notification_preview">Tunjukkan Teks Pratonton</string>
+    <string name="toast_network_error">Ralat rangkaian</string>
+    <string name="settings_feedback">Maklum balas</string>
+    <string name="settings_feedback_input_sug">Taip masalah anda di sini.</string>
+    <string name="universal_send_button">Hantar</string>
+    <string name="settings_feedback_limit_popup">Anda telah mencapai had harian untuk menghantar maklum balas. Kami telah menerima isu anda, jadi anda tidak perlu risau.</string>
+    <string name="universal_succeed">Kemas kini selesai</string>
+    <string name="video_call_toast_feature_block">Anda tidak boleh menggunakan ciri ini semasa membuat panggilan</string>
+    <string name="multi_account_switch">Tukar Akaun</string>
+    <string name="multi_account_switch_desc">Ketik Foto Profil untuk Beralih
+ Antara Akaun</string>
+    <string name="multi_account_manage">Urus</string>
+    <string name="multi_account_log_in">Log Masuk</string>
+    <string name="multi_account_sign_up">Daftar</string>
+    <string name="multi_account_add_account">Tambah Akaun</string>
+    <string name="multi_account_edit_accounts">Edit Akaun</string>
+    <string name="multi_account_edit_accounts_desc">Kosongkan sejarah log masuk, tetapi mengekalkan sejarah akaun</string>
+    <string name="multi_account_edit_accounts_clear_popup_desc">Memadam sejarah log masuk tidak memadamkan sebarang data sejarah.
+ Padam Sejarah Log Masuk untuk</string>
+    <string name="multi_account_edit_accounts_clear_popup_button">Jelas</string>
+    <string name="multi_account_limit_reached_popup_content_android">Anda telah mencapai had maksimum akaun %s . Untuk menambah akaun baharu, ketik \'Urus\' di penjuru kanan sebelah atas dan kosongkan akaun sedia ada. Pastikan anda menyimpan kunci peribadinya sebelum mengosongkan akaun.</string>
+    <string name="settings_about_v_info_v_title">Version</string>
+    <string name="settings_about_v_info_update_title">Kemas Kini Versi</string>
+    <string name="settings_about_v_info_new">BARU</string>
+    <string name="settings_about_menu_title">Mengenai Mosavi</string>
+    <string name="settings_feedback_submitted_successfully_tip_title">Maklum Balas Berjaya Dihantar</string>
+    <string name="settings_feedback_submitted_successfully_tip_content">Terima kasih kerana menyokong Mosavi. Maklum balas anda telah direkodkan.
+ Kami akan berusaha menambah baik ciri-ciri berkaitan berdasarkan keutamaan.
+ Untuk lebih banyak Soalan Lazim tentang Moasvi, sila lawati halaman \"Soalan Lazim\".</string>
+    <string name="settings_faq_menu">Soalan Lazim</string>
+    <string name="universal_close_button">Tutup</string>
+    <string name="settings_general_dedicated_send_title">Gunakan Butang Hantar Khusus</string>
+    <string name="settings_general_dedicated_send_subtitle">Dayakan untuk menggantikan butang hantar papan kekunci dengan pemisah baris.</string>
+    <string name="delete_account_failed_retry_later_toast">Gagal memadam akaun. Sila cuba lagi nanti.</string>
+    <string name="multi_account_receiving_messages_switch_blocked_toast">Menerima mesej. Sila tukar akaun selepas selesai.</string>
+    <string name="universal_file_upload_in_progress_unable_to_perform_action">Sedang memuat naik fail, tindakan ini buat sementara waktu tidak dapat dilakukan</string>
+    <string name="settings_app_share_entry_menu">Kongsi Aplikasi</string>
+    <string name="settings_app_share_scan_to_download_page_title">Imbas untuk Muat Turun</string>
+    <string name="settings_app_share_link_refresh_tip">Jika pautan tidak sah, sila masuk semula ke halaman ini untuk mendapatkan kod QR muat turun terkini.</string>
+    <string name="settings_app_share_qr_caption_tip">* Jika ia telah tamat tempoh, tanya rakan yang telah memasang Mosavi untuk mendapatkan kod QR muat turun terkini.</string>
+    <string name="settings_preferences_menu">Keutamaan</string>
+    <string name="settings_privacy_channel_privacy_settings_title">Tetapan Privasi Saluran</string>
+    <string name="settings_privacy_channel_privacy_invite_to_channel_need_my_approval_label">Perlu kelulusan saya sebelum menambah saya ke saluran</string>
+    <string name="settings_privacy_channel_privacy_invite_to_channel_need_my_approval_desc">Apabila pilihan ini dihidupkan, orang lain tidak boleh menambah anda ke saluran secara terus.\nApabila seseorang menjemput anda ke saluran, mereka akan menghantar kad saluran kepada anda melalui sembang peribadi. Anda boleh mengetik kad tersebut untuk melihat penerangan saluran dan memutuskan sama ada mahu menyertainya.</string>
+</resources>

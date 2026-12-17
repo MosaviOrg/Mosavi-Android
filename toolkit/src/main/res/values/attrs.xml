@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CameraVideoButton">
+        <attr name="cvb_recording_color" format="color"/>
+    </declare-styleable>
+
+    <declare-styleable name="CaptureButton">
+        <attr name="innerCircleColor" format="color"/>
+        <attr name="outerCircleColor" format="color"/>
+        <attr name="progressColor" format="color"/>
+        <attr name="outerCircleWidth" format="float"/>
+        <attr name="enableVideoRecording" format="boolean"/>
+        <attr name="enablePhotoTaking" format="boolean"/>
+        <attr name="maxVideoDuration" format="integer" />
+        <attr name="minVideoDuration" format="integer" />
+        <!-- Initial state size -->
+        <attr name="initialInnerCircleRatio" format="float" />
+        <attr name="initialOuterCircleRatio" format="float" />
+        <!-- Recording state size -->
+        <attr name="recordingInnerCircleRatio" format="float" />
+        <attr name="recordingOuterCircleRatio" format="float" />
+    </declare-styleable>
+</resources>

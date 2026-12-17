@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_call_float_call_request_desc">invites you to a group call</string>
+    <string name="group_call_float_call_request_member_count_android">other(s) in the call from %s</string>
+    <string name="video_call_float_waiting">waiting</string>
+    <string name="video_call_earpiece">earpiece</string>
+    <string name="video_call_speaker_on">speaker</string>
+    <string name="video_call_bluetooth">bluetooth</string>
+    <string name="video_call_wired_headset">Wired Earphones</string>
+    <string name="video_call_other_device">other device</string>
+    <string name="call_start_failed_toast" comment="call_start_failed_toast Generic hint when starting a call fails and the API returns no specific reason">Please try again later</string>
+    <string name="call_connected_toast" comment="call_connected_toast Shown when a 1:1 or group voice/video call first connects">Connected</string>
+    <string name="chat_panel_voice" comment="chat_panel_voice Voice call">Voice Call</string>
+    <string name="chat_panel_video" comment="chat_panel_video Video call">Video Call</string>
+    <string name="chat_panel_group_call" comment="chat_panel_group_call Menu option">Group Call</string>
+    <string name="call_group_member_busy_single" comment="call_group_member_busy_single Mid-call invite where the only invitee is in another call; %s is their nickname">%s is on a call and can\'t join right now</string>
+    <string name="call_group_member_busy_partial" comment="call_group_member_busy_partial Group call: some members are in another call and can't join">Some members are on a call and can\'t join right now</string>
+    <string name="call_group_member_busy_other" comment="call_group_member_busy_other Group call: all invited members are in another call and can't join">Other members are on a call and can\'t join right now</string>
+    <string name="call_callee_voice_request_message" comment="call_callee_voice_request_message The peer starts a 1:1 voice call while we are busy; %s is the peer's nickname">%s wants to start a voice call</string>
+    <string name="call_callee_video_request_message" comment="call_callee_video_request_message The peer starts a 1:1 video call while we are busy; %s is the peer's nickname">%s wants to start a video call</string>
+    <string name="call_group_call_invite_busy_tip" comment="call_group_call_invite_busy_tip We were removed from a group call invite because we are busy; %s is the caller's nickname">%s started a group call, but you\'re in another call and can\'t join right now</string>
+    <string name="video_call_toast_feature_block" comment="video_call_toast_feature_block We are already in a call and try to use certain features">You can\'t use this feature when calling</string>
+    <string name="call_notification_category_incoming_call" comment="call_notification_category_incoming_call Incoming call channel name in system notification settings">Incoming calls</string>
+    <string name="call_notification_category_ongoing_call" comment="call_notification_category_ongoing_call Ongoing call notification channel name in system notification settings">Ongoing calls</string>
+    <string name="call_network_self_poor_tip" comment="call_network_self_poor_tip In call: local network is poor">Your network is poor. Call quality may be affected</string>
+    <string name="call_network_peer_poor_tip" comment="call_network_peer_poor_tip In call: peer network is poor">The other party\'s network is poor. Call quality may be affected</string>
+    <string name="call_failed_generic_title" comment="call_failed_generic_title Call failed screen: generic title">Call Failed</string>
+    <string name="call_failed_declined_title" comment="call_failed_declined_title Call failed screen: the peer declined">The Other Party Declined</string>
+    <string name="call_timeout_retry_tip" comment="call_timeout_retry_tip Call failed screen / group voice timeout: shared hint">Call timed out. Please try again</string>
+    <string name="call_version_incompatible_dialog_title" comment="call_version_incompatible_dialog_title Dialog title when the 1:1 peer's version doesn't support the new calls (body comes from the server msg)">Unable to Call Right Now</string>
+    <string name="call_group_all_incompatible_dialog_title" comment="call_group_all_incompatible_dialog_title Dialog title when no selected member's version supports group calls (body comes from the server msg)">Selected Members Can\'t Join the Call</string>
+    <string name="call_group_partial_incompatible_dialog_title" comment="call_group_partial_incompatible_dialog_title Dialog title when some members' versions don't support group calls">Some Members Can\'t Join the Call</string>
+    <string name="call_group_partial_incompatible_dialog_desc" comment="call_group_partial_incompatible_dialog_desc Dialog body when some members' versions don't support group calls">Some members\' current app version doesn\'t support joining calls yet. Please remind them to update and try again.</string>
+    <string name="universal_i_got_it_button" comment="universal_i_got_it_button Got it">Got It</string>
+    <string name="chat_panel_oppo_blocked_desc" comment="chat_panel_oppo_blocked_desc The peer blocked me">Unable to start video call as the other user has not added you as a friend.</string>
+    <string name="chat_panel_self_blocked_desc" comment="chat_panel_self_blocked_desc I blocked the peer">Unable to start video call as you have blocked the other user.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity
+            android:name=".conversation.ConversationActivity"
+            android:configChanges="keyboardHidden|screenSize"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity android:name=".conversation.ConversationTextPreviewActivity" />
+        <activity android:name=".conversation.profile.BurnTTLSettingActivity" />
+        <activity android:name=".conversation.ConversationTeamPreviewActivity" />
+        <activity android:name=".conversation.ConversationFileActivity" />
+        <activity android:name=".conversation.profile.ConversationProfileActivity" />
+    </application>
+</manifest>

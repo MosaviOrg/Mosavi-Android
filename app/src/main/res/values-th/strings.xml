@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name_android_new">Mosavi</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_empty_text_android">ไม่มีบัญชีที่สามารถคัดลอกคีย์ส่วนตัวได้</string>
+    <string name="sign_in_emergency_copy_key_content">แอปปิดตัวลงอย่างไม่คาดคิด แตะที่รูปโปรไฟล์เพื่อคัดลอกรหัส และเก็บรักษารหัสเหล่านั้นไว้ในที่ปลอดภัย ห้ามแชร์ ใช้รหัสเหล่านั้นเพื่อเข้าสู่ระบบหลังจากรีสตาร์ทหรือติดตั้งแอปใหม่</string>
+    <string name="sign_in_emergency_copy_key_title">แตะที่รูปโปรไฟล์เพื่อคัดลอกรหัสส่วนตัว</string>
+    <string name="se_plain_text_not_supported">การแชร์ข้อความธรรมดาโดยตรงไม่ได้รับการสนับสนุน</string>
+    <string name="se_max_file_share_limit_android">สามารถแชร์ไฟล์ได้สูงสุด %s ไฟล์ในแต่ละครั้ง</string>
+    <string name="se_file_format_error">ข้อผิดพลาดรูปแบบไฟล์</string>
+    <string name="sign_in_key_newly_variant_copy_account_list_copy_success_toast_android">คัดลอกคีย์ส่วนตัวของบัญชีแล้ว โปรดกลับไปยังแอป Mosavi ที่เพิ่งดาวน์โหลดและใช้คีย์ส่วนตัวนี้เพื่อลงชื่อเข้าใช้</string>
+</resources>

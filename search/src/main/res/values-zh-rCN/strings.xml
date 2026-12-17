@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_section_name_contacts">联系人</string>
+    <string name="search_section_name_chat_history">聊天记录</string>
+    <string name="search_section_more_contacts">更多联系人</string>
+    <string name="search_section_more_chat_history">更多聊天记录</string>
+    <string name="search_no_result_search_pubkey">网络查找账号</string>
+    <string name="search_chat_history_message_count">条消息</string>
+    <string name="universal_alias">昵称</string>
+    <string name="search_no_result">无搜索结果</string>
+    <string name="message_tag_contact">名片</string>
+    <string name="search_section_name_group_chat">群聊</string>
+    <string name="search_section_more_group_chat">更多群聊</string>
+    <string name="universal_group_member">成员</string>
+    <string name="universal_cancel_button">取消</string>
+    <string name="universal_ok_button">确认</string>
+    <string name="group_transfer_invite_new_owner_popup_content">确定邀请%s为新群主。\n如对方接受邀请，你将自动放弃群主身份。</string>
+    <string name="search_section_channel_joined_title">已加入频道</string>
+    <string name="search_section_channel_joined_more_btn">更多已加入频道</string>
+    <string name="search_section_channel_not_joined_title">其他公开频道</string>
+    <string name="search_section_channel_not_joined_more_btn">更多公开频道</string>
+    <string name="channel_share_link_landing_page_member_count">%s 成员</string>
+    <string name="chat_media_search_placeholder">快速搜索聊天内容</string>
+</resources>

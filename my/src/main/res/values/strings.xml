@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">My Profile</string>
+    <string name="user_name_title">Name</string>
+    <string name="user_name_tips">Enter alias</string>
+    <string name="gender_title">Gender</string>
+    <string name="description_title">What\'s up</string>
+    <string name="description_tips">Set What\'s up</string>
+    <string name="region_title">Region</string>
+    <string name="region_tips">Set Region</string>
+    <string name="profile_profile_photo">Profile Photo</string>
+    <string name="universal_done_button">Done</string>
+    <string name="profile_set_name_error">Invalid username</string>
+    <string name="gender_selection_title">Set Gender</string>
+    <string name="gender_option_he">Male</string>
+    <string name="gender_option_she">FeMale</string>
+    <string name="universal_save_button">Save</string>
+    <string name="me_tab_my_pubkey">My Pubkey</string>
+    <string name="me_tab_my_qr_code">My QR Code</string>
+    <string name="me_tab_name">Me</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_text_size_title">Text Size</string>
+    <string name="settings_text_size_default">Default</string>
+    <string name="settings_dark_mode_title">Dark Mode</string>
+    <string name="settings_dark_mode_disabled">Disabled</string>
+    <string name="settings_dark_mode_enabled">Enabled</string>
+
+    <string name="settings_account_sign_out">Log Out</string>
+    <string name="universal_cancel_button">Cancel</string>
+    <string name="sign_out_popup_desc">By continue, you will log out, be sure you have saved your private key.</string>
+    <string name="delete_account_desc">By continue, your account  and  all your content will be deleted permanently.  \nYou will not be able to log in any Nostr product using this key.\n\nARE YOUR SURE TO DELETE?</string>
+    <string name="delete_account_popup_title">Delete Account</string>
+    <string name="settings_account_title">Account Security</string>
+    <string name="settings_general">General</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="settings_dark_mode_automatic">Automatic</string>
+    <string name="settings_dark_mode_light">Light Mode</string>
+    <string name="settings_dark_mode_dark">Dark Mode</string>
+    <string name="settings_blocked_list">Blocked list</string>
+
+    <string name="relays_add_relay_title">Add Relay</string>
+    <string name="relays_add_error">Relay url should start with wss://</string>
+
+
+    <string name="settings_push_notification">Push Notification</string>
+    <string name="settings_notification">Notification</string>
+    <string name="settings_notification_system_text">System Notification</string>
+    <string name="settings_notification_preview">Show Preview Text</string>
+    <string name="toast_network_error">Network error</string>
+
+    <string name="settings_feedback">Feedback</string>
+    <string name="settings_feedback_input_sug">Type your problem here.</string>
+    <string name="universal_send_button">send</string>
+    <string name="settings_feedback_limit_popup">You’ve reached the daily limit for submitting feedback. We’re received your issue, so there’s no need to worry.</string>
+    <string name="universal_succeed">Update completed</string>
+    <string name="video_call_toast_feature_block">You can\'t use this feature when calling</string>
+
+    <string name="multi_account_switch">switch account</string>
+    <string name="multi_account_switch_desc">Tap Profile Photos to Switch Between Accounts</string>
+    <string name="multi_account_manage">Manage</string>
+    <string name="multi_account_log_in">Log in</string>
+    <string name="multi_account_sign_up">Sign up</string>
+    <string name="multi_account_add_account">Add Account</string>
+    <string name="multi_account_edit_accounts">Edit Accounts</string>
+    <string name="multi_account_edit_accounts_desc">Clear login history, but retains account’s history</string>
+    <string name="multi_account_edit_accounts_clear_popup_desc">Deleting the login history does not delete any historic data.
+Delete Login History for</string>
+    <string name="multi_account_edit_accounts_clear_popup_button">Clear</string>
+    <string name="multi_account_limit_reached_popup_content_android">You’ve reached the maximum limit of %s accounts. To add a new account, tap ‘Manage’ in the top-right corner and clear an existing account. Make sure to save its private key before clearing.</string>
+    <string name="settings_about_v_info_v_title">Version</string>
+    <string name="settings_about_v_info_update_title">Version Update</string>
+    <string name="settings_about_v_info_new">NEW</string>
+    <string name="settings_about_menu_title">About Mosavi</string>
+    <string name="settings_feedback_submitted_successfully_tip_title">Feedback Submitted Successfully</string>
+    <string name="settings_feedback_submitted_successfully_tip_content">Thank you for supporting Mosavi. Your feedback has been recorded.
+We will work on improving related features based on priority.
+For more FAQs about Moasvi, please visit the "FAQ" page.</string>
+    <string name="settings_faq_menu" comment="settings_faq_menu The FAQ entry is currently in the menu below the team account, but a settings entry may be added in the future, so it belongs to the settings module for now">FAQ</string>
+    <string name="universal_close_button" comment="universal_close_button Generic close page button">Close</string>
+    <string name="settings_general_dedicated_send_title" comment="settings_general_dedicated_send_title Use a dedicated send button - title">Use a Dedicated Send Button</string>
+    <string name="settings_general_dedicated_send_subtitle" comment="settings_general_dedicated_send_subtitle Use a dedicated send button - subtitle">Enable to replace the keyboard\'s send button with a line break.</string>
+    <string name="delete_account_failed_retry_later_toast" comment="delete_account_failed_retry_later_toast Toast shown when deleting the Mosavi account fails">Failed to delete account. Please try again later.</string>
+    <string name="multi_account_receiving_messages_switch_blocked_toast" comment="multi_account_receiving_messages_switch_blocked_toast Toast shown when the user tries to switch accounts while the home page shows messages being received; switching is allowed after receiving finishes">Receiving messages. Please switch accounts after it’s finished.</string>
+    <string name="universal_file_upload_in_progress_unable_to_perform_action" comment="universal_file_upload_in_progress_unable_to_perform_action Toast shown when switching accounts, logging out, etc. is temporarily unavailable because a file is uploading">File upload in progress, unable to perform this action.</string>
+    <string name="settings_app_share_entry_menu" comment="settings_app_share_entry_menu App share menu in the Android client settings">Share App</string>
+    <string name="settings_app_share_scan_to_download_page_title" comment="settings_app_share_scan_to_download_page_title App share page title">Scan to Download</string>
+    <string name="settings_app_share_link_refresh_tip" comment="settings_app_share_link_refresh_tip Hint telling the user to re-enter the page to get the latest download link if the link has expired">If the link is invalid, re-enter this page to get the latest download QR code.</string>
+    <string name="settings_app_share_qr_caption_tip" comment="settings_app_share_qr_caption_tip Link-expired hint below the image after the Android download QR code is saved as an image">* If it has expired, ask a friend who has Mosavi installed for the latest download QR code.</string>
+    <string name="universal_save_to_album_button" comment="universal_save_to_album_button Save to phone album - button">Save to Album</string>
+    <string name="settings_preferences_menu" comment="settings_preferences_menu Preferences text in the Me tab">Preferences</string>
+    <string name="universal_operation_failed_toast">Operation failed</string>
+    <string name="settings_privacy_channel_privacy_settings_title" comment="settings_privacy_channel_privacy_settings_title Channel Privacy Settings page title">Channel Privacy Settings</string>
+    <string name="settings_privacy_channel_privacy_invite_to_channel_need_my_approval_label" comment="settings_privacy_channel_privacy_invite_to_channel_need_my_approval_label Label to the left of the require-my-approval-before-adding-me-to-channels switch">Approval required before adding me to a channel</string>
+    <string name="settings_privacy_channel_privacy_invite_to_channel_need_my_approval_desc" comment="settings_privacy_channel_privacy_invite_to_channel_need_my_approval_desc Description of the require-my-approval-before-adding-me-to-channels feature">When this option is enabled, others cannot add you to channels directly.\nWhen someone invites you to a channel, they will send you a channel card via private chat. You can tap the card to view the channel description and decide whether to join.</string>
+</resources>

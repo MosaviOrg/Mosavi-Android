@@ -1,0 +1,30 @@
+package io.mosavi.android.home.widget.expandable
+
+import android.content.Context
+import android.text.TextPaint
+import android.text.style.ClickableSpan
+import android.view.View
+import androidx.core.content.ContextCompat
+
+class MyClickSpan(
+    private val context: Context,
+    private val clickListener: OnAllSpanClickListener?
+) :
+    ClickableSpan() {
+    override fun onClick(widget: View) {
+        clickListener?.onClick(widget)
+    }
+
+    interface OnAllSpanClickListener {
+        /**
+         * Click callback
+         */
+        fun onClick(widget: View?)
+    }
+
+    override fun updateDrawState(ds: TextPaint) {
+
+        ds.bgColor = ContextCompat.getColor(context, android.R.color.transparent)
+        ds.isUnderlineText = false
+    }
+}

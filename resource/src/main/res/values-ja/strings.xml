@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sign_in_invalid_key_value">無効な秘密鍵</string>
+    <string name="sign_up_next_button">次へ</string>
+    <string name="group_error_app_version_too_low_toast">App のバージョンが古すぎます。先に App を更新してください。</string>
+    <string name="universal_name_cannot_contain_mosavi">名前に Mosavi または類似の表記を含めることはできません</string>
+    <string name="call_group_version_incompatible_initiator_gray_text">メンバーのアプリのバージョンが古いため、グループ音声通話を開始できませんでした</string>
+    <string name="call_version_incompatible_video_gray_text">相手のアプリのバージョンが古いため、ビデオ通話を開始できませんでした</string>
+    <string name="call_version_incompatible_voice_gray_text">相手のアプリのバージョンが古いため、音声通話を開始できませんでした</string>
+    <string name="tpl_generate_key_header">，%1$s</string>
+</resources>

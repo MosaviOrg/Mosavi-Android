@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/create_moments_media_item_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/create_moments_item_media"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_moments_create_media"
+        app:layout_constraintDimensionRatio="W,1:1"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/create_moments_item_play"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_video_play"
+        app:layout_constraintBottom_toBottomOf="@id/create_moments_item_media"
+        app:layout_constraintEnd_toEndOf="@id/create_moments_item_media"
+        app:layout_constraintStart_toStartOf="@id/create_moments_item_media"
+        app:layout_constraintTop_toTopOf="@id/create_moments_item_media" />
+</androidx.constraintlayout.widget.ConstraintLayout>

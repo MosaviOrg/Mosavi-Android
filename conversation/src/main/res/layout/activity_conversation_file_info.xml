@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <io.mosavi.android.base.widget.BaseToolbar
+            android:id="@+id/conversation_file_toolbar"
+            style="@style/Toolbar" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/conversation_file_icon"
+            android:layout_width="38dp"
+            android:layout_height="46dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="72dp"
+            android:src="@drawable/ic_conversation_default_file" />
+
+        <TextView
+            android:id="@+id/conversation_file_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="38dp"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:textColor="@color/text_color_secondary"
+            android:textSize="@dimen/font_title_large"
+            android:textStyle="bold"
+            tools:text="file title" />
+
+        <TextView
+            android:id="@+id/conversation_file_size"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="38dp"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:textColor="@color/text_color_secondary"
+            android:textSize="@dimen/font_body_small"
+            tools:text="file size" />
+
+        <TextView
+            android:id="@+id/conversation_file_path_hint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="38dp"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:textColor="@color/text_color_secondary"
+            android:textSize="@dimen/font_body_small"
+            tools:text="file path" />
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/conversation_file_open"
+        style="@style/PositiveButton"
+        android:layout_width="match_parent"
+        android:layout_gravity="bottom"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginBottom="72dp" />
+</FrameLayout>

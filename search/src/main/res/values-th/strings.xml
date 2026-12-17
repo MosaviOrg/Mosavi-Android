@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_section_name_contacts">การติดต่อ</string>
+    <string name="search_section_name_chat_history">ประวัติการแชท</string>
+    <string name="search_section_more_contacts">ช่องทางการติดต่อเพิ่มเติม</string>
+    <string name="search_section_more_chat_history">ประวัติการสนทนาเพิ่มเติม</string>
+    <string name="search_no_result_search_pubkey">ค้นหา Pubkey</string>
+    <string name="search_chat_history_message_count">ข้อความที่เกี่ยวข้อง</string>
+    <string name="universal_alias">ชื่อเล่น</string>
+    <string name="search_no_result">ไม่พบผลลัพธ์</string>
+    <string name="message_tag_contact">บัตรติดต่อ</string>
+    <string name="search_section_name_group_chat">แชทกลุ่ม</string>
+    <string name="search_section_more_group_chat">แชทกลุ่มเพิ่มเติม</string>
+    <string name="universal_group_member">สมาชิก</string>
+    <string name="universal_cancel_button">ยกเลิก</string>
+    <string name="universal_ok_button">ตกลง</string>
+    <string name="group_transfer_invite_new_owner_popup_content">เชิญ %s ให้เป็นเจ้าของคนใหม่\nหากยอมรับ คุณจะสละความเป็นเจ้าของโดยอัตโนมัติ</string>
+    <string name="search_section_channel_joined_title">ช่องที่เข้าร่วมแล้ว</string>
+    <string name="search_section_channel_joined_more_btn">ช่องที่เข้าร่วมแล้วเพิ่มเติม</string>
+    <string name="search_section_channel_not_joined_title">ช่องสาธารณะอื่น ๆ</string>
+    <string name="search_section_channel_not_joined_more_btn">ช่องสาธารณะเพิ่มเติม</string>
+    <string name="channel_share_link_landing_page_member_count">สมาชิก %s</string>
+    <string name="chat_media_search_placeholder">ค้นหาเนื้อหาการสนทนาอย่างรวดเร็ว</string>
+</resources>

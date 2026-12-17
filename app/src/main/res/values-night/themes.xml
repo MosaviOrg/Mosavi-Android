@@ -1,0 +1,12 @@
+<resources>
+
+    <style name="Theme.Mosstr" parent="AppThemeDark" />
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/bg_color_container</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_round</item>
+        <item name="postSplashScreenTheme">@style/Theme.Mosstr</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+</resources>

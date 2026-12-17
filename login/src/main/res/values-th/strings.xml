@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tos_instruction">เมื่อคลิก \"ยอมรับและดำเนินการต่อ\" แสดงว่าคุณยอมรับ EULA ของเรา</string>
+    <string name="tos_link">ข้อตกลงใบอนุญาตผู้ใช้ปลายทาง (EULA)</string>
+    <string name="landing_page_button_sign_in">เข้าสู่ระบบ</string>
+    <string name="landing_page_button_sign_up">ลงทะเบียน</string>
+    <string name="gender_option_he">ชาย</string>
+    <string name="gender_option_she">หญิง</string>
+    <string name="gender_selection_title">กำหนดเพศ</string>
+    <string name="sign_up_gender_option_none">ไม่ต้องการเลือก</string>
+    <string name="sign_in_invalid_account_delete">บัญชีนี้ถูกลบไปแล้ว</string>
+    <string name="sign_up_page_title">ลงทะเบียน</string>
+    <string name="user_name_title">ชื่อ</string>
+    <string name="user_name_tips">ป้อนชื่อเล่น</string>
+    <string name="description_title">ว่าไง</string>
+    <string name="description_tips">ตั้งค่า What\'s up</string>
+    <string name="gender_title">เพศ</string>
+    <string name="region_title">ภูมิภาค</string>
+    <string name="region_tips">กำหนดภูมิภาค</string>
+    <string name="sign_in_title">เข้าสู่ระบบ</string>
+    <string name="sign_in_private_key_description">ป้อนรหัสส่วนตัวของคุณเพื่อเข้าสู่ระบบ</string>
+    <string name="sign_in_paste_button">วางจากคลิปบอร์ด</string>
+    <string name="sign_in_start_button">ยอมรับและดำเนินการต่อ</string>
+    <string name="sign_up_next_button">ต่อไป</string>
+    <string name="sign_up_welcome_page_welcome">ยินดีต้อนรับ</string>
+    <string name="sign_up_welcome_page_desc">ก่อนเริ่มต้น มีสองประเด็นสำคัญมากที่คุณต้องให้ความสนใจ</string>
+    <string name="sign_up_public_key_title">กุญแจสาธารณะ</string>
+    <string name="sign_up_public_key_description">รหัสนี้ทำหน้าที่เป็นรหัสบัญชีของคุณ คุณสามารถแชร์รหัสสาธารณะของคุณกับเพื่อน ๆ ได้</string>
+    <string name="sign_up_button_create">ยอมรับและดำเนินการต่อ</string>
+    <string name="settings_notification_pop_up_desc">ขณะนี้ปิดใช้งานการแจ้งเตือนอยู่ โปรดเปิดใช้งานการแจ้งเตือน Mosavi ในอุปกรณ์ของคุณ
+\"การตั้งค่า\" &gt; \"การแจ้งเตือน\"&gt;\"Mosavi\"</string>
+    <string name="settings_notification_pop_up_hide">อย่ามาอีก</string>
+    <string name="settings_notification_pop_up_ok">ตกลง</string>
+    <string name="toast_network_error">ข้อผิดพลาดเครือข่าย</string>
+    <string name="multi_account_relogin_title">บัญชีเข้าสู่ระบบอยู่แล้ว</string>
+    <string name="multi_account_relogin_content">บัญชีที่คุณพยายามเข้าสู่ระบบคือบัญชีที่คุณกำลังใช้งานอยู่:</string>
+    <string name="universal_i_got_it_button">เข้าใจแล้ว</string>
+    <string name="sign_in_failed_feedback_alert_title">การเข้าสู่ระบบล้มเหลว</string>
+    <string name="sign_in_failed_feedback_alert_btn">รายงานปัญหา</string>
+    <string name="universal_cancel_button">ยกเลิก</string>
+    <string name="settings_feedback">ข้อเสนอแนะ</string>
+    <string name="settings_feedback_input_sug">พิมพ์ปัญหาของคุณที่นี่</string>
+    <string name="universal_send_button">ส่ง</string>
+    <string name="settings_feedback_limit_popup">คุณส่งข้อเสนอแนะครบจำนวนที่กำหนดต่อวันแล้ว เราได้รับปัญหาของคุณแล้ว ไม่ต้องกังวลไป</string>
+    <string name="universal_succeed">การอัปเดตเสร็จสมบูรณ์</string>
+    <string name="video_call_toast_feature_block">คุณไม่สามารถใช้ฟีเจอร์นี้ขณะโทรได้</string>
+    <string name="multi_account_switch">เปลี่ยนบัญชี</string>
+    <string name="multi_account_switch_desc">แตะรูปโปรไฟล์เพื่อสลับ
+ระหว่างบัญชี</string>
+    <string name="multi_account_manage">จัดการ</string>
+    <string name="multi_account_log_in">เข้าสู่ระบบ</string>
+    <string name="multi_account_sign_up">ลงทะเบียน</string>
+    <string name="multi_account_add_account">เพิ่มบัญชี</string>
+    <string name="multi_account_edit_accounts">แก้ไขบัญชี</string>
+    <string name="multi_account_edit_accounts_desc">ล้างประวัติการเข้าสู่ระบบ แต่ยังคงประวัติบัญชีไว้</string>
+    <string name="multi_account_edit_accounts_clear_popup_desc">การลบประวัติการเข้าสู่ระบบไม่ได้ลบข้อมูลเก่าใดๆ
+ลบประวัติการเข้าสู่ระบบสำหรับ</string>
+    <string name="multi_account_edit_accounts_clear_popup_button">ชัดเจน</string>
+    <string name="multi_account_limit_reached_popup_content_android">คุณได้ถึงขีดจำกัดสูงสุดของบัญชี %s แล้ว หากต้องการเพิ่มบัญชีใหม่ ให้แตะ \'จัดการ\' ที่มุมบนขวามือ และล้างข้อมูลบัญชีที่มีอยู่ ตรวจสอบให้แน่ใจว่าได้บันทึกรหัสส่วนตัวของบัญชีนั้นไว้ก่อนทำการล้างข้อมูล</string>
+    <string name="sign_in_temporarily_unavailable_try_again_later_popup_content">ขณะนี้ไม่สามารถเข้าสู่ระบบได้ โปรดลองอีกครั้งในภายหลัง</string>
+    <string name="landing_page_new_slogan_1_privacy_protection">การปกป้องความเป็นส่วนตัว</string>
+    <string name="landing_page_new_slogan_2_direct_messaging">แชทส่วนตัวแบบเข้ารหัส</string>
+    <string name="landing_page_new_slogan_3_voice_and_video_calls">การโทรด้วยเสียงและวิดีโอ</string>
+    <string name="landing_page_new_slogan_4_voice_messages">ข้อความเสียง</string>
+    <string name="landing_page_new_slogan_5_private_group_chats">แชทกลุ่มอย่างสบายใจ</string>
+    <string name="landing_page_new_slogan_6_share_your_moments">แชร์ช่วงเวลาของคุณ</string>
+    <string name="landing_page_new_slogan_loading_status_starting">กำลังเริ่มต้น</string>
+</resources>

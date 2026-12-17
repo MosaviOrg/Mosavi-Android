@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <io.mosavi.android.base.widget.BaseToolbar
+        android:id="@+id/group_manage_toolbar"
+        style="@style/Toolbar"
+        android:layout_width="match_parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/group_manage_share_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_container"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/group_manage_allow_share_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_color_primary"
+            android:textSize="@dimen/font_body_large"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="allow share" />
+
+        <TextView
+            android:id="@+id/group_manage_allow_share_desc"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_color_placeholder"
+            android:textSize="@dimen/font_body_medium"
+            app:layout_constraintEnd_toStartOf="@id/group_manage_allow_share"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/group_manage_allow_share_title"
+            tools:text="allow share" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/group_manage_allow_share"
+            style="@style/DefaultSwitchTheme"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/group_manage_join_request"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textSize="@dimen/font_body_large" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/group_manage_transfer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textSize="@dimen/font_body_large"
+        android:visibility="gone"
+        tools:text="join request"
+        tools:visibility="visible" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/group_manage_manager"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/divider_height"
+        android:textSize="@dimen/font_body_large"
+        android:visibility="gone"
+        tools:text="join request"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/group_manage_disband"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_container"
+        android:gravity="center"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="16dp"
+        android:textColor="@color/error_color"
+        android:textSize="@dimen/font_body_large"
+        android:visibility="gone"
+        tools:text="key upgrade"
+        tools:visibility="visible" />
+</LinearLayout>

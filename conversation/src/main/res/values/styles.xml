@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ConversationUserName" parent="TextAppearance.AppCompat">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/text_color_placeholder</item>
+        <item name="android:textSize">@dimen/font_body_small</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:singleLine">true</item>
+        <item name="layout_constraintTop_toTopOf">parent</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="ConversationUserNameSend" parent="ConversationUserName">
+        <item name="android:layout_marginStart">54dp</item>
+        <item name="android:layout_marginEnd">12dp</item>
+        <item name="android:gravity">end</item>
+        <item name="layout_constraintStart_toStartOf">parent</item>
+        <item name="layout_constraintEnd_toStartOf">@id/conversation_avatar</item>
+    </style>
+
+    <style name="ConversationUserNameReceive" parent="ConversationUserName">
+        <item name="android:layout_marginEnd">54dp</item>
+        <item name="android:gravity">start</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="layout_constraintEnd_toEndOf">parent</item>
+        <item name="layout_constraintStart_toEndOf">@id/conversation_avatar</item>
+    </style>
+
+    <declare-styleable name="ChatMessageView">
+        <!-- Message content layout -->
+        <attr name="contentLayout" format="reference" />
+        <!-- Margin of the protruding small triangle-->
+        <attr name="tailPadding" format="dimension" />
+    </declare-styleable>
+
+</resources>

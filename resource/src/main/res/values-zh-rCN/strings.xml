@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sign_in_invalid_key_value">无效的私钥</string>
+    <string name="sign_up_next_button">下一步</string>
+    <string name="group_error_app_version_too_low_toast">App 版本过低，请先升级 App</string>
+    <string name="universal_name_cannot_contain_mosavi">名称不能包含 Mosavi 或相似写法</string>
+    <string name="call_group_version_incompatible_initiator_gray_text">因群成员版本过低，未能发起群语音通话</string>
+    <string name="call_version_incompatible_video_gray_text">因对方版本过低，未能发起视频通话</string>
+    <string name="call_version_incompatible_voice_gray_text">因对方版本过低，未能发起语音通话</string>
+    <string name="tpl_generate_key_header">，%1$s</string>
+</resources>

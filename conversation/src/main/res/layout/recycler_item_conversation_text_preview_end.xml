@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="74dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginEnd="64dp">
+
+    <io.mosavi.android.home.widget.MessageTextPreviewView
+        android:id="@+id/conversation_preview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</FrameLayout>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".settings.SettingsActivity">
+
+    <LinearLayout
+        android:id="@+id/ll_settings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <io.mosavi.android.base.widget.BaseToolbar
+            android:id="@+id/my_profile_toolbar"
+            style="@style/Toolbar"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <io.mosavi.android.base.widget.CommonItemView
+            android:id="@+id/my_account_security"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp" />
+
+        <io.mosavi.android.base.widget.CommonItemView
+            android:id="@+id/my_message_notification"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <View
+            style="@style/GapDivider"
+            android:layout_width="match_parent" />
+
+        <io.mosavi.android.base.widget.CommonItemView
+            android:id="@+id/my_general"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <View
+            style="@style/GapDivider"
+            android:layout_width="match_parent" />
+
+        <io.mosavi.android.base.widget.CommonItemView
+            android:id="@+id/my_privacy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <View
+            style="@style/GapDivider"
+            android:layout_width="match_parent" />
+
+        <io.mosavi.android.base.widget.CommonItemView
+            android:id="@+id/my_relay_manager"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/my_about"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ll_settings" />
+
+    <io.mosavi.android.base.widget.CommonItemView
+        android:id="@+id/share_app"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/my_about" />
+
+    <TextView
+        android:id="@+id/my_btn_switch_account"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/btn_logout"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="@string/multi_account_switch"
+        android:textColor="@color/text_color_secondary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/share_app" />
+
+    <TextView
+        android:id="@+id/my_btn_logout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="34dp"
+        android:background="@drawable/btn_logout"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="@string/settings_account_sign_out"
+        android:textColor="@color/text_color_secondary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/my_btn_switch_account" />
+</androidx.constraintlayout.widget.ConstraintLayout>

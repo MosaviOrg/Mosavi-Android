@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_section_name_contacts">Контакты</string>
+    <string name="search_section_name_chat_history">История чата</string>
+    <string name="search_section_more_contacts">Больше контактов</string>
+    <string name="search_section_more_chat_history">Больше истории чата</string>
+    <string name="search_no_result_search_pubkey">Поиск публичного ключа</string>
+    <string name="search_chat_history_message_count">Связанные сообщения</string>
+    <string name="universal_alias">alias</string>
+    <string name="search_no_result">Результатов не найдено.</string>
+    <string name="message_tag_contact">Контактная карта</string>
+    <string name="search_section_name_group_chat">Групповой чат</string>
+    <string name="search_section_more_group_chat">Больше групповых чатов</string>
+    <string name="universal_group_member">Участники</string>
+    <string name="universal_cancel_button">отменить</string>
+    <string name="universal_ok_button">OK</string>
+    <string name="group_transfer_invite_new_owner_popup_content">Пригласите %s стать новым владельцем.\nЕсли он(а) примет приглашение, вы автоматически передадите права владельца.</string>
+    <string name="search_section_channel_joined_title">Присоединённые каналы</string>
+    <string name="search_section_channel_joined_more_btn">Больше присоединённых каналов</string>
+    <string name="search_section_channel_not_joined_title">Другие публичные каналы</string>
+    <string name="search_section_channel_not_joined_more_btn">Больше публичных каналов</string>
+    <string name="channel_share_link_landing_page_member_count">%s участников</string>
+    <string name="chat_media_search_placeholder">Быстрый поиск по содержимому чата</string>
+</resources>

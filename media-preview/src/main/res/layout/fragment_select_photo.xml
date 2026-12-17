@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="10dp"
+    app:layout_behavior="@string/bottom_sheet_behavior">
+
+    <TextView
+        android:id="@+id/photo_camera"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_bottom_container"
+        android:gravity="center"
+        android:text="@string/media_upload_camera"
+        android:textColor="@color/text_color_primary"
+        android:textSize="17sp"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/camera_divider"
+        style="@style/BottomSheetDivider"
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toBottomOf="@id/photo_camera" />
+
+    <TextView
+        android:id="@+id/photo_album"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_bottom_container"
+        android:gravity="center"
+        android:text="@string/media_upload_album"
+        android:textColor="@color/text_color_primary"
+        android:textSize="17sp"
+        app:layout_constraintTop_toBottomOf="@id/camera_divider" />
+
+    <View
+        android:id="@+id/save_divider"
+        style="@style/BottomSheetDivider"
+        android:layout_width="match_parent"
+        app:layout_constraintTop_toBottomOf="@id/photo_album" />
+
+    <TextView
+        android:id="@+id/photo_save"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_bottom_container"
+        android:gravity="center"
+        android:text="@string/image_preview_save_photo"
+        android:textColor="@color/text_color_primary"
+        android:textSize="17sp"
+        app:layout_constraintTop_toBottomOf="@id/save_divider" />
+
+    <View
+        android:id="@+id/qr_code_divider"
+        style="@style/BottomSheetDivider"
+        android:layout_width="match_parent"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/photo_save" />
+
+    <TextView
+        android:id="@+id/qr_code_scan"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_bottom_container"
+        android:gravity="center"
+        android:text="@string/image_preview_qr_code"
+        android:textColor="@color/text_color_primary"
+        android:textSize="17sp"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/qr_code_divider" />
+
+    <View
+        android:id="@+id/photo_forward_divider"
+        style="@style/BottomSheetDivider"
+        android:layout_width="match_parent"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/qr_code_scan" />
+
+    <TextView
+        android:id="@+id/photo_forward"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_bottom_container"
+        android:gravity="center"
+        android:text="@string/chat_message_menu_forward"
+        android:textColor="@color/text_color_primary"
+        android:textSize="17sp"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/photo_forward_divider" />
+
+    <View
+        android:id="@+id/cancel_divider"
+        style="@style/BottomSheetDivider"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        app:layout_constraintTop_toBottomOf="@id/photo_forward" />
+
+    <TextView
+        android:id="@+id/photo_cancel"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/bg_bottom_container"
+        android:gravity="center"
+        android:text="@string/universal_cancel_button"
+        android:textColor="@color/text_color_primary"
+        android:textSize="17sp"
+        app:layout_constraintTop_toBottomOf="@id/cancel_divider" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
